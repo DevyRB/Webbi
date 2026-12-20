@@ -1,15 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="th">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>แบบทดสอบชีววิทยา ม.4 เทอม 2 — มิวเทชั่น (100 ข้อ)</title>
+  <title>แบบทดสอบชีววิทยา ม.4 เทอม 2 — มิวเทชั่น (50 ข้อ)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Serif+Thai:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sarabun:wght@300;400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <script>
@@ -17,23 +16,21 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"IBM Plex Sans Thai"', 'Inter', 'sans-serif'],
-            serif: ['"Noto Serif Thai"', 'Georgia', 'serif'],
+            sans: ['"Sarabun"', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
           },
           colors: {
-            paper: '#FBF9F5',
-            surface: '#FFFFFF',
-            ink: '#1C1E21',
-            muted: '#5A6068',
-            line: '#E3DFD7',
-            accent: '#1F3A3D',
-            accentSoft: '#EDF2F2',
-            ok: '#1E6B4B',
-            okBg: '#ECF7F1',
-            bad: '#9E2A2B',
-            badBg: '#FDF1F1',
-            warn: '#8C5A12',
-            warnBg: '#FDF7EC',
+            paper: '#f7f5f0',
+            surface: '#ffffff',
+            ink: '#161616',
+            muted: '#575550',
+            line: '#dcd7cd',
+            crimson: '#9e2a2b',
+            crimsonSoft: '#f9efef',
+            sage: '#1f6246',
+            sageSoft: '#edf6f1',
+            amberNote: '#8a5812',
+            amberSoft: '#fbf5ea',
           },
         },
       },
@@ -41,179 +38,171 @@
   </script>
   <style>
     html, body {
-      background-color: #FBF9F5;
-      color: #1C1E21;
-      font-family: 'IBM Plex Sans Thai', 'Inter', sans-serif;
+      background-color: #f7f5f0;
+      color: #161616;
+      font-family: 'Sarabun', sans-serif;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
-    .editorial-card {
-      background: #FFFFFF;
-      border: 1px solid #E3DFD7;
-      border-radius: 14px;
-      box-shadow: 0 1px 2px rgba(28, 30, 33, 0.03);
+    .paper-card {
+      background: #ffffff;
+      border: 1px solid #dcd7cd;
+      border-radius: 12px;
+      box-shadow: 0 1px 2px rgba(22, 22, 22, 0.04);
     }
-    .choice-btn {
-      transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
+    .choice-card {
+      transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.06s ease;
     }
-    .choice-btn:active {
-      transform: scale(0.995);
+    .choice-card:active {
+      transform: scale(0.996);
     }
-    .nav-pill {
-      min-width: 36px;
-      height: 32px;
+    .nav-btn {
+      min-width: 34px;
+      height: 30px;
       font-variant-numeric: tabular-nums;
     }
     .tabular-nums {
       font-variant-numeric: tabular-nums;
     }
-    /* Custom subtle scrollbar for question strip */
     .strip-scroll::-webkit-scrollbar {
       height: 6px;
     }
     .strip-scroll::-webkit-scrollbar-track {
-      background: #F3EFE8;
+      background: #eeeae1;
       border-radius: 999px;
     }
     .strip-scroll::-webkit-scrollbar-thumb {
-      background: #C7C1B6;
+      background: #bdb6a8;
       border-radius: 999px;
     }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
-  <!-- Top Editorial Header -->
-  <header class="sticky top-0 z-30 bg-[#FBF9F5]/95 backdrop-blur border-b border-[#E3DFD7]">
+  <!-- Sticky Editorial Header -->
+  <header class="sticky top-0 z-30 bg-[#f7f5f0]/95 backdrop-blur border-b border-[#dcd7cd]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <div class="w-9 h-9 rounded-lg bg-[#1F3A3D] text-[#FBF9F5] flex items-center justify-center font-serif font-bold text-sm shrink-0">
-          BIO
+        <div class="w-9 h-9 rounded-lg bg-[#161616] text-[#f7f5f0] flex items-center justify-center font-mono font-semibold text-xs shrink-0">
+          M4·50
         </div>
         <div class="min-w-0">
-          <h1 class="text-sm sm:text-base font-semibold text-[#1C1E21] truncate">
-            แบบทดสอบชีววิทยา ม.4 เทอม 2 · มิวเทชั่น (100 ข้อ)
+          <h1 class="text-sm sm:text-base font-bold text-[#161616] truncate">
+            แบบทดสอบชีววิทยา ม.4 เทอม 2 · มิวเทชั่น (50 ข้อเชิงลึก)
           </h1>
-          <p class="text-[11px] sm:text-xs text-[#5A6068] truncate">
-            อ้างอิงเฉพาะสไลด์และโน้ต 10 ภาพ · สุ่มตำแหน่งตัวเลือกไร้แพทเทิร์น
+          <p class="text-[11px] sm:text-xs text-[#575550] truncate">
+            อ้างอิงเฉพาะ 10 ภาพที่กำหนด · กระจายคำตอบ ก–ง สมดุล · อธิบายรายตัวเลือกครบทั้ง 4 ข้อ
           </p>
         </div>
       </div>
 
-      <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
-        <!-- Timer Display -->
-        <div id="timerBox" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#E3DFD7] bg-white text-xs sm:text-sm font-medium tabular-nums">
-          <span class="w-2 h-2 rounded-full bg-[#1F3A3D]" id="timerDot"></span>
-          <span id="timerText">00:00</span>
+      <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
+        <div id="timerBox" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#dcd7cd] bg-white text-xs sm:text-sm font-mono font-medium tabular-nums">
+          <span id="timerDot" class="w-2 h-2 rounded-full bg-[#9e2a2b]"></span>
+          <span id="timerText">60:00</span>
         </div>
 
-        <!-- Mode Badge -->
-        <span id="modeBadge" class="hidden sm:inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-[#EDF2F2] text-[#1F3A3D] border border-[#D4E0E0]">
+        <span id="modeBadge" class="hidden sm:inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-[#f9efef] text-[#9e2a2b] border border-[#e3c3c3]">
           โหมดฝึกซ้อม
         </span>
 
-        <!-- Notes Drawer Button -->
         <button
           type="button"
-          onclick="toggleGuideModal(true)"
-          class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-[#E3DFD7] bg-white hover:bg-[#F3EFE8] text-[#1C1E21] transition"
+          onclick="toggleCheatSheet(true)"
+          class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-[#dcd7cd] bg-white hover:bg-[#eeeae1] text-[#161616] transition"
         >
-          ช็อตโน้ต &amp; เทคนิค
+          ชีตสรุป &amp; เทคนิค
         </button>
 
-        <!-- Reset Button -->
         <button
           type="button"
-          onclick="requestReset()"
-          class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-[#E3DFD7] bg-white hover:bg-[#FDF1F1] hover:border-[#E5C5C5] hover:text-[#9E2A2B] text-[#5A6068] transition"
+          onclick="openResetModal()"
+          class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-[#dcd7cd] bg-white hover:bg-[#f9efef] hover:border-[#e3c3c3] hover:text-[#9e2a2b] text-[#575550] transition"
         >
           รีเซ็ต
         </button>
       </div>
     </div>
 
-    <!-- Compact Progress Bar -->
-    <div class="w-full h-1 bg-[#EFECE5]">
-      <div id="progressBar" class="h-full bg-[#1F3A3D] transition-all duration-300" style="width: 0%;"></div>
+    <div class="w-full h-1 bg-[#e8e3d9]">
+      <div id="progressBar" class="h-full bg-[#9e2a2b] transition-all duration-300" style="width: 0%;"></div>
     </div>
   </header>
 
-  <!-- Main Container -->
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
     <!-- SETUP SCREEN -->
     <section id="setupScreen" class="space-y-6">
-      <div class="editorial-card p-6 sm:p-8">
+      <div class="paper-card p-6 sm:p-8">
         <div class="max-w-3xl">
-          <p class="text-xs uppercase tracking-widest text-[#5A6068] font-medium mb-2">
-            EXAMINATION SIMULATOR · GENETICS &amp; MUTATION
+          <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-[#9e2a2b] font-semibold mb-2">
+            MUTATION EXAMINATION · 50 QUESTIONS
           </p>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#1C1E21] leading-snug">
-            คลังข้อสอบมิวเทชั่น 100 ข้อ จากเอกสารที่กำหนด
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#161616] leading-snug">
+            คลังข้อสอบมิวเทชั่น 50 ข้อ วิเคราะห์ละเอียดระดับออกสอบจริง
           </h2>
-          <p class="mt-3 text-sm sm:text-base text-[#5A6068] leading-relaxed">
-            ออกแบบเพื่อลดการเดาโดยเฉพาะ: สับตำแหน่งตัวเลือก ก–ง ให้กระจายสมดุล (ประมาณ 25 ข้อต่อตัวเลือก)
-            ควบคุมความยาวตัวเลือกให้ใกล้เคียงกัน เลี่ยงชื่อภาษาอังกฤษยาวๆ ที่เป็นใบ้คำตอบ
-            และตรวจคำตอบทันทีพร้อมอธิบายรายตัวเลือก
+          <p class="mt-3 text-sm sm:text-base text-[#575550] leading-relaxed">
+            ครอบคลุมเฉพาะเนื้อหาจาก 10 ภาพที่กำหนด: สิ่งก่อกลายพันธุ์, มิวเทชันระดับยีนและโรค,
+            โครงสร้างโครโมโซมและ Non-disjunction, จำนวนโครโมโซม และกลุ่มอาการออโตโซม/โครโมโซมเพศ
+            พร้อมระบบสับตัวเลือกแบบสมดุล (ก–ง ละ 12–13 ข้อ) และเฉลยแยกเหตุผลทุกตัวเลือก
           </p>
         </div>
 
-        <!-- Configuration Grid -->
         <div class="mt-7 grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="p-4 rounded-xl border border-[#E3DFD7] bg-[#FBF9F5]">
-            <label class="block text-xs font-semibold text-[#5A6068] uppercase tracking-wider mb-2">
-              1. โหมดการทำข้อสอบ
-            </label>
-            <div class="space-y-2">
+          <div class="p-4 rounded-xl border border-[#dcd7cd] bg-[#f7f5f0]">
+            <div class="font-mono text-[11px] font-semibold text-[#575550] uppercase tracking-wider mb-2">
+              01 · โหมดการทำข้อสอบ
+            </div>
+            <div class="space-y-2.5">
               <label class="flex items-start gap-2.5 cursor-pointer">
-                <input type="radio" name="examMode" value="practice" checked class="mt-1 accent-[#1F3A3D]" />
+                <input type="radio" name="examMode" value="practice" checked class="mt-1 accent-[#9e2a2b]" />
                 <div>
-                  <div class="text-sm font-medium text-[#1C1E21]">โหมดฝึกซ้อม (รู้ผลทันที)</div>
-                  <div class="text-xs text-[#5A6068]">กดแล้วตรวจทันที + คำอธิบายรายตัวเลือก</div>
+                  <div class="text-sm font-semibold text-[#161616]">โหมดฝึกซ้อม (รู้ผลทันที)</div>
+                  <div class="text-xs text-[#575550]">ตรวจทันที + วิเคราะห์เหตุผลครบ 4 ตัวเลือก</div>
                 </div>
               </label>
               <label class="flex items-start gap-2.5 cursor-pointer">
-                <input type="radio" name="examMode" value="exam" class="mt-1 accent-[#1F3A3D]" />
+                <input type="radio" name="examMode" value="exam" class="mt-1 accent-[#9e2a2b]" />
                 <div>
-                  <div class="text-sm font-medium text-[#1C1E21]">โหมดสอบจริง (ดูเฉลยตอนท้าย)</div>
-                  <div class="text-xs text-[#5A6068]">จำลองห้องสอบจริง เฉลยละเอียดหลังส่ง</div>
+                  <div class="text-sm font-semibold text-[#161616]">โหมดสอบจริง (เฉลยตอนท้าย)</div>
+                  <div class="text-xs text-[#575550]">จำลองสนามสอบจริง ส่งแล้วดูเฉลยละเอียด</div>
                 </div>
               </label>
             </div>
           </div>
 
-          <div class="p-4 rounded-xl border border-[#E3DFD7] bg-[#FBF9F5]">
-            <label for="timerSelect" class="block text-xs font-semibold text-[#5A6068] uppercase tracking-wider mb-2">
-              2. โหมดจับเวลา
+          <div class="p-4 rounded-xl border border-[#dcd7cd] bg-[#f7f5f0]">
+            <label for="timerSelect" class="block font-mono text-[11px] font-semibold text-[#575550] uppercase tracking-wider mb-2">
+              02 · ตัวจับเวลา
             </label>
             <select
               id="timerSelect"
-              class="w-full rounded-lg border border-[#D8D3C8] bg-white px-3 py-2.5 text-sm text-[#1C1E21] focus:outline-none focus:border-[#1F3A3D]"
+              class="w-full rounded-lg border border-[#cfc9be] bg-white px-3 py-2.5 text-sm text-[#161616] focus:outline-none focus:border-[#9e2a2b]"
             >
-              <option value="90">90 นาที (แนะนำสำหรับ 100 ข้อ)</option>
-              <option value="60">60 นาที (เร่งสปีด)</option>
-              <option value="120">120 นาที (เผื่อวิเคราะห์ละเอียด)</option>
+              <option value="60">60 นาที (มาตรฐาน 50 ข้อ)</option>
+              <option value="45">45 นาที (จับเวลาเข้มข้น)</option>
+              <option value="90">90 นาที (วิเคราะห์ละเอียด)</option>
               <option value="0">ไม่จำกัดเวลา</option>
             </select>
-            <p class="mt-2 text-xs text-[#5A6068]">
-              เมื่อหมดเวลาจะมีกล่องแจ้งเตือนและสามารถกดส่งข้อสอบได้ทันที
+            <p class="mt-2 text-xs text-[#575550]">
+              ครบเวลาจะมีกล่องแจ้งเตือนและส่งข้อสอบอัตโนมัติ
             </p>
           </div>
 
-          <div class="p-4 rounded-xl border border-[#E3DFD7] bg-[#FBF9F5]">
-            <label for="categoryFilter" class="block text-xs font-semibold text-[#5A6068] uppercase tracking-wider mb-2">
-              3. ขอบเขตข้อสอบ
+          <div class="p-4 rounded-xl border border-[#dcd7cd] bg-[#f7f5f0]">
+            <label for="categoryFilter" class="block font-mono text-[11px] font-semibold text-[#575550] uppercase tracking-wider mb-2">
+              03 · ชุดคำถาม
             </label>
             <select
               id="categoryFilter"
-              class="w-full rounded-lg border border-[#D8D3C8] bg-white px-3 py-2.5 text-sm text-[#1C1E21] focus:outline-none focus:border-[#1F3A3D]"
+              class="w-full rounded-lg border border-[#cfc9be] bg-white px-3 py-2.5 text-sm text-[#161616] focus:outline-none focus:border-[#9e2a2b]"
             >
-              <option value="ALL">ครบทั้ง 100 ข้อ (4 หมวดย่อย)</option>
-              <option value="GENE">หมวด 1: ระดับยีนและสิ่งก่อกลายพันธุ์ (25 ข้อ)</option>
-              <option value="STRUCT">หมวด 2: โครงสร้างโครโมโซมและ Non-disjunction (25 ข้อ)</option>
-              <option value="AUTO">หมวด 3: จำนวนโครโมโซมและกลุ่มอาการออโตโซม (25 ข้อ)</option>
-              <option value="SEX">หมวด 4: กลุ่มอาการโครโมโซมเพศและการเปรียบเทียบ (25 ข้อ)</option>
+              <option value="ALL">ครบทั้ง 50 ข้อ (4 หมวดย่อย)</option>
+              <option value="GENE">หมวด 1: มิวเทชันและสิ่งก่อกลายพันธุ์ / ระดับยีน</option>
+              <option value="STRUCT">หมวด 2: โครงสร้างโครโมโซมและ Non-disjunction</option>
+              <option value="AUTO">หมวด 3: จำนวนโครโมโซมและกลุ่มอาการออโตโซม</option>
+              <option value="SEX">หมวด 4: กลุ่มอาการโครโมโซมเพศและการเปรียบเทียบ</option>
             </select>
-            <p class="mt-2 text-xs text-[#5A6068]">
-              ทุกชุดใช้การกระจายตัวเลือกถูกแบบสมดุล
+            <p class="mt-2 text-xs text-[#575550]">
+              สุ่มลำดับข้อและสับตัวเลือกใหม่ทุกครั้งที่เริ่ม
             </p>
           </div>
         </div>
@@ -221,42 +210,39 @@
         <div class="mt-7 flex flex-wrap items-center gap-3">
           <button
             type="button"
-            onclick="startExam(false)"
-            class="px-6 py-3 rounded-xl bg-[#1F3A3D] hover:bg-[#162A2C] text-white text-sm sm:text-base font-medium transition"
+            onclick="startSession('new')"
+            class="px-6 py-3 rounded-lg bg-[#9e2a2b] hover:bg-[#822122] text-white text-sm sm:text-base font-semibold transition"
           >
-            เริ่มทำแบบทดสอบ
+            เริ่มทำแบบทดสอบ 50 ข้อ
           </button>
           <button
             id="resumeBtn"
             type="button"
-            onclick="startExam(true)"
-            class="hidden px-5 py-3 rounded-xl border border-[#1F3A3D] text-[#1F3A3D] hover:bg-[#EDF2F2] text-sm sm:text-base font-medium transition"
+            onclick="startSession('resume')"
+            class="hidden px-5 py-3 rounded-lg border border-[#161616] text-[#161616] hover:bg-[#eeeae1] text-sm sm:text-base font-semibold transition"
           >
             ทำต่อจากที่ค้างไว้
           </button>
         </div>
       </div>
 
-      <!-- Study Guide Preview on Landing -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="editorial-card p-6">
-          <h3 class="font-serif text-lg font-semibold text-[#1C1E21] mb-3">ช็อตโน้ตสำคัญ (จาก 10 ภาพ)</h3>
-          <ul class="space-y-2.5 text-sm text-[#3A3E44] leading-relaxed">
-            <li><span class="font-semibold text-[#1F3A3D]">ออโตโซม Trisomy:</span> ดาวน์ (21, 1:660, แม่มาก) · เอ็ดเวิร์ด (18, 1:8,000, ศีรษะทุย, 10% เกิน 1 ปี) · พาเทา (13, 1:30,000, ปากแหว่งเพดานโหว่, นิ้วเกิน)</li>
-            <li><span class="font-semibold text-[#1F3A3D]">ออโตโซมขาดบางส่วน:</span> คริดูชาต์ (5p- แขนสั้นคู่ 5 หาย, ร้องคล้ายแมว)</li>
-            <li><span class="font-semibold text-[#1F3A3D]">โครโมโซมเพศ:</span> เทอร์เนอร์ (XO หญิง เตี้ย คอเป็นพังผืด หมัน) · ไคลน์เฟลเตอร์ (XXY ชาย สูง หน้าอกโต หมัน) · ทริปเปิลเอ็กซ์ (XXX) · จาค็อบส์ (XYY สูงมาก)</li>
-            <li><span class="font-semibold text-[#1F3A3D]">ระดับยีน:</span> Sickle cell (Missense Glu→Val), Thalassemia, Hemophilia, G6PD · Stop codon: UAA, UAG, UGA</li>
-            <li><span class="font-semibold text-[#1F3A3D]">Non-disjunction:</span> ไมโอซิส I (n+1, n+1, n-1, n-1) · ไมโอซิส II (n+1, n-1, n, n) · กล้วยหอม 3n ไม่มีเมล็ด</li>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="paper-card p-6">
+          <h3 class="text-lg font-bold text-[#161616] mb-3">กรอบเนื้อหาที่ออกสอบ (50 ข้อ)</h3>
+          <ul class="space-y-2.5 text-sm text-[#3b3935] leading-relaxed">
+            <li><span class="font-semibold text-[#9e2a2b]">1. ระดับยีน &amp; สิ่งก่อกลายพันธุ์:</span> รังสีเอกซ์ แกมมา อัลตราไวโอเลต · ควันบุหรี่ อะฟลาทอกซิน · Silent / Missense (Glu→Val) / Nonsense (UAA, UAG, UGA) · Frameshift · ซิกเคิลเซลล์ ธาลัสซีเมีย ฮีโมฟีเลีย G6PD</li>
+            <li><span class="font-semibold text-[#9e2a2b]">2. โครงสร้าง &amp; Non-disjunction:</span> Deletion, Duplication, Inversion, Reciprocal translocation · ไมโอซิส I (n+1, n+1, n-1, n-1) · ไมโอซิส II (n+1, n-1, n, n)</li>
+            <li><span class="font-semibold text-[#9e2a2b]">3. ออโตโซม &amp; จำนวนชุด:</span> Aneuploidy (2n-1, 2n+1) · Polyploidy (3n กล้วยหอมไม่มีเมล็ด) · ดาวน์ (21, 1:660) · เอ็ดเวิร์ด (18, 1:8,000, 10% เกิน 1 ปี) · พาเทา (13, 1:30,000) · คริดูชาต์ (5p-)</li>
+            <li><span class="font-semibold text-[#9e2a2b]">4. โครโมโซมเพศ:</span> เทอร์เนอร์ (XO) · ไคลน์เฟลเตอร์ (XXY) · ทริปเปิลเอ็กซ์ (XXX) · จาค็อบส์ (XYY)</li>
           </ul>
         </div>
 
-        <div class="editorial-card p-6">
-          <h3 class="font-serif text-lg font-semibold text-[#1C1E21] mb-3">เทคนิคทำข้อสอบมิวเทชั่นไม่ให้พลาด</h3>
-          <ul class="space-y-2.5 text-sm text-[#3A3E44] leading-relaxed">
-            <li><span class="font-semibold text-[#1F3A3D]">1. แยก “คู่” กับ “เพศ” ก่อน:</span> เห็นเลข 13, 18, 21, 5p- ให้ตัดกลุ่มอาการเพศทิ้งทันที</li>
-            <li><span class="font-semibold text-[#1F3A3D]">2. แยก “เกิน” กับ “ขาด”:</span> เทอร์เนอร์คือขาด X (XO) ส่วนไคลน์เฟลเตอร์/ทริปเปิลเอ็กซ์/จาค็อบส์คือเกิน 1 แท่ง</li>
-            <li><span class="font-semibold text-[#1F3A3D]">3. เช็กไมโอซิส I vs II:</span> ถ้าเซลล์ปกติ (n) หายไปเลย แปลว่าผิดที่ไมโอซิส II (เพราะโครมาทิดแยกตัวผิดเฉพาะบางคู่)</li>
-            <li><span class="font-semibold text-[#1F3A3D]">4. ระวังคำว่า “ทั้งชุด” vs “บางแท่ง”:</span> Euploidy/Polyploidy เปลี่ยนทั้งชุด (n, 2n, 3n) ส่วน Aneuploidy เปลี่ยนทีละแท่ง (2n±1)</li>
+        <div class="paper-card p-6">
+          <h3 class="text-lg font-bold text-[#161616] mb-3">กติกาต้านการเดาในชุดนี้</h3>
+          <ul class="space-y-2.5 text-sm text-[#3b3935] leading-relaxed">
+            <li><span class="font-semibold text-[#161616]">กระจายคำตอบสมดุล:</span> ตัวเลือก ก ข ค ง ถูกข้อละใกล้เคียงกัน (12–13 ข้อต่อตัวอักษร) ไม่ซ้ำแพทเทิร์นติดกัน</li>
+            <li><span class="font-semibold text-[#161616]">ความยาวกลืนกัน:</span> ตัดตัวเลือก “ทุกข้อถูก” และคุมความยาว/โทนภาษาให้ใกล้เคียงกัน</li>
+            <li><span class="font-semibold text-[#161616]">เฉลยครบ 4 ตัวเลือก:</span> ทุกข้อที่ตอบจะบอกทั้งเหตุผลที่ถูก ทำไมตัวที่เลือกผิด และทำไมตัวอื่นถึงผิด</li>
           </ul>
         </div>
       </div>
@@ -264,56 +250,52 @@
 
     <!-- EXAM SCREEN -->
     <section id="examScreen" class="hidden space-y-5">
-      <!-- Question Navigator Strip -->
-      <div class="editorial-card p-3 sm:p-4">
-        <div class="flex items-center justify-between gap-2 mb-2.5">
-          <div class="text-xs font-medium text-[#5A6068]">
-            แถบนำทางข้อสอบ · ตอบแล้ว <span id="answeredCount" class="font-semibold text-[#1C1E21] tabular-nums">0</span>/<span id="totalCount" class="tabular-nums">100</span>
+      <div class="paper-card p-3.5 sm:p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+          <div class="text-xs font-medium text-[#575550]">
+            แถบนำทาง · ตอบแล้ว <span id="answeredCount" class="font-mono font-semibold text-[#161616] tabular-nums">0</span>/<span id="totalCount" class="font-mono tabular-nums">50</span>
           </div>
-          <div class="flex items-center gap-3 text-[11px] text-[#5A6068]">
-            <span class="inline-flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#1E6B4B] inline-block"></i> ถูก</span>
-            <span class="inline-flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#9E2A2B] inline-block"></i> ผิด</span>
-            <span class="inline-flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#1F3A3D] inline-block"></i> ตอบแล้ว(สอบจริง)</span>
+          <div class="flex items-center gap-3 text-[11px] text-[#575550]">
+            <span class="inline-flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#1f6246] inline-block"></i> ถูก</span>
+            <span class="inline-flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#9e2a2b] inline-block"></i> ผิด</span>
+            <span class="inline-flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm bg-[#161616] inline-block"></i> ตอบแล้ว</span>
           </div>
         </div>
         <div id="questionNav" class="flex gap-1.5 overflow-x-auto strip-scroll pb-1"></div>
       </div>
 
-      <!-- Question Card -->
-      <div class="editorial-card p-5 sm:p-8">
-        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#EFECE5]">
-          <div class="flex items-center gap-2.5">
-            <span id="qNumberBadge" class="px-2.5 py-1 rounded-md bg-[#1F3A3D] text-white text-xs font-semibold tabular-nums">
+      <div class="paper-card p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#ece8df]">
+          <div class="flex items-center gap-2">
+            <span id="qNumberBadge" class="px-2.5 py-1 rounded bg-[#161616] text-white text-xs font-mono font-semibold tabular-nums">
               ข้อ 1
             </span>
-            <span id="qCategoryBadge" class="px-2.5 py-1 rounded-md bg-[#EDF2F2] text-[#1F3A3D] text-xs font-medium">
+            <span id="qCategoryBadge" class="px-2.5 py-1 rounded bg-[#f7f5f0] border border-[#dcd7cd] text-[#161616] text-xs font-medium">
               หมวดหมู่
             </span>
           </div>
-          <span id="qSubtag" class="text-xs text-[#5A6068]">อ้างอิงเอกสารที่กำหนด</span>
+          <span id="qSubtag" class="text-xs text-[#575550]">หัวข้อย่อย</span>
         </div>
 
-        <h2 id="qPrompt" class="mt-5 font-serif text-lg sm:text-xl font-semibold text-[#1C1E21] leading-relaxed"></h2>
+        <h2 id="qPrompt" class="mt-5 text-lg sm:text-xl font-bold text-[#161616] leading-relaxed"></h2>
 
         <div id="choicesContainer" class="mt-5 space-y-2.5"></div>
 
-        <!-- Immediate Feedback Box (Practice Mode or Post-Submit) -->
         <div id="feedbackBox" class="hidden mt-6 p-4 sm:p-5 rounded-xl border"></div>
 
-        <!-- Action Bar -->
-        <div class="mt-7 pt-5 border-t border-[#EFECE5] flex flex-wrap items-center justify-between gap-3">
+        <div class="mt-7 pt-5 border-t border-[#ece8df] flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-center gap-2">
             <button
               type="button"
               onclick="prevQuestion()"
-              class="px-4 py-2.5 rounded-lg border border-[#D8D3C8] bg-white hover:bg-[#F3EFE8] text-sm font-medium text-[#1C1E21] transition"
+              class="px-4 py-2.5 rounded-lg border border-[#cfc9be] bg-white hover:bg-[#eeeae1] text-sm font-medium text-[#161616] transition"
             >
               ← ข้อก่อนหน้า
             </button>
             <button
               type="button"
               onclick="nextQuestion()"
-              class="px-4 py-2.5 rounded-lg border border-[#D8D3C8] bg-white hover:bg-[#F3EFE8] text-sm font-medium text-[#1C1E21] transition"
+              class="px-4 py-2.5 rounded-lg border border-[#cfc9be] bg-white hover:bg-[#eeeae1] text-sm font-medium text-[#161616] transition"
             >
               ข้อถัดไป →
             </button>
@@ -322,7 +304,7 @@
           <button
             type="button"
             onclick="submitExam(false)"
-            class="px-5 py-2.5 rounded-lg bg-[#1F3A3D] hover:bg-[#162A2C] text-white text-sm font-medium transition"
+            class="px-5 py-2.5 rounded-lg bg-[#9e2a2b] hover:bg-[#822122] text-white text-sm font-semibold transition"
           >
             ส่งแบบทดสอบและดูสรุป
           </button>
@@ -332,68 +314,66 @@
 
     <!-- SUMMARY SCREEN -->
     <section id="summaryScreen" class="hidden space-y-6">
-      <div class="editorial-card p-6 sm:p-8">
+      <div class="paper-card p-6 sm:p-8">
         <div class="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <p class="text-xs uppercase tracking-widest text-[#5A6068] font-medium">EXAMINATION REPORT</p>
-            <h2 class="mt-1 font-serif text-2xl sm:text-3xl font-bold text-[#1C1E21]">สรุปผลการทำแบบทดสอบ</h2>
-            <p id="summaryMeta" class="mt-1 text-sm text-[#5A6068]"></p>
+            <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-[#9e2a2b] font-semibold">DIAGNOSTIC REPORT</p>
+            <h2 class="mt-1 text-2xl sm:text-3xl font-bold text-[#161616]">สรุปผลการทำแบบทดสอบ</h2>
+            <p id="summaryMeta" class="mt-1 text-sm text-[#575550]"></p>
           </div>
           <div class="flex flex-wrap gap-2">
             <button
+              id="retryWrongBtn"
               type="button"
-              onclick="copySummaryText()"
-              class="px-4 py-2 rounded-lg border border-[#D8D3C8] bg-white hover:bg-[#F3EFE8] text-sm font-medium text-[#1C1E21] transition"
+              onclick="retryWrongOnly()"
+              class="px-4 py-2 rounded-lg border border-[#9e2a2b] text-[#9e2a2b] hover:bg-[#f9efef] text-sm font-semibold transition"
             >
-              คัดลอกสรุปผล
+              ทบทวนเฉพาะข้อที่ผิด
             </button>
             <button
               type="button"
-              onclick="requestReset()"
-              class="px-4 py-2 rounded-lg bg-[#1F3A3D] hover:bg-[#162A2C] text-white text-sm font-medium transition"
+              onclick="openResetModal()"
+              class="px-4 py-2 rounded-lg bg-[#161616] hover:bg-[#2c2c2c] text-white text-sm font-semibold transition"
             >
-              ทำชุดใหม่ (สุ่มใหม่)
+              เริ่มชุดใหม่
             </button>
           </div>
         </div>
 
-        <!-- Score KPIs -->
         <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
-          <div class="p-4 rounded-xl bg-[#FBF9F5] border border-[#E3DFD7]">
-            <div class="text-xs text-[#5A6068]">คะแนนรวม</div>
-            <div id="kpiScore" class="mt-1 text-2xl sm:text-3xl font-bold text-[#1C1E21] tabular-nums">0/100</div>
+          <div class="p-4 rounded-xl bg-[#f7f5f0] border border-[#dcd7cd]">
+            <div class="text-xs text-[#575550]">คะแนนรวม</div>
+            <div id="kpiScore" class="mt-1 text-2xl sm:text-3xl font-mono font-bold text-[#161616] tabular-nums">0/50</div>
           </div>
-          <div class="p-4 rounded-xl bg-[#ECF7F1] border border-[#C6E5D4]">
-            <div class="text-xs text-[#1E6B4B]">ตอบถูก</div>
-            <div id="kpiCorrect" class="mt-1 text-2xl sm:text-3xl font-bold text-[#1E6B4B] tabular-nums">0</div>
+          <div class="p-4 rounded-xl bg-[#edf6f1] border border-[#bdddc9]">
+            <div class="text-xs text-[#1f6246]">ตอบถูก</div>
+            <div id="kpiCorrect" class="mt-1 text-2xl sm:text-3xl font-mono font-bold text-[#1f6246] tabular-nums">0</div>
           </div>
-          <div class="p-4 rounded-xl bg-[#FDF1F1] border border-[#F0C8C8]">
-            <div class="text-xs text-[#9E2A2B]">ตอบผิด / ไม่ได้ตอบ</div>
-            <div id="kpiWrong" class="mt-1 text-2xl sm:text-3xl font-bold text-[#9E2A2B] tabular-nums">0</div>
+          <div class="p-4 rounded-xl bg-[#f9efef] border border-[#e6c4c4]">
+            <div class="text-xs text-[#9e2a2b]">ตอบผิด / ไม่ได้ตอบ</div>
+            <div id="kpiWrong" class="mt-1 text-2xl sm:text-3xl font-mono font-bold text-[#9e2a2b] tabular-nums">0</div>
           </div>
-          <div class="p-4 rounded-xl bg-[#FBF9F5] border border-[#E3DFD7]">
-            <div class="text-xs text-[#5A6068]">จุดอ่อนที่สุด</div>
-            <div id="kpiWeakest" class="mt-1 text-sm sm:text-base font-semibold text-[#1C1E21] leading-snug">-</div>
+          <div class="p-4 rounded-xl bg-[#f7f5f0] border border-[#dcd7cd]">
+            <div class="text-xs text-[#575550]">จุดอ่อนที่สุด</div>
+            <div id="kpiWeakest" class="mt-1 text-sm sm:text-base font-bold text-[#161616] leading-snug">-</div>
           </div>
         </div>
 
-        <!-- Category Breakdown -->
         <div class="mt-7">
-          <h3 class="font-serif text-lg font-semibold text-[#1C1E21] mb-3">แยกคะแนนตามหมวดหมู่</h3>
+          <h3 class="text-lg font-bold text-[#161616] mb-3">แยกคะแนนและแนวทางทบทวนตามหมวด</h3>
           <div id="categoryBreakdown" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
         </div>
       </div>
 
-      <!-- Wrong Questions & Review Plan -->
-      <div class="editorial-card p-6 sm:p-8">
+      <div class="paper-card p-6 sm:p-8">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-          <h3 class="font-serif text-xl font-semibold text-[#1C1E21]">รายการข้อที่ผิดและวิธีทบทวน</h3>
+          <h3 class="text-xl font-bold text-[#161616]">เฉลยละเอียดรายข้อ</h3>
           <div class="flex gap-2">
             <button
               type="button"
               onclick="renderReviewList('wrong')"
               id="filterWrongBtn"
-              class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[#1F3A3D] text-white"
+              class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#161616] text-white"
             >
               เฉพาะข้อที่ผิด
             </button>
@@ -401,7 +381,7 @@
               type="button"
               onclick="renderReviewList('all')"
               id="filterAllBtn"
-              class="px-3 py-1.5 rounded-lg text-xs font-medium border border-[#D8D3C8] bg-white text-[#1C1E21]"
+              class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[#cfc9be] bg-white text-[#161616]"
             >
               ดูทั้งหมด
             </button>
@@ -412,723 +392,963 @@
     </section>
   </main>
 
-  <!-- Inline Toast / Message Box (No alert/confirm) -->
-  <div id="toastBox" class="hidden fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-xl bg-[#1C1E21] text-white text-sm shadow-lg"></div>
+  <!-- Toast -->
+  <div id="toastBox" class="hidden fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-xl bg-[#161616] text-white text-sm shadow-lg"></div>
 
-  <!-- Confirm Reset Modal -->
-  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4">
-    <div class="editorial-card max-w-md w-full p-6">
-      <h3 class="font-serif text-lg font-semibold text-[#1C1E21]">ยืนยันการรีเซ็ตแบบทดสอบ?</h3>
-      <p class="mt-2 text-sm text-[#5A6068]">
-        ความคืบหน้าและคำตอบที่บันทึกไว้จะถูกล้างทั้งหมด และคุณจะกลับไปหน้าตั้งค่าเริ่มต้น
+  <!-- Reset Modal -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
+    <div class="paper-card max-w-md w-full p-6">
+      <h3 class="text-lg font-bold text-[#161616]">ยืนยันการรีเซ็ตแบบทดสอบ?</h3>
+      <p class="mt-2 text-sm text-[#575550]">
+        คำตอบและความคืบหน้าปัจจุบันจะถูกล้างทั้งหมด และกลับสู่หน้าตั้งค่าเริ่มต้น
       </p>
       <div class="mt-5 flex justify-end gap-2">
-        <button
-          type="button"
-          onclick="closeResetModal()"
-          class="px-4 py-2 rounded-lg border border-[#D8D3C8] text-sm font-medium text-[#1C1E21]"
-        >
+        <button type="button" onclick="closeResetModal()" class="px-4 py-2 rounded-lg border border-[#cfc9be] text-sm font-medium text-[#161616]">
           ยกเลิก
         </button>
-        <button
-          type="button"
-          onclick="confirmReset()"
-          class="px-4 py-2 rounded-lg bg-[#9E2A2B] text-white text-sm font-medium"
-        >
+        <button type="button" onclick="confirmReset()" class="px-4 py-2 rounded-lg bg-[#9e2a2b] text-white text-sm font-semibold">
           ยืนยันรีเซ็ต
         </button>
       </div>
     </div>
   </div>
 
-  <!-- Time Up Modal -->
-  <div id="timeUpModal" class="hidden fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
-    <div class="editorial-card max-w-md w-full p-6">
-      <h3 class="font-serif text-xl font-semibold text-[#9E2A2B]">หมดเวลาทำข้อสอบแล้ว</h3>
-      <p class="mt-2 text-sm text-[#5A6068]">
-        ครบกำหนดเวลาที่ตั้งไว้ ระบบจะสรุปคะแนนและเฉลยละเอียดจากคำตอบที่คุณเลือกไปแล้ว
+  <!-- Timeout Modal -->
+  <div id="timeoutModal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+    <div class="paper-card max-w-md w-full p-6">
+      <h3 class="text-xl font-bold text-[#9e2a2b]">หมดเวลาทำข้อสอบแล้ว</h3>
+      <p class="mt-2 text-sm text-[#575550]">
+        ครบกำหนดเวลาที่ตั้งไว้ ระบบจะส่งข้อสอบและสรุปผลจากคำตอบที่คุณเลือกไปแล้วโดยอัตโนมัติ
       </p>
       <div class="mt-5 flex justify-end">
-        <button
-          type="button"
-          onclick="closeTimeUpAndSubmit()"
-          class="px-5 py-2.5 rounded-lg bg-[#1F3A3D] text-white text-sm font-medium"
-        >
-          ดูสรุปคะแนนทันที
+        <button type="button" onclick="closeTimeoutAndSubmit()" class="px-5 py-2.5 rounded-lg bg-[#161616] text-white text-sm font-semibold">
+          ดูสรุปคะแนน
         </button>
       </div>
     </div>
   </div>
 
-  <!-- Study Guide Modal -->
-  <div id="guideModal" class="hidden fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4">
-    <div class="editorial-card max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-7">
-      <div class="flex items-center justify-between pb-3 border-b border-[#EFECE5]">
-        <h3 class="font-serif text-xl font-semibold text-[#1C1E21]">ช็อตโน้ต วิธีจำ และเทคนิคทำข้อสอบ</h3>
-        <button
-          type="button"
-          onclick="toggleGuideModal(false)"
-          class="px-3 py-1 rounded-lg border border-[#D8D3C8] text-xs font-medium text-[#5A6068]"
-        >
+  <!-- Cheat Sheet & Exam Technique Modal -->
+  <div id="cheatModal" class="hidden fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
+    <div class="paper-card max-w-2xl w-full max-h-[86vh] overflow-y-auto p-6 sm:p-7">
+      <div class="flex items-center justify-between pb-3 border-b border-[#ece8df]">
+        <h3 class="text-xl font-bold text-[#161616]">ชีตสรุปมิวเทชั่น &amp; เทคนิคทำข้อสอบ</h3>
+        <button type="button" onclick="toggleCheatSheet(false)" class="px-3 py-1 rounded-lg border border-[#cfc9be] text-xs font-semibold text-[#575550]">
           ปิด
         </button>
       </div>
-      <div class="mt-4 space-y-4 text-sm text-[#3A3E44] leading-relaxed">
-        <div>
-          <h4 class="font-semibold text-[#1F3A3D] mb-1">กลุ่มอาการออโตโซม (ตามสไลด์)</h4>
-          <p>• <strong>ดาวน์ (Trisomy 21):</strong> 1:660 แม่มาก กะโหลกกลม ท้ายทอยแบน ตัวนิ่ม ดั้งแบน ตาชี้ขึ้น ลิ้นจุกปาก นิ้วสั้นป้อม ลายมือขาด</p>
-          <p>• <strong>เอ็ดเวิร์ด (Trisomy 18):</strong> 1:8,000 ศีรษะทุย ตาเล็ก คางเล็ก กล้ามเนื้อเกร็ง หัวใจ 60–80% ไต/ปัสสาวะ 10% เกิน 1 ปี</p>
-          <p>• <strong>พาเทา (Trisomy 13):</strong> 1:30,000 ปากแหว่งเพดานโหว่ แนวกลางลำตัวผิดปกติ นิ้วเกิน มือกำแน่น 80–90% มักไม่อยู่</p>
-          <p>• <strong>คริดูชาต์ (5p-):</strong> แขนสั้นคู่ 5 หาย หน้ากลม ใบหูต่ำ ร้องแหลมคล้ายเสียงแมว</p>
+      <div class="mt-4 space-y-4 text-sm text-[#3b3935] leading-relaxed">
+        <div class="p-3.5 rounded-lg bg-[#f7f5f0] border border-[#dcd7cd]">
+          <h4 class="font-bold text-[#9e2a2b] mb-1">1. ระดับยีน &amp; สิ่งก่อกลายพันธุ์</h4>
+          <p>• <strong>รังสี:</strong> เอกซ์ · แกมมา · อัลตราไวโอเลต | <strong>สารเคมี:</strong> ควันบุหรี่ · อะฟลาทอกซิน (ก่อมะเร็งรุนแรง)</p>
+          <p>• <strong>การแทนที่คู่เบส:</strong> เงียบ (ไม่เปลี่ยนกรดอะมิโน) · เปลี่ยนความหมาย (ซิกเคิลเซลล์ Glu→Val) · รหัสหยุด (UAA, UAG, UGA)</p>
+          <p>• <strong>เฟรมชิฟต์:</strong> แทรกเพิ่ม (สายยาวขึ้น) · ลดลง (สายสั้นลง) | <strong>โรค:</strong> ซิกเคิลเซลล์ · ธาลัสซีเมีย · ฮีโมฟีเลีย · G6PD</p>
         </div>
-        <div>
-          <h4 class="font-semibold text-[#1F3A3D] mb-1">กลุ่มอาการโครโมโซมเพศ</h4>
-          <p>• <strong>เทอร์เนอร์ (XO):</strong> หญิง เตี้ย อกกว้าง หัวนมห่าง คอเป็นพังผืด ไม่มีประจำเดือน หมัน</p>
-          <p>• <strong>ไคลน์เฟลเตอร์ (XXY):</strong> ชาย ~1.3:1,000 สูง หน้าอกโต หมัน</p>
-          <p>• <strong>ทริปเปิลเอ็กซ์ (XXX):</strong> ตาห่าง รอบหัวเล็ก กล้ามเนื้ออ่อนแรง พฤติกรรม/อารมณ์</p>
-          <p>• <strong>จาค็อบส์ (XYY):</strong> สูงกว่าปกติ รอบหัวใหญ่ ควบคุมอารมณ์ยาก กล้ามเนื้อมัดใหญ่ช้า</p>
+        <div class="p-3.5 rounded-lg bg-[#f7f5f0] border border-[#dcd7cd]">
+          <h4 class="font-bold text-[#9e2a2b] mb-1">2. โครงสร้างโครโมโซม &amp; Non-disjunction</h4>
+          <p>• <strong>โครงสร้าง:</strong> หายไป (ABCDE→ABC) · ทำซ้ำ (ABCDEF→ABABCDEF) · สลับตำแหน่ง (ABCD→ADCB) · เคลื่อนย้ายต่างคู่</p>
+          <p>• <strong>ไมโอซิส I ผิดปกติ:</strong> n+1, n+1, n-1, n-1 | <strong>ไมโอซิส II ผิดปกติ:</strong> n+1, n-1, n, n</p>
         </div>
-        <div>
-          <h4 class="font-semibold text-[#1F3A3D] mb-1">ระดับยีน &amp; โครโมโซม</h4>
-          <p>• <strong>Stop codon:</strong> UAA, UAG, UGA · <strong>Sickle cell:</strong> Missense (Glu→Val)</p>
-          <p>• <strong>โครงสร้าง:</strong> Deletion หาย, Duplication ซ้ำ, Inversion สลับ, Reciprocal translocation ย้ายต่างคู่</p>
-          <p>• <strong>Non-disjunction:</strong> ไมโอซิส I (n+1, n+1, n-1, n-1) · ไมโอซิส II (n+1, n-1, n, n) · กล้วยหอม 3n ไม่มีเมล็ด</p>
+        <div class="p-3.5 rounded-lg bg-[#f7f5f0] border border-[#dcd7cd]">
+          <h4 class="font-bold text-[#9e2a2b] mb-1">3. ออโตโซม &amp; โครโมโซมเพศ</h4>
+          <p>• <strong>ดาวน์ (21):</strong> 1:660 แม่มาก ลายมือขาด ลิ้นจุกปาก | <strong>เอ็ดเวิร์ด (18):</strong> 1:8,000 ศีรษะทุย คางเล็ก 10% เกิน 1 ปี</p>
+          <p>• <strong>พาเทา (13):</strong> 1:30,000 ปากแหว่งเพดานโหว่ นิ้วเกิน 80–90% ไม่อยู่ | <strong>คริดูชาต์ (5p-):</strong> เสียงแมว ใบหูต่ำ</p>
+          <p>• <strong>เทอร์เนอร์ (XO):</strong> หญิง เตี้ย คอพังผืด หมัน | <strong>ไคลน์เฟลเตอร์ (XXY):</strong> ชาย ~1.3:1,000 สูง หน้าอกโต หมัน</p>
+          <p>• <strong>ทริปเปิลเอ็กซ์ (XXX):</strong> ตาห่าง รอบหัวเล็ก | <strong>จาค็อบส์ (XYY):</strong> สูงมาก รอบหัวใหญ่ อารมณ์ควบคุมยาก</p>
+        </div>
+        <div class="p-3.5 rounded-lg bg-[#fbf5ea] border border-[#e6d3b1]">
+          <h4 class="font-bold text-[#8a5812] mb-1">เทคนิคตัดตัวเลือก 3 จังหวะ</h4>
+          <p>จังหวะ 1: แยก “ยีน” vs “โครโมโซม” · จังหวะ 2: แยก “ออโตโซม” vs “เพศ” · จังหวะ 3: แยก “เกิน/ซ้ำ” vs “ขาด/หาย”</p>
         </div>
       </div>
     </div>
   </div>
 
   <script>
-    /**
-     * Category metadata strictly aligned with the 4 requested sub-sections (25 questions each = 100).
-     */
     const CATEGORIES = {
       GENE: {
-        id: 'GENE',
-        name: 'ระดับยีนและสิ่งก่อกลายพันธุ์',
-        reviewTip: 'ทบทวนความต่างระหว่าง Silent / Missense / Nonsense (UAA, UAG, UGA), โรค 4 ชนิด (Sickle cell, Thalassemia, Hemophilia, G6PD) และรังสี/สารเคมีก่อมะเร็ง',
-        note: 'จำง่าย: Missense = เปลี่ยนตัว (Glu→Val) | Nonsense = หยุด (UAA, UAG, UGA) | Frameshift = เพิ่ม/ลดเบส',
+        name: 'มิวเทชันระดับยีนและสิ่งก่อกลายพันธุ์',
+        tip: 'ทบทวนรหัสหยุด UAA, UAG, UGA จุดเปลี่ยน Glu→Val ของซิกเคิลเซลล์ และอาการเฉพาะของโรคระดับยีนทั้ง 4 ชนิด',
+        note: 'ช็อตโน้ต: เงียบ = คงเดิม · เปลี่ยนความหมาย = Glu→Val · หยุด = UAA/UAG/UGA',
       },
       STRUCT: {
-        id: 'STRUCT',
         name: 'โครงสร้างโครโมโซมและ Non-disjunction',
-        reviewTip: 'วาดแผนภาพลำดับตัวอักษร ABCDE เทียบ Deletion/Duplication/Inversion/Reciprocal translocation และแยกผลเซลล์สืบพันธุ์ของไมโอซิส I กับ II',
-        note: 'ไมโอซิส I = พลาดทั้ง 4 เซลล์ (n+1, n+1, n-1, n-1) | ไมโอซิส II = มี n ปกติปน (n+1, n-1, n, n)',
+        tip: 'เทียบลำดับตัวอักษรของโครงสร้างทั้ง 4 แบบ และนับจำนวนเซลล์ปกติ (n) ในไมโอซิส I เทียบกับไมโอซิส II',
+        note: 'ช็อตโน้ต: ไมโอซิส I พลาดหมด 4 เซลล์ · ไมโอซิส II เหลือ n ปกติ 2 เซลล์',
       },
       AUTO: {
-        id: 'AUTO',
         name: 'จำนวนโครโมโซมและกลุ่มอาการออโตโซม',
-        reviewTip: 'เทียบตาราง Trisomy 21 (ดาวน์), Trisomy 18 (เอ็ดเวิร์ด), Trisomy 13 (พาเทา), คริดูชาต์ (5p-) และแยก Aneuploidy กับ Euploidy/Polyploidy',
-        note: '21 = ลายมือขาด/ลิ้นจุก | 18 = ศีรษะทุย/10% เกิน 1 ปี | 13 = ปากแหว่ง/นิ้วเกิน | 5p- = เสียงแมว',
+        tip: 'แยกความต่างระหว่างแอนูพลอยดี (2n±1) กับพอลีพลอยดี (3n) และจำตัวเลขสัดส่วนของดาวน์ เอ็ดเวิร์ด พาเทา และคริดูชาต์',
+        note: 'ช็อตโน้ต: 21 ลายมือขาด · 18 ศีรษะทุย · 13 ปากแหว่ง · 5p- เสียงแมว',
       },
       SEX: {
-        id: 'SEX',
         name: 'กลุ่มอาการโครโมโซมเพศและการเปรียบเทียบ',
-        reviewTip: 'แยกเพศพื้นฐานของแต่ละกลุ่มอาการก่อน แล้วจับคู่ลักษณะเด่น (XO คอพังผืด, XXY หน้าอกโต, XXX ตาห่าง, XYY สูงมาก/อารมณ์)',
-        note: 'หญิงขาด X = เทอร์เนอร์ (หมัน) | ชายเกิน X = ไคลน์เฟลเตอร์ (หมัน) | เกิน Y = จาค็อบส์',
+        tip: 'ตรวจเพศตั้งต้นและแท่งที่เกิน/ขาดก่อนเสมอ โดยเฉพาะความต่างระหว่าง XO (หมัน) XXY (หมัน) XXX และ XYY',
+        note: 'ช็อตโน้ต: XO คอพังผืด · XXY หน้าอกโต · XXX ตาห่าง · XYY สูงมาก',
       },
     };
 
-    /**
-     * Build 100 grounded questions strictly from the 10 reference images.
-     * Note on option length & English names: kept balanced and concise in Thai to prevent guessing.
-     */
-    function buildQuestionBank() {
-      const bank = [];
-      let idCounter = 1;
-
-      const addQ = (cat, subtag, prompt, correct, distractors, whyCorrect, whyOthers, tip) => {
-        bank.push({
-          id: idCounter++,
-          cat,
-          subtag,
-          prompt,
-          correct,
-          distractors, // array of 3 balanced distractors
-          whyCorrect,
-          whyOthers, // map keyed by distractor text or array aligned after shuffle
-          tip,
-        });
-      };
-
-      // Helper to create balanced distractors for syndrome/condition queries
-      const syndromes = [
-        'กลุ่มอาการดาวน์',
-        'กลุ่มอาการเอ็ดเวิร์ด',
-        'กลุ่มอาการพาเทา',
-        'กลุ่มอาการคริดูชาต์',
-        'กลุ่มอาการเทอร์เนอร์',
-        'กลุ่มอาการไคลน์เฟลเตอร์',
-        'ทริปเปิลเอ็กซ์ ซินโดรม',
-        'จาค็อบส์ ซินโดรม',
-      ];
-
-      const geneDiseases = [
-        'โลหิตจางชนิดซิกเคิลเซลล์',
-        'โรคธาลัสซีเมีย',
-        'โรคฮีโมฟีเลีย',
-        'โรคพร่องเอนไซม์ G6PD',
-      ];
-
-      // =========================================================
-      // CATEGORY 1: GENE (25 questions)
-      // =========================================================
-      addQ(
-        'GENE', 'มิวเทชันระดับยีน',
-        'ข้อใดอธิบายความหมายของมิวเทชันได้ตรงตามโน้ตสรุปที่สุด',
-        'การเปลี่ยนสารพันธุกรรมที่ส่งผลต่อลักษณะแสดงออก',
-        [
-          'การแบ่งเซลล์ที่ทำให้จำนวนโครโมโซมลดลงครึ่งหนึ่ง',
-          'การสร้างโปรตีนสำรองเมื่อร่างกายขาดสารอาหาร',
-          'การจับคู่ของเบสในสายดีเอ็นเอระหว่างการสังเคราะห์',
+    // Exactly 50 deeply grounded questions strictly from the 10 provided images
+    const QUESTION_BANK = [
+      // GENE (13 questions)
+      {
+        id: 1, cat: 'GENE', subtag: 'นิยามมิวเทชัน',
+        prompt: 'ตามโน้ตสรุป มิวเทชันหมายถึงกระบวนการใดและส่งผลต่อสิ่งมีชีวิตอย่างไร',
+        correct: 'การเปลี่ยนสารพันธุกรรมที่อาจถ่ายทอดและกระทบฟีโนไทป์',
+        distractors: [
+          'การลดจำนวนโครโมโซมลงครึ่งหนึ่งเพื่อสร้างเซลล์สืบพันธุ์',
+          'การปรับตัวชั่วคราวของเอนไซม์เมื่ออุณหภูมิเปลี่ยนแปลง',
+          'การจับคู่เบสชั่วคราวระหว่างการสังเคราะห์อาร์เอ็นเอ',
         ],
-        'ตามโน้ต มิวเทชันคือการเปลี่ยนสารพันธุกรรม (DNA หรือโครโมโซม) ที่อาจส่งผลต่อฟีโนไทป์',
-        {
-          'การแบ่งเซลล์ที่ทำให้จำนวนโครโมโซมลดลงครึ่งหนึ่ง': 'เป็นลักษณะของการแบ่งไมโอซิส ไม่ใช่นิยามของมิวเทชัน',
-          'การสร้างโปรตีนสำรองเมื่อร่างกายขาดสารอาหาร': 'เป็นการปรับตัวชั่วคราว ไม่ใช่การเปลี่ยนสารพันธุกรรม',
-          'การจับคู่ของเบสในสายดีเอ็นเอระหว่างการสังเคราะห์': 'เป็นกลไกปกติของการจำลองดีเอ็นเอ',
+        whyCorrect: 'โน้ตระบุว่ามิวเทชันคือการเปลี่ยนสารพันธุกรรม (ดีเอ็นเอหรือโครโมโซม) ที่อาจถ่ายทอดและส่งผลต่อลักษณะแสดงออก',
+        whyOthers: {
+          'การลดจำนวนโครโมโซมลงครึ่งหนึ่งเพื่อสร้างเซลล์สืบพันธุ์': 'เป็นผลของการแบ่งไมโอซิสปกติ ไม่ใช่นิยามของมิวเทชัน',
+          'การปรับตัวชั่วคราวของเอนไซม์เมื่ออุณหภูมิเปลี่ยนแปลง': 'เป็นการตอบสนองทางสรีรวิทยา ไม่ใช่การเปลี่ยนสารพันธุกรรม',
+          'การจับคู่เบสชั่วคราวระหว่างการสังเคราะห์อาร์เอ็นเอ': 'เป็นกลไกปกติของการถ่ายทอดข้อมูล ไม่ใช่มิวเทชัน',
         },
-        'จำสั้นๆ: มิวเทชัน = เปลี่ยนสารพันธุกรรม → กระทบฟีโนไทป์'
-      );
-
-      addQ(
-        'GENE', 'สิ่งก่อกลายพันธุ์',
-        'กลุ่มใดจัดเป็นสิ่งก่อกลายพันธุ์ประเภทสารเคมีตามเอกสาร',
-        'ควันบุหรี่และอะฟลาทอกซิน',
-        [
+        note: 'มิวเทชัน = เปลี่ยนสารพันธุกรรม → อาจกระทบฟีโนไทป์',
+      },
+      {
+        id: 2, cat: 'GENE', subtag: 'สิ่งก่อกลายพันธุ์',
+        prompt: 'ข้อใดจัดเป็นสิ่งก่อกลายพันธุ์ประเภทสารเคมีตามเอกสารทั้งหมด',
+        correct: 'สารในควันบุหรี่และอะฟลาทอกซิน',
+        distractors: [
           'รังสีเอกซ์และรังสีแกมมา',
           'รังสีอัลตราไวโอเลตและรังสีเอกซ์',
           'รังสีแกมมาและรังสีอัลตราไวโอเลต',
         ],
-        'เอกสารระบุว่าสารเคมีก่อกลายพันธุ์ ได้แก่ ควันบุหรี่และอะฟลาทอกซิน (ก่อมะเร็งรุนแรง)',
-        {
-          'รังสีเอกซ์และรังสีแกมมา': 'ทั้งสองอย่างจัดเป็นกลุ่มรังสี ไม่ใช่สารเคมี',
-          'รังสีอัลตราไวโอเลตและรังสีเอกซ์': 'เป็นกลุ่มรังสีเช่นกัน',
-          'รังสีแกมมาและรังสีอัลตราไวโอเลต': 'เป็นกลุ่มรังสีเช่นกัน',
+        whyCorrect: 'โน้ตแยกสิ่งก่อกลายพันธุ์เป็นรังสีและสารเคมี โดยสารเคมีคือสารในควันบุหรี่และอะฟลาทอกซิน',
+        whyOthers: {
+          'รังสีเอกซ์และรังสีแกมมา': 'จัดเป็นกลุ่มรังสี ไม่ใช่สารเคมี',
+          'รังสีอัลตราไวโอเลตและรังสีเอกซ์': 'จัดเป็นกลุ่มรังสีทั้งคู่',
+          'รังสีแกมมาและรังสีอัลตราไวโอเลต': 'จัดเป็นกลุ่มรังสีทั้งคู่',
         },
-        'แยกหมวดก่อน: รังสี (X, แกมมา, UV) vs เคมี (ควันบุหรี่, อะฟลาทอกซิน)'
-      );
-
-      addQ(
-        'GENE', 'สิ่งก่อกลายพันธุ์',
-        'ข้อใดเป็นกลุ่มรังสีที่จัดเป็นสิ่งก่อกลายพันธุ์ตามโน้ต',
-        'รังสีเอกซ์ แกมมา และอัลตราไวโอเลต',
-        [
-          'รังสีความร้อน แสงสว่าง และคลื่นเสียง',
+        note: 'เคมี = ควันบุหรี่ + อะฟลาทอกซิน',
+      },
+      {
+        id: 3, cat: 'GENE', subtag: 'สิ่งก่อกลายพันธุ์',
+        prompt: 'ข้อใดระบุกลุ่มรังสีก่อกลายพันธุ์ได้ครบถ้วนตามโน้ต',
+        correct: 'รังสีเอกซ์ รังสีแกมมา และรังสีอัลตราไวโอเลต',
+        distractors: [
+          'รังสีความร้อน คลื่นเสียง และแสงสว่าง',
           'รังสีอินฟราเรด คลื่นวิทยุ และไมโครเวฟ',
-          'รังสีความร้อน รังสีแม่เหล็ก และแสงขาว',
+          'รังสีแม่เหล็ก รังสีความร้อน และแสงขาว',
         ],
-        'โน้ตระบุชัดว่า รังสีเอกซ์ รังสีแกมมา และรังสีอัลตราไวโอเลต เป็นสิ่งก่อกลายพันธุ์',
-        {
-          'รังสีความร้อน แสงสว่าง และคลื่นเสียง': 'ไม่ได้ถูกระบุเป็นสิ่งก่อกลายพันธุ์ในเอกสาร',
-          'รังสีอินฟราเรด คลื่นวิทยุ และไมโครเวฟ': 'อยู่นอกเหนือรายการในเอกสาร',
-          'รังสีความร้อน รังสีแม่เหล็ก และแสงขาว': 'ไม่ใช่รังสีก่อกลายพันธุ์ตามโน้ต',
+        whyCorrect: 'โน้ตระบุชัดว่าสิ่งก่อกลายพันธุ์กลุ่มรังสีคือรังสีเอกซ์ รังสีแกมมา และรังสีอัลตราไวโอเลต',
+        whyOthers: {
+          'รังสีความร้อน คลื่นเสียง และแสงสว่าง': 'ไม่ได้ถูกระบุเป็นรังสีก่อกลายพันธุ์ในโน้ต',
+          'รังสีอินฟราเรด คลื่นวิทยุ และไมโครเวฟ': 'อยู่นอกขอบเขตข้อมูลในเอกสาร',
+          'รังสีแม่เหล็ก รังสีความร้อน และแสงขาว': 'ไม่ใช่รายการรังสีก่อกลายพันธุ์ตามโน้ต',
         },
-        'จำ 3 รังสีในโน้ต: เอกซ์ · แกมมา · ยูวี'
-      );
-
-      addQ(
-        'GENE', 'การแทนที่คู่เบส',
-        'การเปลี่ยนเบสแล้วได้กรดอะมิโนตัวเดิมเนื่องจากรหัสซ้ำ ตรงกับข้อใด',
-        'การกลายแบบเงียบ',
-        [
+        note: 'รังสีในโน้ต: เอกซ์ · แกมมา · อัลตราไวโอเลต',
+      },
+      {
+        id: 4, cat: 'GENE', subtag: 'การแทนที่คู่เบส',
+        prompt: 'การเปลี่ยนเบสแล้วได้กรดอะมิโนตัวเดิมเนื่องจากรหัสซ้ำ ตรงกับข้อใด',
+        correct: 'การกลายแบบเงียบ',
+        distractors: [
           'การกลายแบบเปลี่ยนความหมาย',
           'การกลายแบบรหัสหยุด',
-          'การเลื่อนกรอบการอ่าน',
+          'การเลื่อนกรอบการอ่านแบบเพิ่มเบส',
         ],
-        'การเปลี่ยนเบสแต่ได้กรดอะมิโนตัวเดิม ไม่กระทบสายโปรตีน คือการกลายแบบเงียบ',
-        {
+        whyCorrect: 'รหัสพันธุกรรมมีโคดอนซ้ำ ทำให้เปลี่ยนเบสได้โดยไม่เปลี่ยนลำดับกรดอะมิโน',
+        whyOthers: {
           'การกลายแบบเปลี่ยนความหมาย': 'เปลี่ยนเบสแล้วได้กรดอะมิโนตัวใหม่',
           'การกลายแบบรหัสหยุด': 'เปลี่ยนเบสแล้วเกิดรหัสหยุดการแปล',
-          'การเลื่อนกรอบการอ่าน': 'เกิดจากการเพิ่มหรือลดนิวคลีโอไไทด์',
+          'การเลื่อนกรอบการอ่านแบบเพิ่มเบส': 'เกิดจากการแทรกเพิ่มนิวคลีโอไไทด์ ไม่ใช่การแทนที่คู่เบส',
         },
-        'เงียบ = ไม่เปลี่ยนกรดอะมิโน'
-      );
-
-      addQ(
-        'GENE', 'การแทนที่คู่เบส',
-        'การเปลี่ยนเบสที่ทำให้เกิดรหัสหยุดการแปล ตรงกับรหัสชุดใดตามโน้ต',
-        'UAA, UAG, UGA',
-        [
-          'AUG, UUU, CCC',
-          'UAA, AUG, GGG',
-          'UAG, AAA, UUU',
+        note: 'เงียบ = เปลี่ยนเบสแต่ไม่เปลี่ยนกรดอะมิโน',
+      },
+      {
+        id: 5, cat: 'GENE', subtag: 'การแทนที่คู่เบส',
+        prompt: 'รหัสหยุดการแปลที่ระบุในโน้ตคือชุดใด',
+        correct: 'UAA, UAG และ UGA',
+        distractors: [
+          'AUG, UUU และ CCC',
+          'UAA, AUG และ GGG',
+          'UAG, AAA และ UUU',
         ],
-        'โน้ตระบุรหัสหยุด (stop codon) คือ UAA, UAG และ UGA',
-        {
-          'AUG, UUU, CCC': 'มีรหัสเริ่มต้นและรหัสกรดอะมิโนปนอยู่',
-          'UAA, AUG, GGG': 'AUG เป็นรหัสเริ่มต้น ไม่ใช่รหัสหยุด',
-          'UAG, AAA, UUU': 'AAA และ UUU ไม่ใช่รหัสหยุดตามโน้ต',
+        whyCorrect: 'โน้ตระบุรหัสหยุด (stop codon) ไว้ชัดเจนคือ UAA, UAG และ UGA',
+        whyOthers: {
+          'AUG, UUU และ CCC': 'ไม่มีรหัสหยุดตามที่โน้ตกำหนด',
+          'UAA, AUG และ GGG': 'AUG เป็นรหัสเริ่มต้น ไม่ใช่รหัสหยุด',
+          'UAG, AAA และ UUU': 'AAA และ UUU เป็นรหัสกรดอะมิโน ไม่ใช่รหัสหยุด',
         },
-        'จำรหัสหยุด 3 ตัว: UAA · UAG · UGA'
-      );
-
-      addQ(
-        'GENE', 'การแทนที่คู่เบส',
-        'การเปลี่ยนเบสที่ทำให้กำหนดกรดอะมิโนตัวใหม่แทนตัวเดิม เรียกว่าอะไร',
-        'การกลายแบบเปลี่ยนความหมาย',
-        [
+        note: 'รหัสหยุด: UAA · UAG · UGA',
+      },
+      {
+        id: 6, cat: 'GENE', subtag: 'การแทนที่คู่เบส',
+        prompt: 'การเปลี่ยนเบสที่ทำให้เกิดรหัสหยุดก่อนกำหนดจัดเป็นการกลายแบบใด',
+        correct: 'การกลายแบบรหัสหยุด',
+        distractors: [
           'การกลายแบบเงียบ',
-          'การกลายแบบรหัสหยุด',
-          'การขาดหายของแขนโครโมโซม',
+          'การกลายแบบเปลี่ยนความหมาย',
+          'การเคลื่อนย้ายต่างคู่',
         ],
-        'การเปลี่ยนเบสแล้วได้กรดอะมิโนตัวใหม่ คือการกลายแบบเปลี่ยนความหมาย',
-        {
-          'การกลายแบบเงียบ': 'ได้กรดอะมิโนตัวเดิม',
-          'การกลายแบบรหัสหยุด': 'เกิดรหัสหยุดก่อนกำหนด',
-          'การขาดหายของแขนโครโมโซม': 'เป็นระดับโครโมโซม ไม่ใช่ระดับยีน',
+        whyCorrect: 'การเปลี่ยนเบสแล้วเกิดรหัสหยุดการแปลคือการกลายแบบรหัสหยุด',
+        whyOthers: {
+          'การกลายแบบเงียบ': 'กรดอะมิโนยังคงเป็นตัวเดิม',
+          'การกลายแบบเปลี่ยนความหมาย': 'เปลี่ยนเป็นกรดอะมิโนตัวใหม่',
+          'การเคลื่อนย้ายต่างคู่': 'เป็นมิวเทชันระดับโครงสร้างโครโมโซม',
         },
-        'เปลี่ยนความหมาย = เปลี่ยนชนิดกรดอะมิโน'
-      );
-
-      addQ(
-        'GENE', 'โรคมิวเทชันระดับยีน',
-        'ผู้ป่วยที่มีเม็ดเลือดแดงโค้งงอเป็นรูปพระจันทร์เสี้ยว เหนียว และอุดตันเส้นเลือด เป็นโรคใด',
-        'โลหิตจางชนิดซิกเคิลเซลล์',
-        ['โรคธาลัสซีเมีย', 'โรคฮีโมฟีเลีย', 'โรคพร่องเอนไซม์ G6PD'],
-        'โน้ตระบุว่าซิกเคิลเซลล์ทำให้เม็ดเลือดแดงโค้งงอคล้ายพระจันทร์เสี้ยว เหนียว และอุดตันเส้นเลือด',
-        {
-          'โรคธาลัสซีเมีย': 'ผิดปกติที่การสร้างฮีโมโกลบิน แตกง่ายและซีด',
-          'โรคฮีโมฟีเลีย': 'เลือดไหลไม่หยุดจากยีนควบคุมสารแข็งตัว',
-          'โรคพร่องเอนไซม์ G6PD': 'เม็ดเลือดแดงแตกง่ายเมื่อได้ยาหรืออาหารบางชนิด',
-        },
-        'ซิกเคิล = พระจันทร์เสี้ยว + อุดตัน'
-      );
-
-      addQ(
-        'GENE', 'โรคมิวเทชันระดับยีน',
-        'การกลายของโลหิตจางชนิดซิกเคิลเซลล์ตามโน้ตเกิดจากสาเหตุใด',
-        'การเปลี่ยนกรดอะมิโนจาก Glu เป็น Val',
-        [
-          'การขาดโครโมโซม X ทั้งแท่งในเพศหญิง',
-          'การสลับตำแหน่งแขนโครโมโซมคู่ที่ 5',
-          'การเพิ่มจำนวนชุดโครโมโซมเป็น 3 เท่า',
+        note: 'รหัสหยุด = ยุติการแปลรหัส',
+      },
+      {
+        id: 7, cat: 'GENE', subtag: 'โรคมิวเทชันระดับยีน',
+        prompt: 'โลหิตจางชนิดซิกเคิลเซลล์มีกลไกระดับโมเลกุลและอาการเด่นตรงกับข้อใด',
+        correct: 'เปลี่ยนกรดอะมิโนจาก Glu เป็น Val ทำให้เม็ดเลือดแดงโค้งงอ',
+        distractors: [
+          'ขาดโครโมโซม X ทั้งแท่ง ทำให้คอเป็นพังผืดและเป็นหมัน',
+          'แขนสั้นคู่ที่ 5 ขาดหาย ทำให้มีเสียงร้องคล้ายแมว',
+          'โครโมโซมคู่ที่ 21 เกิน 1 แท่ง ทำให้มีเส้นลายมือขาด',
         ],
-        'โน้ตระบุว่าซิกเคิลเซลล์เป็นการกลายแบบเปลี่ยนความหมาย โดย Glu เปลี่ยนเป็น Val',
-        {
-          'การขาดโครโมโซม X ทั้งแท่งในเพศหญิง': 'เป็นความผิดปกติของโครโมโซมเพศ',
-          'การสลับตำแหน่งแขนโครโมโซมคู่ที่ 5': 'เป็นการเปลี่ยนโครงสร้างโครโมโซม',
-          'การเพิ่มจำนวนชุดโครโมโซมเป็น 3 เท่า': 'เป็นภาวะพอลีพลอยดี',
+        whyCorrect: 'โน้ตระบุว่าซิกเคิลเซลล์เป็นการกลายแบบเปลี่ยนความหมาย (Glu→Val) ทำให้เม็ดเลือดแดงโค้งงอคล้ายพระจันทร์เสี้ยวและอุดตัน',
+        whyOthers: {
+          'ขาดโครโมโซม X ทั้งแท่ง ทำให้คอเป็นพังผืดและเป็นหมัน': 'เป็นกลุ่มอาการเทอร์เนอร์ ระดับโครโมโซมเพศ',
+          'แขนสั้นคู่ที่ 5 ขาดหาย ทำให้มีเสียงร้องคล้ายแมว': 'เป็นกลุ่มอาการคริดูชาต์ ระดับโครงสร้างโครโมโซม',
+          'โครโมโซมคู่ที่ 21 เกิน 1 แท่ง ทำให้มีเส้นลายมือขาด': 'เป็นกลุ่มอาการดาวน์ ระดับจำนวนโครโมโซม',
         },
-        'จำคู่ Glu → Val สำหรับซิกเคิลเซลล์'
-      );
-
-      addQ(
-        'GENE', 'โรคมิวเทชันระดับยีน',
-        'โรคที่เกิดจากความผิดปกติของการสร้างฮีโมโกลบิน ทำให้เม็ดเลือดแดงแตกง่ายและซีด คือโรคใด',
-        'โรคธาลัสซีเมีย',
-        ['โลหิตจางชนิดซิกเคิลเซลล์', 'โรคฮีโมฟีเลีย', 'โรคพร่องเอนไซม์ G6PD'],
-        'ตามโน้ต โรคธาลัสซีเมียคือความผิดปกติในการสร้างฮีโมโกลบิน ทำให้แตกง่ายและซีด',
-        {
-          'โลหิตจางชนิดซิกเคิลเซลล์': 'เด่นที่เม็ดเลือดแดงโค้งงอรูปพระจันทร์เสี้ยวอุดตันเส้นเลือด',
-          'โรคฮีโมฟีเลีย': 'เด่นที่เลือดไหลไม่หยุด',
-          'โรคพร่องเอนไซม์ G6PD': 'เด่นที่แตกง่ายเมื่อได้ยาหรืออาหารบางชนิด',
+        note: 'ซิกเคิลเซลล์ = Glu→Val · พระจันทร์เสี้ยว',
+      },
+      {
+        id: 8, cat: 'GENE', subtag: 'โรคมิวเทชันระดับยีน',
+        prompt: 'ความผิดปกติของการสร้างฮีโมโกลบินที่ทำให้เม็ดเลือดแดงแตกง่ายและซีดคือโรคใด',
+        correct: 'โรคธาลัสซีเมีย',
+        distractors: [
+          'โรคฮีโมฟีเลีย',
+          'โรคพร่องเอนไซม์ G6PD',
+          'กลุ่มอาการไคลน์เฟลเตอร์',
+        ],
+        whyCorrect: 'โน้ตระบุว่าธาลัสซีเมียคือความผิดปกติในการสร้างฮีโมโกลบิน ทำให้เม็ดเลือดแดงแตกง่ายและซีด',
+        whyOthers: {
+          'โรคฮีโมฟีเลีย': 'เด่นที่เลือดไหลไม่หยุดจากยีนควบคุมสารแข็งตัว',
+          'โรคพร่องเอนไซม์ G6PD': 'เด่นที่เม็ดเลือดแดงแตกง่ายเมื่อได้ยาหรืออาหารบางชนิด',
+          'กลุ่มอาการไคลน์เฟลเตอร์': 'เป็นความผิดปกติของโครโมโซมเพศ ไม่ใช่ระดับยีน',
         },
-        'ธาลัสซีเมีย = ฮีโมโกลบินผิดปกติ แตกง่าย ซีด'
-      );
-
-      addQ(
-        'GENE', 'โรคมิวเทชันระดับยีน',
-        'โรคเลือดไหลไม่หยุดที่เกิดจากยีนควบคุมการสร้างสารแข็งตัวของเลือดผิดปกติ คือโรคใด',
-        'โรคฮีโมฟีเลีย',
-        ['โรคธาลัสซีเมีย', 'โลหิตจางชนิดซิกเคิลเซลล์', 'โรคพร่องเอนไซม์ G6PD'],
-        'โน้ตระบุว่าฮีโมฟีเลียคือโรคเลือดไหลไม่หยุดจากยีนควบคุมสารแข็งตัวของเลือด',
-        {
+        note: 'ธาลัสซีเมีย = ฮีโมโกลบินผิดปกติ แตกง่าย ซีด',
+      },
+      {
+        id: 9, cat: 'GENE', subtag: 'โรคมิวเทชันระดับยีน',
+        prompt: 'โรคเลือดไหลไม่หยุดที่เกิดจากยีนควบคุมการสร้างสารแข็งตัวของเลือดผิดปกติคือโรคใด',
+        correct: 'โรคฮีโมฟีเลีย',
+        distractors: [
+          'โรคธาลัสซีเมีย',
+          'โรคพร่องเอนไซม์ G6PD',
+          'โลหิตจางชนิดซิกเคิลเซลล์',
+        ],
+        whyCorrect: 'โน้ตระบุว่าฮีโมฟีเลียคือโรคเลือดไหลไม่หยุดจากความผิดปกติของยีนควบคุมสารแข็งตัวของเลือด',
+        whyOthers: {
           'โรคธาลัสซีเมีย': 'เกี่ยวกับการสร้างฮีโมโกลบิน',
-          'โลหิตจางชนิดซิกเคิลเซลล์': 'เกี่ยวกับรูปร่างเม็ดเลือดแดงโค้งงอ',
           'โรคพร่องเอนไซม์ G6PD': 'เกี่ยวกับการแตกง่ายเมื่อโดนสิ่งกระตุ้น',
+          'โลหิตจางชนิดซิกเคิลเซลล์': 'เกี่ยวกับรูปร่างเม็ดเลือดแดงโค้งงอและอุดตัน',
         },
-        'ฮีโมฟีเลีย = เลือดแข็งตัวช้า/ไหลไม่หยุด'
-      );
-
-      addQ(
-        'GENE', 'โรคมิวเทชันระดับยีน',
-        'ภาวะที่เม็ดเลือดแดงแตกง่ายเมื่อได้รับยาหรืออาหารบางชนิด ตรงกับโรคใด',
-        'โรคพร่องเอนไซม์ G6PD',
-        ['โรคฮีโมฟีเลีย', 'โรคธาลัสซีเมีย', 'โลหิตจางชนิดซิกเคิลเซลล์'],
-        'โน้ตระบุว่าโรคพร่องเอนไซม์ G6PD ทำให้เม็ดเลือดแดงแตกง่ายเมื่อได้ยาหรืออาหารบางชนิด',
-        {
+        note: 'ฮีโมฟีเลีย = สารแข็งตัวผิดปกติ เลือดไหลไม่หยุด',
+      },
+      {
+        id: 10, cat: 'GENE', subtag: 'โรคมิวเทชันระดับยีน',
+        prompt: 'ภาวะที่เม็ดเลือดแดงแตกง่ายเมื่อได้รับยาหรืออาหารบางชนิดตรงกับโรคใด',
+        correct: 'โรคพร่องเอนไซม์ G6PD',
+        distractors: [
+          'โรคฮีโมฟีเลีย',
+          'โรคธาลัสซีเมีย',
+          'กลุ่มอาการเทอร์เนอร์',
+        ],
+        whyCorrect: 'โน้ตระบุว่าโรคพร่องเอนไซม์ G6PD ทำให้เม็ดเลือดแดงแตกง่ายเมื่อได้รับยาหรืออาหารบางชนิด',
+        whyOthers: {
           'โรคฮีโมฟีเลีย': 'เด่นที่เลือดไหลไม่หยุด',
           'โรคธาลัสซีเมีย': 'เด่นที่การสร้างฮีโมโกลบินผิดปกติ',
-          'โลหิตจางชนิดซิกเคิลเซลล์': 'เด่นที่เม็ดเลือดแดงรูปพระจันทร์เสี้ยว',
+          'กลุ่มอาการเทอร์เนอร์': 'เป็นความผิดปกติของโครโมโซมเพศ',
         },
-        'G6PD = ยา/อาหารบางชนิดกระตุ้นให้แตก'
-      );
-
-      addQ(
-        'GENE', 'เฟรมชิฟต์มิวเทชัน',
-        'ข้อใดทำให้สายนิวคลีโอไไทด์ยาวขึ้นจากการแทรกเบสเพิ่ม',
-        'การแทรกเพิ่มของนิวคลีโอไไทด์',
-        [
-          'การลดลงของนิวคลีโอไไทด์',
-          'การแทนที่คู่เบสแบบเงียบ',
-          'การสลับตำแหน่งภายในแท่งเดียว',
+        note: 'G6PD = ยา/อาหารบางชนิดกระตุ้นให้แตก',
+      },
+      {
+        id: 11, cat: 'GENE', subtag: 'เฟรมชิฟต์มิวเทชัน',
+        prompt: 'ความสัมพันธ์ระหว่าง 1 โคดอนกับนิวคลีโอไไทด์ตามโน้ตคือข้อใด',
+        correct: '1 โคดอนเท่ากับ 3 นิวคลีโอไไทด์ ได้ 1 กรดอะมิโน',
+        distractors: [
+          '1 โคดอนเท่ากับ 1 นิวคลีโอไไทด์ ได้ 3 กรดอะมิโน',
+          '1 โคดอนเท่ากับ 2 นิวคลีโอไไทด์ ได้ 2 กรดอะมิโน',
+          '1 โคดอนเท่ากับ 6 นิวคลีโอไไทด์ ได้ 1 กรดอะมิโน',
         ],
-        'โน้ตระบุว่า การแทรกเพิ่มทำให้สายยาวขึ้น ส่วนการลดทำให้สั้นลง',
-        {
-          'การลดลงของนิวคลีโอไไทด์': 'ทำให้จำนวนเบสลดลง ไม่ได้ทำให้สายยาวขึ้น',
-          'การแทนที่คู่เบสแบบเงียบ': 'จำนวนเบสคงเดิม',
-          'การสลับตำแหน่งภายในแท่งเดียว': 'เป็นการจัดเรียงใหม่ ไม่ได้เพิ่มความยาว',
+        whyCorrect: 'โน้ตระบุชัดว่า 1 โคดอน = 3 นิวคลีโอไไทด์ ได้ 1 กรดอะมิโน',
+        whyOthers: {
+          '1 โคดอนเท่ากับ 1 นิวคลีโอไไทด์ ได้ 3 กรดอะมิโน': 'สลับสัดส่วนทั้งจำนวนเบสและกรดอะมิโน',
+          '1 โคดอนเท่ากับ 2 นิวคลีโอไไทด์ ได้ 2 กรดอะมิโน': 'ไม่ตรงตามรหัสสามตัว',
+          '1 โคดอนเท่ากับ 6 นิวคลีโอไไทด์ ได้ 1 กรดอะมิโน': 'เป็นสองเท่าของโคดอนจริง',
         },
-        'เพิ่มเบส = สายยาวขึ้น'
-      );
-
-      addQ(
-        'GENE', 'เฟรมชิฟต์มิวเทชัน',
-        'ตามโน้ตในภาพ การเปลี่ยน G เป็น C ที่จำนวนเบสยังเท่าเดิมถูกจัดไว้ในหัวข้อใด',
-        'การแทนที่แบบที่โน้ตระบุจำนวนเท่าเดิม',
-        [
-          'การเพิ่มจำนวนชุดโครโมโซม',
-          'การขาดหายของแขนโครโมโซม',
-          'การแยกตัวผิดปกติในไมโอซิส',
+        note: '1 โคดอน = 3 นิวคลีโอไไทด์ → 1 กรดอะมิโน',
+      },
+      {
+        id: 12, cat: 'GENE', subtag: 'เฟรมชิฟต์มิวเทชัน',
+        prompt: 'ผลของการแทรกเพิ่มนิวคลีโอไไทด์ต่อสายดีเอ็นเอตามโน้ตคือข้อใด',
+        correct: 'ทำให้สายยาวขึ้นและเปลี่ยนลำดับการอ่าน',
+        distractors: [
+          'ทำให้สายสั้นลงและคงลำดับเดิม',
+          'ไม่เปลี่ยนความยาวและไม่กระทบโคดอน',
+          'ทำให้โครโมโซมคู่ที่ 5 หายไปทั้งแขน',
         ],
-        'โน้ตในภาพเขียนไว้ว่า การเปลี่ยน G→C จำนวนเบสยังเท่าเดิม',
-        {
-          'การเพิ่มจำนวนชุดโครโมโซม': 'เป็นระดับจำนวนชุดโครโมโซม',
-          'การขาดหายของแขนโครโมโซม': 'เป็นระดับโครงสร้างโครโมโซม',
-          'การแยกตัวผิดปกติในไมโอซิส': 'เกิดจากการแบ่งเซลล์สืบพันธุ์',
+        whyCorrect: 'โน้ตระบุว่าการแทรกเพิ่มของนิวคลีโอไไทด์ทำให้สายยาวขึ้น',
+        whyOthers: {
+          'ทำให้สายสั้นลงและคงลำดับเดิม': 'สายสั้นลงเกิดจากการลดลง ไม่ใช่การเพิ่ม',
+          'ไม่เปลี่ยนความยาวและไม่กระทบโคดอน': 'การเพิ่มเบสเปลี่ยนความยาวและกรอบการอ่าน',
+          'ทำให้โครโมโซมคู่ที่ 5 หายไปทั้งแขน': 'เป็นระดับโครโมโซม ไม่ใช่ระดับยีน',
         },
-        'ดูจำนวนเบสก่อน: เท่าเดิม = แทนที่'
-      );
-
-      // Generate 12 more crisp GENE questions to reach 25
-      const geneExtra = [
-        ['1 โคดอนมีจำนวนนิวคลีโอไไทด์ตามโน้ตเท่าใด', '3 นิวคลีโอไไทด์', ['1 นิวคลีโอไไทด์', '2 นิวคลีโอไไทด์', '6 นิวคลีโอไไทด์'], 'โน้ตระบุชัดว่า 1 โคดอน = 3 นิวคลีโอไไทด์ ได้ 1 กรดอะมิโน'],
-        ['มิวเทชันระดับยีนเปลี่ยนแปลงสิ่งใดโดยตรง', 'ชนิดและจำนวนนิวคลีโอไไทด์', ['จำนวนโครโมโซมทั้งชุด', 'ตำแหน่งเซนโทรเมียร์คู่ที่ 21', 'จำนวนแท่งโครโมโซมเพศ'], 'มิวเทชันระดับยีนเกิดที่ลำดับเบส/นิวคลีโอไไทด์ของยีน'],
-        ['ข้อใดไม่ใช่โรคในกลุ่มมิวเทชันระดับยีนตามโน้ต', 'กลุ่มอาการคริดูชาต์', ['โรคฮีโมฟีเลีย', 'โรคธาลัสซีเมีย', 'โรคพร่องเอนไซม์ G6PD'], 'คริดูชาต์เกิดจากแขนสั้นคู่ 5 ขาดหาย เป็นระดับโครโมโซม'],
-        ['ข้อใดเป็นผลที่อาจเกิดจากอะฟลาทอกซินตามโน้ต', 'การเกิดมะเร็งรุนแรง', ['การเกิดพังผืดที่คอ', 'การมีนิ้วมือเกิน', 'การมีเส้นลายมือขาด'], 'โน้ตระบุว่าอะฟลาทอกซินก่อมะเร็งรุนแรง'],
-        ['หากเกิดการตัดนิวคลีโอไไทด์ออกบางส่วน จะจัดอยู่ในกลุ่มใด', 'การลดลงของนิวคลีโอไไทด์', ['การสร้างฮีโมโกลบินซ้ำ', 'การเกิดรหัสเริ่มต้น', 'การรวมตัวของโครโมโซม'], 'การลดของนิวคลีโอไไทด์คือการตัดเบสออกไป'],
-        ['ลักษณะใดต่อไปนี้เป็นฟีโนไทป์ที่โน้ตยกตัวอย่าง', 'รูปร่าง สี และพฤติกรรม', ['ลำดับเบสบนสายแม่แบบ', 'จำนวนคู่เบสใน 1 โคดอน', 'ตำแหน่งของยีนบนดีเอ็นเอ'], 'โน้ตระบุฟีโนไทป์ เช่น รูปร่าง สี พฤติกรรม'],
-        ['หากเกิดการเปลี่ยนเบสแล้วไม่เปลี่ยนกรดอะมิโน ผลต่อสายโปรตีนคือข้อใด', 'ลำดับกรดอะมิโนไม่เปลี่ยน', ['สายโปรตีนสั้นลงทันที', 'เกิดการสลับแขนโครโมโซม', 'เซลล์แตกง่ายเมื่อโดนยา'], 'รหัสซ้ำทำให้กรดอะมิโนยังคงเดิม'],
-        ['ข้อใดจัดเป็นระดับยีนทั้งหมด', 'ซิกเคิลเซลล์และฮีโมฟีเลีย', ['ดาวน์และเทอร์เนอร์', 'เอ็ดเวิร์ดและพาเทา', 'คริดูชาต์และจาค็อบส์'], 'ซิกเคิลเซลล์และฮีโมฟีเลียเป็นโรคมิวเทชันระดับยีน'],
-        ['การกลายแบบใดที่ทำให้การแปลรหัสหยุดลงทันที', 'การกลายแบบรหัสหยุด', ['การกลายแบบเงียบ', 'การกลายแบบเปลี่ยนความหมาย', 'การเพิ่มชุดโครโมโซม'], 'เกิดรหัสหยุด (UAA, UAG, UGA) ทำให้หยุดการแปล'],
-        ['สารใดจัดอยู่ในกลุ่มเดียวกับควันบุหรี่ตามโน้ต', 'อะฟลาทอกซิน', ['รังสีเอกซ์', 'รังสีแกมมา', 'รังสีอัลตราไวโอเลต'], 'ทั้งสองเป็นสารเคมีก่อกลายพันธุ์'],
-        ['ความแตกต่างหลักระหว่างมิวเทชันระดับยีนกับระดับโครโมโซมคือข้อใด', 'ขนาดของหน่วยที่เปลี่ยน', ['การถ่ายทอดทางพันธุกรรม', 'การเกิดในสิ่งมีชีวิต', 'การมีผลต่อฟีโนไทป์'], 'ระดับยีนเกิดที่นิวคลีโอไไทด์ ส่วนโครโมโซมเกิดที่แท่ง/โครงสร้าง'],
-        ['ข้อใดสอดคล้องกับโน้ตเรื่องมิวเทชันระดับยีนมากที่สุด', 'อาจเกิดเองหรือถูกชักนำ', ['เกิดเฉพาะในเพศชายเท่านั้น', 'เกิดเฉพาะในเซลล์เม็ดเลือด', 'ไม่ส่งผลต่อลักษณะแสดงออก'], 'มิวเทชันเกิดได้ทั้งตามธรรมชาติและจากสิ่งชักนำ'],
-      ];
-      geneExtra.forEach(([p, c, d, w]) => {
-        const otherMap = {};
-        d.forEach(x => { otherMap[x] = 'ตัวเลือกนี้ไม่ตรงตามข้อมูลในโน้ตและสไลด์ที่กำหนด'; });
-        addQ('GENE', 'ระดับยีน & สิ่งก่อกลายพันธุ์', p, c, d, w, otherMap, 'ยึดตามข้อความในโน้ตภาพที่ 9–10 เป็นหลัก');
-      });
-
-      // =========================================================
-      // CATEGORY 2: STRUCT (25 questions)
-      // =========================================================
-      addQ(
-        'STRUCT', 'โครงสร้างโครโมโซม',
-        'ลำดับ ABCDE เปลี่ยนเป็น ABC ตรงกับมิวเทชันโครงสร้างแบบใด',
-        'การหายไปของชิ้นส่วน',
-        ['การทำซ้ำของชิ้นส่วน', 'การสลับตำแหน่งภายใน', 'การเคลื่อนย้ายต่างคู่'],
-        'ชิ้นส่วน DE หายไปจากแท่งเดิม ตรงกับ Deletion (หายไปเลย)',
-        {
-          'การทำซ้ำของชิ้นส่วน': 'ต้องมีท่อนซ้ำ เช่น ABABCDEF',
-          'การสลับตำแหน่งภายใน': 'ลำดับตัวอักษรกลับด้าน เช่น ADCB',
-          'การเคลื่อนย้ายต่างคู่': 'มีการแลกเปลี่ยนระหว่างต่างคู่โครโมโซม',
+        note: 'แทรกเพิ่ม = สายยาวขึ้น · ลดลง = สายสั้นลง',
+      },
+      {
+        id: 13, cat: 'GENE', subtag: 'การแทนที่คู่เบส',
+        prompt: 'ในโน้ตเฟรมชิฟต์ การเปลี่ยน G เป็น C ที่จำนวนเบสยังเท่าเดิมจัดเป็นกรณีใด',
+        correct: 'การแทนที่ที่จำนวนเบสคงเดิม',
+        distractors: [
+          'การเพิ่มจำนวนชุดโครโมโซมเป็น 3n',
+          'การขาดหายของแขนสั้นคู่ที่ 5',
+          'การแยกตัวผิดปกติในไมโอซิส I',
+        ],
+        whyCorrect: 'โน้ตเขียนไว้ว่าเปลี่ยน G→C จำนวนเบสยังเท่าเดิม',
+        whyOthers: {
+          'การเพิ่มจำนวนชุดโครโมโซมเป็น 3n': 'เป็นพอลีพลอยดีระดับจำนวนชุด',
+          'การขาดหายของแขนสั้นคู่ที่ 5': 'เป็นระดับโครงสร้างโครโมโซม',
+          'การแยกตัวผิดปกติในไมโอซิส I': 'เกิดจากการแยกโครโมโซมในระยะแบ่งเซลล์',
         },
-        'ABCDE → ABC = หายไป'
-      );
+        note: 'จำนวนเบสเท่าเดิม = แทนที่',
+      },
 
-      addQ(
-        'STRUCT', 'โครงสร้างโครโมโซม',
-        'ลำดับ ABCDEF เปลี่ยนเป็น ABABCDEF ตรงกับข้อใด',
-        'การทำซ้ำของชิ้นส่วน',
-        ['การหายไปของชิ้นส่วน', 'การสลับตำแหน่งภายใน', 'การเคลื่อนย้ายต่างคู่'],
-        'ท่อน AB ถูกทำซ้ำเพิ่มในแท่งเดิม ตรงกับ Duplication',
-        {
+      // STRUCT (12 questions)
+      {
+        id: 14, cat: 'STRUCT', subtag: 'โครงสร้างโครโมโซม',
+        prompt: 'ลำดับ ABCDE เปลี่ยนเป็น ABC ตรงกับมิวเทชันโครงสร้างแบบใด',
+        correct: 'การหายไปของชิ้นส่วน',
+        distractors: [
+          'การทำซ้ำของชิ้นส่วน',
+          'การสลับตำแหน่งภายใน',
+          'การเคลื่อนย้ายต่างคู่',
+        ],
+        whyCorrect: 'ชิ้นส่วน DE หายไปจากแท่งเดิม ตรงกับ Deletion',
+        whyOthers: {
+          'การทำซ้ำของชิ้นส่วน': 'ต้องมีท่อนเดิมซ้ำเพิ่ม',
+          'การสลับตำแหน่งภายใน': 'ลำดับตัวอักษรกลับทิศภายในแท่ง',
+          'การเคลื่อนย้ายต่างคู่': 'ต้องมีการแลกเปลี่ยนข้ามคู่โครโมโซม',
+        },
+        note: 'ABCDE → ABC = หายไป',
+      },
+      {
+        id: 15, cat: 'STRUCT', subtag: 'โครงสร้างโครโมโซม',
+        prompt: 'ลำดับ ABCDEF เปลี่ยนเป็น ABABCDEF ตรงกับมิวเทชันโครงสร้างแบบใด',
+        correct: 'การทำซ้ำของชิ้นส่วน',
+        distractors: [
+          'การหายไปของชิ้นส่วน',
+          'การสลับตำแหน่งภายใน',
+          'การเคลื่อนย้ายต่างคู่',
+        ],
+        whyCorrect: 'ท่อน AB ถูกทำซ้ำเพิ่มในแท่งเดิม ตรงกับ Duplication',
+        whyOthers: {
           'การหายไปของชิ้นส่วน': 'จำนวนตัวอักษรต้องลดลง',
           'การสลับตำแหน่งภายใน': 'เป็นการกลับลำดับ ไม่ใช่การเพิ่มท่อนซ้ำ',
-          'การเคลื่อนย้ายต่างคู่': 'ต้องเกี่ยวข้องกับโครโมโซมต่างคู่',
+          'การเคลื่อนย้ายต่างคู่': 'เกิดระหว่างโครโมโซมต่างคู่',
         },
-        'ABABCDEF = มีท่อนซ้ำ'
-      );
-
-      addQ(
-        'STRUCT', 'โครงสร้างโครโมโซม',
-        'ลำดับ ABCD เปลี่ยนเป็น ADCB ตรงกับมิวเทชันโครงสร้างแบบใด',
-        'การสลับตำแหน่งภายใน',
-        ['การหายไปของชิ้นส่วน', 'การทำซ้ำของชิ้นส่วน', 'การเคลื่อนย้ายต่างคู่'],
-        'ชิ้นส่วน BC กลับลำดับเป็น CB (ABCD → ADCB) ตรงกับ Inversion',
-        {
-          'การหายไปของชิ้นส่วน': 'ตัวอักษรหายไปจากสาย',
-          'การทำซ้ำของชิ้นส่วน': 'มีท่อนเดิมปรากฏซ้ำ',
-          'การเคลื่อนย้ายต่างคู่': 'ต้องย้ายข้ามคู่โครโมโซม',
+        note: 'ABABCDEF = ทำซ้ำ',
+      },
+      {
+        id: 16, cat: 'STRUCT', subtag: 'โครงสร้างโครโมโซม',
+        prompt: 'ลำดับ ABCD เปลี่ยนเป็น ADCB ตรงกับมิวเทชันโครงสร้างแบบใด',
+        correct: 'การสลับตำแหน่งภายใน',
+        distractors: [
+          'การหายไปของชิ้นส่วน',
+          'การทำซ้ำของชิ้นส่วน',
+          'การเคลื่อนย้ายต่างคู่',
+        ],
+        whyCorrect: 'ท่อน BC กลับลำดับเป็น CB ภายในแท่งเดิม ตรงกับ Inversion',
+        whyOthers: {
+          'การหายไปของชิ้นส่วน': 'ต้องมีชิ้นส่วนหายไป',
+          'การทำซ้ำของชิ้นส่วน': 'ต้องมีท่อนซ้ำ',
+          'การเคลื่อนย้ายต่างคู่': 'เกิดข้ามคู่โครโมโซม',
         },
-        'ABCD → ADCB = สลับลำดับในแท่ง'
-      );
-
-      addQ(
-        'STRUCT', 'โครงสร้างโครโมโซม',
-        'คู่ ABCDE กับ WXYZ เปลี่ยนเป็น WXABCDE กับ YZ ตรงกับข้อใด',
-        'การเคลื่อนย้ายต่างคู่',
-        ['การหายไปของชิ้นส่วน', 'การทำซ้ำของชิ้นส่วน', 'การสลับตำแหน่งภายใน'],
-        'เกิดการเคลื่อนย้ายชิ้นส่วนระหว่างโครโมโซมต่างคู่ ตรงกับ Reciprocal translocation',
-        {
+        note: 'ABCD → ADCB = สลับลำดับภายใน',
+      },
+      {
+        id: 17, cat: 'STRUCT', subtag: 'โครงสร้างโครโมโซม',
+        prompt: 'คู่ ABCDE กับ WXYZ เปลี่ยนเป็น WXABCDE กับ YZ ตรงกับข้อใด',
+        correct: 'การเคลื่อนย้ายต่างคู่',
+        distractors: [
+          'การหายไปของชิ้นส่วน',
+          'การทำซ้ำของชิ้นส่วน',
+          'การสลับตำแหน่งภายใน',
+        ],
+        whyCorrect: 'มีการแลกเปลี่ยนชิ้นส่วนระหว่างโครโมโซมต่างคู่ ตรงกับ Reciprocal translocation',
+        whyOthers: {
           'การหายไปของชิ้นส่วน': 'เกิดในแท่งเดียวและหายไปเลย',
-          'การทำซ้ำของชิ้นส่วน': 'เกิดการซ้ำภายในแท่งเดิม',
-          'การสลับตำแหน่งภายใน': 'เกิดการกลับลำดับภายในแท่งเดียว',
+          'การทำซ้ำของชิ้นส่วน': 'เกิดท่อนซ้ำในแท่งเดิม',
+          'การสลับตำแหน่งภายใน': 'กลับลำดับในแท่งเดียว',
         },
-        'ต่างคู่แลกกัน = Translocation'
-      );
-
-      addQ(
-        'STRUCT', 'Non-disjunction',
-        'หากเกิดความผิดปกติในไมโอซิส I เซลล์สืบพันธุ์ทั้ง 4 เซลล์จะเป็นแบบใด',
-        'n+1, n+1, n-1, n-1',
-        [
+        note: 'ต่างคู่แลกกัน = Translocation',
+      },
+      {
+        id: 18, cat: 'STRUCT', subtag: 'Non-disjunction',
+        prompt: 'หากเกิดความผิดปกติในไมโอซิส I เซลล์สืบพันธุ์ทั้ง 4 เซลล์จะเป็นแบบใด',
+        correct: 'n+1, n+1, n-1, n-1',
+        distractors: [
           'n+1, n-1, n, n',
           'n, n, n, n',
           '2n, 2n, n, n',
         ],
-        'ตามโน้ต ไมโอซิส I ผิดปกติทำให้ได้เซลล์สืบพันธุ์ 4 เซลล์เป็น n+1, n+1, n-1, n-1',
-        {
+        whyCorrect: 'โน้ตระบุว่าไมโอซิส I ผิดปกติทำให้ได้เซลล์สืบพันธุ์ทั้ง 4 เซลล์เป็น n+1, n+1, n-1, n-1',
+        whyOthers: {
           'n+1, n-1, n, n': 'เป็นผลของไมโอซิส II ที่ยังมีเซลล์ปกติ n อยู่ 2 เซลล์',
-          'n, n, n, n': 'เป็นเซลล์สืบพันธุ์ปกติทั้งหมด',
+          'n, n, n, n': 'เป็นเซลล์ปกติทั้งหมด',
           '2n, 2n, n, n': 'ไม่ตรงกับแผนภาพในโน้ต',
         },
-        'ไมโอซิส I = ผิดหมด 4 เซลล์'
-      );
-
-      addQ(
-        'STRUCT', 'Non-disjunction',
-        'หากเกิดความผิดปกติในไมโอซิส II เซลล์สืบพันธุ์ทั้ง 4 เซลล์จะเป็นแบบใด',
-        'n+1, n-1, n, n',
-        [
+        note: 'ไมโอซิส I = n+1, n+1, n-1, n-1',
+      },
+      {
+        id: 19, cat: 'STRUCT', subtag: 'Non-disjunction',
+        prompt: 'หากเกิดความผิดปกติในไมโอซิส II เซลล์สืบพันธุ์ทั้ง 4 เซลล์จะเป็นแบบใด',
+        correct: 'n+1, n-1, n, n',
+        distractors: [
           'n+1, n+1, n-1, n-1',
           'n+1, n+1, n+1, n+1',
           'n-1, n-1, n-1, n-1',
         ],
-        'ตามโน้ต ไมโอซิส II ผิดปกติจะได้ n+1, n-1 อย่างละ 1 เซลล์ และ n ปกติ 2 เซลล์',
-        {
+        whyCorrect: 'โน้ตระบุว่าไมโอซิส II ผิดปกติจะได้ n+1 และ n-1 อย่างละ 1 เซลล์ ร่วมกับ n ปกติ 2 เซลล์',
+        whyOthers: {
           'n+1, n+1, n-1, n-1': 'เป็นผลของไมโอซิส I',
           'n+1, n+1, n+1, n+1': 'ไม่ตรงตามการแยกโครมาทิด',
           'n-1, n-1, n-1, n-1': 'ไม่ตรงตามการแยกโครมาทิด',
         },
-        'ไมโอซิส II = มี n ปกติปน 2 เซลล์'
-      );
-
-      const structExtra = [
-        ['การเปลี่ยนแปลงโครงสร้างโครโมโซมทำให้จำนวนแท่งเป็นอย่างไร', 'จำนวนอาจเท่าเดิมได้', ['ต้องเพิ่มขึ้นเสมอ', 'ต้องลดลงเสมอ', 'ต้องเป็นศูนย์เสมอ'], 'โครงสร้างเปลี่ยนอาจคงจำนวนแท่งไว้ได้'],
-        ['กระบวนการแยกตัวผิดปกติของโครโมโซมเรียกว่าอะไร', 'Non-disjunction', ['Crossing-over', 'Replication', 'Translation'], 'โน้ตระบุชัดว่าเรียกว่า Non-disjunction'],
-        ['เซลล์สืบพันธุ์แบบ n+1 เมื่อผสมกับเซลล์ปกติ n จะได้ไซโกตแบบใด', '2n+1', ['2n-1', 'n', '3n'], 'รวมกันได้ (n+1)+n = 2n+1'],
-        ['เซลล์สืบพันธุ์แบบ n-1 เมื่อผสมกับเซลล์ปกติ n จะได้ไซโกตแบบใด', '2n-1', ['2n+1', '4n', 'n+1'], 'รวมกันได้ (n-1)+n = 2n-1'],
-        ['ข้อใดอธิบายการเคลื่อนย้ายต่างคู่ได้ถูกต้อง', 'แลกชิ้นส่วนข้ามคู่', ['ตัดปลายแท่งทิ้ง', 'เพิ่มท่อนซ้ำในแท่ง', 'กลับหัวท่อนกลาง'], 'เกิดระหว่างโครโมโซมต่างคู่'],
-        ['หากตรวจพบเซลล์สืบพันธุ์มี n ปกติ 2 เซลล์ และผิดปกติ 2 เซลล์ น่าจะเกิดจากใด', 'ไมโอซิส II', ['ไมโอซิส I', 'ไมโทซิสปกติ', 'การปฏิสนธิซ้ำ'], 'ตรงกับผลของไมโอซิส II ในโน้ต'],
-        ['หากตรวจพบเซลล์สืบพันธุ์ทั้งหมด 4 เซลล์ผิดปกติหมด น่าจะเกิดจากใด', 'ไมโอซิส I', ['ไมโอซิส II', 'การหายใจระดับเซลล์', 'การถอดรหัส'], 'ตรงกับผลของไมโอซิส I ในโน้ต'],
-        ['การหายไปของแขนสั้นคู่ที่ 5 จัดเป็นมิวเทชันแบบใด', 'โครงสร้างโครโมโซม', ['ยีนแบบเงียบ', 'พอลีพลอยดีทั้งชุด', 'การแทนที่เบสเดี่ยว'], 'เป็นการขาดหายของส่วนโครโมโซม'],
-        ['ข้อใดคู่กันถูกต้องตามแผนภาพในโน้ต', 'ท่อนซ้ำ - เพิ่มความยาว', ['ตัดหาย - เพิ่มความยาว', 'สลับคู่ - ลดจำนวนชุด', 'ปกติ - มีแต่ n-1'], 'ท่อนซ้ำทำให้ความยาวแท่งเพิ่มขึ้น'],
-        ['ข้อใดไม่ใช่การเปลี่ยนโครงสร้างโครโมโซม', 'การมีโครโมโซม X เกิน 1 แท่ง', ['การหายไปของชิ้นส่วน', 'การทำซ้ำของชิ้นส่วน', 'การสลับตำแหน่งภายใน'], 'X เกิน 1 แท่งเป็นการเปลี่ยนจำนวนโครโมโซม'],
-        ['การเกิด Non-disjunction พบในช่วงใดตามโน้ต', 'การสร้างเซลล์สืบพันธุ์', ['การสังเคราะห์แสง', 'การย่อยอาหาร', 'การหายใจระดับเซลล์'], 'เกิดระหว่างการสร้างเซลล์สืบพันธุ์'],
-        ['ผลลัพธ์ของไมโอซิส I ที่ผิดปกติมีจำนวนเซลล์ผิดปกติกี่เซลล์', '4 เซลล์', ['1 เซลล์', '2 เซลล์', '0 เซลล์'], 'ทั้ง 4 เซลล์เป็น n+1, n+1, n-1, n-1'],
-        ['ผลลัพธ์ของไมโอซิส II ที่ผิดปกติมีเซลล์ปกติกี่เซลล์', '2 เซลล์', ['0 เซลล์', '1 เซลล์', '4 เซลล์'], 'ได้ n ปกติ 2 เซลล์ และ n+1, n-1 อย่างละ 1'],
-        ['ข้อใดกล่าวถึงการสลับตำแหน่งภายในได้ถูกต้อง', 'ลำดับย่อยกลับทิศ', ['จำนวนแท่งเพิ่มเป็น 3n', 'เกิดเฉพาะในเพศหญิง', 'เบสหายไปทั้งคู่'], 'ลำดับในแท่งถูกกลับทิศ'],
-        ['เมื่อเกิดการขาดหายของชิ้นส่วนโครโมโซม สิ่งที่หายไปคืออะไร', 'ยีนบนส่วนที่หายไป', ['เฉพาะเยื่อหุ้มนิวเคลียส', 'เฉพาะไรโบโซม', 'เฉพาะไมโทคอนเดรีย'], 'ชิ้นส่วนโครโมโซมบรรจุยีนหลายตำแหน่ง'],
-        ['ข้อใดเปรียบเทียบไมโอซิส I และ II ได้ตรงโน้ตที่สุด', 'I ได้ 4 แบบผิด II ได้ 2 แบบผิด', ['I ได้ปกติหมด II ผิดหมด', 'I ไม่เกิดเลย II เกิดเสมอ', 'ไม่มีความแตกต่างกัน'], 'สอดคล้องกับแผนภาพในโน้ต'],
-        ['การเกิด 45,XO จัดเป็นผลของความผิดปกติใด', 'การแยกตัวผิดปกติ', ['การสลับคู่เบส', 'การถอดรหัสผิด', 'การสังเคราะห์โปรตีน'], 'เกิดจาก Non-disjunction ทำให้ขาด X'],
-        ['หากโครโมโซมคู่หนึ่งไม่แยกตัวในระยะแบ่งเซลล์ จะเรียกภาวะนี้ว่าอะไร', 'Non-disjunction', ['Mutation load', 'Crossing over', 'Transcription'], 'ตรงกับคำศัพท์ในโน้ต'],
-        ['ข้อใดคือตัวอย่างการเปลี่ยนแปลงโครงสร้างที่ระบุในโน้ต', 'Reciprocal translocation', ['Trisomy 21', 'Monosomy X', 'Triploidy 3n'], 'เป็นหนึ่งใน 4 แบบของโครงสร้างโครโมโซม'],
-      ];
-      structExtra.forEach(([p, c, d, w]) => {
-        const otherMap = {};
-        d.forEach(x => { otherMap[x] = 'ไม่ตรงกับแผนภาพโครงสร้างหรือ Non-disjunction ในโน้ต'; });
-        addQ('STRUCT', 'โครงสร้าง & Non-disjunction', p, c, d, w, otherMap, 'ตรวจจำนวนแท่งและจำนวนเซลล์ (4 เซลล์) ทุกครั้ง');
-      });
-
-      // =========================================================
-      // CATEGORY 3: AUTO (25 questions)
-      // =========================================================
-      addQ(
-        'AUTO', 'กลุ่มอาการออโตโซม',
-        'ภาวะที่มีโครโมโซมคู่ที่ 21 เกินมา 1 แท่ง ตรงกับกลุ่มอาการใด',
-        'กลุ่มอาการดาวน์',
-        ['กลุ่มอาการเอ็ดเวิร์ด', 'กลุ่มอาการพาเทา', 'กลุ่มอาการคริดูชาต์'],
-        'สไลด์ระบุว่ากลุ่มอาการดาวน์เกิดจากโครโมโซมคู่ที่ 21 เกิน 1 แท่ง',
-        {
-          'กลุ่มอาการเอ็ดเวิร์ด': 'เกิดที่คู่ที่ 18 เกิน 1 แท่ง',
-          'กลุ่มอาการพาเทา': 'เกิดที่คู่ที่ 13 เกิน 1 แท่ง',
-          'กลุ่มอาการคริดูชาต์': 'เกิดจากแขนสั้นคู่ที่ 5 ขาดหาย',
+        note: 'ไมโอซิส II = n+1, n-1, n, n',
+      },
+      {
+        id: 20, cat: 'STRUCT', subtag: 'Non-disjunction',
+        prompt: 'คำเรียกความผิดปกติในกระบวนการแยกตัวของโครโมโซมระหว่างสร้างเซลล์สืบพันธุ์คืออะไร',
+        correct: 'Non-disjunction',
+        distractors: [
+          'Deletion',
+          'Inversion',
+          'Duplication',
+        ],
+        whyCorrect: 'โน้ตระบุชัดว่าความผิดปกติในการแยกตัวของโครโมโซมเรียกว่า Non-disjunction',
+        whyOthers: {
+          'Deletion': 'เป็นการขาดหายของชิ้นส่วนโครโมโซม',
+          'Inversion': 'เป็นการสลับตำแหน่งภายในแท่ง',
+          'Duplication': 'เป็นการทำซ้ำของชิ้นส่วน',
         },
-        'ดาวน์ = 21 เกิน'
-      );
-
-      addQ(
-        'AUTO', 'กลุ่มอาการออโตโซม',
-        'กลุ่มอาการใดที่พบประมาณ 1 ต่อ 30,000 และมีลักษณะปากแหว่งเพดานโหว่กับนิ้วเกิน',
-        'กลุ่มอาการพาเทา',
-        ['กลุ่มอาการดาวน์', 'กลุ่มอาการเอ็ดเวิร์ด', 'กลุ่มอาการคริดูชาต์'],
-        'สไลด์พาเทาระบุ 1:30,000 ปากแหว่งเพดานโหว่ นิ้วเกิน มือกำแน่น 80-90% ไม่อยู่',
-        {
-          'กลุ่มอาการดาวน์': 'พบ 1:660 เด่นที่ตาชี้ขึ้น ลิ้นจุกปาก ลายมือขาด',
-          'กลุ่มอาการเอ็ดเวิร์ด': 'พบ 1:8,000 เด่นที่ศีรษะทุย คางเล็ก 10% อยู่เกิน 1 ปี',
-          'กลุ่มอาการคริดูชาต์': 'เด่นที่เสียงร้องแหลมคล้ายเสียงแมว',
+        note: 'แยกตัวผิดปกติ = Non-disjunction',
+      },
+      {
+        id: 21, cat: 'STRUCT', subtag: 'โครงสร้างโครโมโซม',
+        prompt: 'การเปลี่ยนแปลงโครงสร้างโครโมโซมมีผลต่อจำนวนแท่งอย่างไรตามโน้ต',
+        correct: 'จำนวนโครโมโซมอาจเท่าเดิมได้',
+        distractors: [
+          'จำนวนโครโมโซมต้องเพิ่มเป็น 3 เท่าเสมอ',
+          'จำนวนโครโมโซมต้องลดลงครึ่งหนึ่งเสมอ',
+          'จำนวนโครโมโซมต้องเป็นเลขคี่เสมอ',
+        ],
+        whyCorrect: 'โน้ตระบุว่าโครงสร้างเปลี่ยนโดยจำนวนอาจเท่าเดิมได้',
+        whyOthers: {
+          'จำนวนโครโมโซมต้องเพิ่มเป็น 3 เท่าเสมอ': 'เป็นพอลีพลอยดี ไม่ใช่กฎของโครงสร้าง',
+          'จำนวนโครโมโซมต้องลดลงครึ่งหนึ่งเสมอ': 'ไม่ใช่ผลของการเปลี่ยนโครงสร้าง',
+          'จำนวนโครโมโซมต้องเป็นเลขคี่เสมอ': 'ไม่จำเป็นต้องเป็นเลขคี่',
         },
-        'พาเทา = ปากแหว่ง + นิ้วเกิน + 1:30,000'
-      );
-
-      addQ(
-        'AUTO', 'กลุ่มอาการออโตโซม',
-        'กลุ่มอาการใดที่พบประมาณ 1 ต่อ 8,000 มีศีรษะทุย คางเล็ก และมีเพียง 10% ที่อยู่เกิน 1 ปี',
-        'กลุ่มอาการเอ็ดเวิร์ด',
-        ['กลุ่มอาการพาเทา', 'กลุ่มอาการดาวน์', 'กลุ่มอาการคริดูชาต์'],
-        'สไลด์เอ็ดเวิร์ดระบุ 1:8,000 ศีรษะทุย คางเล็ก หัวใจ 60-80% และ 10% อยู่เกิน 1 ปี',
-        {
-          'กลุ่มอาการพาเทา': 'พบ 1:30,000 และ 80-90% มักไม่อยู่',
-          'กลุ่มอาการดาวน์': 'พบ 1:660 และพบบ่อยในมารดาอายุมาก',
-          'กลุ่มอาการคริดูชาต์': 'เกิดจากแขนสั้นคู่ที่ 5 ขาดหาย',
+        note: 'โครงสร้างเปลี่ยน → จำนวนอาจเท่าเดิม',
+      },
+      {
+        id: 22, cat: 'STRUCT', subtag: 'Non-disjunction',
+        prompt: 'หากตรวจพบเซลล์สืบพันธุ์แบบ n ปกติ 2 เซลล์ และ n+1, n-1 อย่างละ 1 เซลล์ บ่งชี้ระยะใด',
+        correct: 'ไมโอซิส II ผิดปกติ',
+        distractors: [
+          'ไมโอซิส I ผิดปกติ',
+          'การแบ่งไซโทพลาซึมปกติ',
+          'การจำลองดีเอ็นเอสมบูรณ์',
+        ],
+        whyCorrect: 'สัดส่วน n+1, n-1, n, n ตรงกับผลของไมโอซิส II ในโน้ต',
+        whyOthers: {
+          'ไมโอซิส I ผิดปกติ': 'จะได้ n+1, n+1, n-1, n-1 ไม่มี n ปกติ',
+          'การแบ่งไซโทพลาซึมปกติ': 'ไม่ทำให้เกิดเซลล์ n+1 และ n-1',
+          'การจำลองดีเอ็นเอสมบูรณ์': 'ไม่เกิดความผิดปกติของจำนวน',
         },
-        'เอ็ดเวิร์ด = 18 · 1:8,000 · ศีรษะทุย'
-      );
-
-      addQ(
-        'AUTO', 'กลุ่มอาการออโตโซม',
-        'กลุ่มอาการใดเกิดจากแขนข้างสั้นของโครโมโซมคู่ที่ 5 ขาดหาย และมีเสียงร้องคล้ายแมว',
-        'กลุ่มอาการคริดูชาต์',
-        ['กลุ่มอาการพาเทา', 'กลุ่มอาการเอ็ดเวิร์ด', 'กลุ่มอาการดาวน์'],
-        'สไลด์คริดูชาต์ระบุว่าแขนสั้นคู่ 5 ขาดหาย หน้ากลม ใบหูต่ำ ร้องแหลมคล้ายแมว',
-        {
-          'กลุ่มอาการพาเทา': 'เป็น Trisomy 13 เกิน 1 แท่ง',
-          'กลุ่มอาการเอ็ดเวิร์ด': 'เป็น Trisomy 18 เกิน 1 แท่ง',
-          'กลุ่มอาการดาวน์': 'เป็น Trisomy 21 เกิน 1 แท่ง',
+        note: 'มี n ปกติ 2 เซลล์ = ไมโอซิส II',
+      },
+      {
+        id: 23, cat: 'STRUCT', subtag: 'Non-disjunction',
+        prompt: 'เมื่อเซลล์สืบพันธุ์แบบ n+1 ผสมกับเซลล์ปกติ n จะได้ไซโกตแบบใด',
+        correct: '2n+1',
+        distractors: [
+          '2n-1',
+          'n+1',
+          '3n',
+        ],
+        whyCorrect: '(n+1) + n = 2n+1',
+        whyOthers: {
+          '2n-1': 'เกิดจาก (n-1) + n',
+          'n+1': 'เป็นจำนวนของเซลล์สืบพันธุ์ ไม่ใช่ไซโกต',
+          '3n': 'เป็นพอลีพลอยดีทั้งชุด',
         },
-        'คริดูชาต์ = เสียงแมว (5p-)'
-      );
-
-      addQ(
-        'AUTO', 'จำนวนโครโมโซม',
-        'ภาวะที่จำนวนโครโมโซมเพิ่มหรือลดทั้งชุด เช่น 3n อย่างกล้วยหอมไม่มีเมล็ด คือภาวะใด',
-        'พอลีพลอยดี',
-        ['แอนูพลอยดี', 'โมโนโซมี', 'ไตรโซมี'],
-        'โน้ตระบุว่า Euploidy/Polyploidy คือการเพิ่มหรือลดทั้งชุด เช่น 3n กล้วยหอมไม่มีเมล็ด',
-        {
-          'แอนูพลอยดี': 'เปลี่ยนทีละแท่งหรือบางแท่ง (2n±1)',
-          'โมโนโซมี': 'ขาดหายไป 1 แท่ง (2n-1)',
-          'ไตรโซมี': 'เกินมา 1 แท่ง (2n+1)',
+        note: '(n+1) + n = 2n+1',
+      },
+      {
+        id: 24, cat: 'STRUCT', subtag: 'Non-disjunction',
+        prompt: 'เมื่อเซลล์สืบพันธุ์แบบ n-1 ผสมกับเซลล์ปกติ n จะได้ไซโกตแบบใด',
+        correct: '2n-1',
+        distractors: [
+          '2n+1',
+          'n-1',
+          '4n',
+        ],
+        whyCorrect: '(n-1) + n = 2n-1',
+        whyOthers: {
+          '2n+1': 'เกิดจาก (n+1) + n',
+          'n-1': 'เป็นจำนวนของเซลล์สืบพันธุ์',
+          '4n': 'เป็นเตตราพลอยดีทั้งชุด',
         },
-        'ทั้งชุด = Polyploidy (3n กล้วยหอม)'
-      );
-
-      const autoExtra = [
-        ['ลักษณะใดพบในกลุ่มอาการดาวน์ตามสไลด์', 'เส้นลายมือขาดและลิ้นจุกปาก', ['คอเป็นพังผืดกางเป็นปีก', 'หน้าอกโตในเพศชาย', 'เสียงร้องคล้ายแมว'], 'ตรงกับลักษณะในสไลด์ดาวน์'],
-        ['อัตราการพบของกลุ่มอาการดาวน์ตามสไลด์คือข้อใด', '1 ใน 660', ['1 ต่อ 8,000', '1 ต่อ 30,000', '1.3 ต่อ 1,000'], 'สไลด์ดาวน์ระบุพบ 1 ใน 660'],
-        ['กลุ่มอาการดาวน์มีความสัมพันธ์กับปัจจัยใดตามสไลด์', 'มารดาที่มีอายุมาก', ['การขาดวิตามินในวัยรุ่น', 'การได้รับรังสีหลังคลอด', 'การติดเชื้อไวรัสในวัยเด็ก'], 'สไลด์ระบุว่าพบบ่อยขึ้นในมารดาอายุมาก'],
-        ['ความผิดปกติของระบบไตและทางเดินปัสสาวะเด่นในสไลด์ใด', 'กลุ่มอาการเอ็ดเวิร์ด', ['กลุ่มอาการดาวน์', 'ทริปเปิลเอ็กซ์ ซินโดรม', 'กลุ่มอาการเทอร์เนอร์'], 'สไลด์เอ็ดเวิร์ดระบุ 60-80% มีความผิดปกติของไตและทางเดินปัสสาวะ'],
-        ['ลักษณะใดไม่ตรงกับกลุ่มอาการพาเทาในสไลด์', 'มีรูปร่างสูงและหน้าอกโต', ['น้ำหนักแรกเกิดน้อยกว่าเกณฑ์', 'มีความพิการทางสมองรุนแรง', 'มีความผิดปกติของอวัยวะแนวกลางลำตัว'], 'รูปร่างสูงหน้าอกโตเป็นของไคลน์เฟลเตอร์'],
-        ['ข้อใดจัดเป็นภาวะแอนูพลอยดีตามโน้ต', 'โครโมโซมเกินหรือขาด 1 แท่ง', ['โครโมโซมเพิ่มครบทั้งชุด 4n', 'การสลับลำดับในแท่งเดียว', 'การเปลี่ยนเบส 1 ตำแหน่ง'], 'Aneuploidy คือ 2n-1 หรือ 2n+1'],
-        ['สัญลักษณ์ของโมโนโซมีตามโน้ตคือข้อใด', '2n-1', ['2n+1', '3n', '4n'], 'Monosomy คือขาดไป 1 แท่ง'],
-        ['สัญลักษณ์ของไตรโซมีตามโน้ตคือข้อใด', '2n+1', ['2n-1', 'n', '2n'], 'Trisomy คือเกินมา 1 แท่ง'],
-        ['ลักษณะใดอยู่ในกลุ่มอาการคริดูชาต์ตามสไลด์', 'ใบหูอยู่ต่ำกว่าปกติ', ['มือกำแน่นและนิ้วเกิน', 'ท้ายทอยแบนและตัวนิ่ม', 'คอเป็นพังผืด'], 'สไลด์คริดูชาต์ระบุหน้ากลม ใบหูต่ำ ร้องคล้ายแมว'],
-        ['ข้อใดเรียงลำดับอัตราการพบจากมากไปน้อยได้ถูกต้อง', 'ดาวน์ · เอ็ดเวิร์ด · พาเทา', ['พาเทา · เอ็ดเวิร์ด · ดาวน์', 'เอ็ดเวิร์ด · ดาวน์ · พาเทา', 'พาเทา · ดาวน์ · เอ็ดเวิร์ด'], '1:660 > 1:8,000 > 1:30,000'],
-        ['โรคหัวใจพิการแต่กำเนิดพบในสไลด์เอ็ดเวิร์ดร้อยละเท่าใด', '60-80%', ['10%', '80-90%', '1.3%'], 'สไลด์เอ็ดเวิร์ดระบุร้อยละ 60-80'],
-        ['สัดส่วนที่มักไม่สามารถมีชีวิตอยู่ได้ในสไลด์พาเทาคือข้อใด', 'ร้อยละ 80-90', ['ร้อยละ 10', 'ร้อยละ 1.3', 'ร้อยละ 5'], 'สไลด์พาเทาระบุร้อยละ 80-90 มักไม่มีชีวิตอยู่ได้'],
-        ['กลุ่มอาการใดจัดเป็นความผิดปกติที่ออโตโซมทั้งหมด', 'ดาวน์ เอ็ดเวิร์ด พาเทา', ['เทอร์เนอร์ ไคลน์เฟลเตอร์ จาค็อบส์', 'ดาวน์ เทอร์เนอร์ จาค็อบส์', 'เอ็ดเวิร์ด เทอร์เนอร์ XXX'], 'ทั้งสามเกิดที่โครโมโซมคู่ 21, 18, 13'],
-        ['กะโหลกศีรษะเล็กกลม ท้ายทอยแบน ตัวนิ่ม ดั้งจมูกแบน ตรงกับข้อใด', 'กลุ่มอาการดาวน์', ['กลุ่มอาการเอ็ดเวิร์ด', 'กลุ่มอาการพาเทา', 'กลุ่มอาการคริดูชาต์'], 'เป็นลักษณะเด่นของดาวน์ในสไลด์'],
-        ['อาการใดที่สไลด์พาเทาระบุว่ามีความรุนแรงทางสมอง', 'พิการทางสมองรุนแรง', ['สติปัญญาปกติเท่าคนทั่วไป', 'มีเฉพาะการได้ยินลดลง', 'มีเฉพาะสีผิวซีด'], 'สไลด์พาเทาระบุมีความพิการทางสมองรุนแรง'],
-        ['กล้วยหอม 3n ไม่มีเมล็ดเกิดจากความผิดปกติแบบใด', 'จำนวนชุดโครโมโซม', ['การขาดหายของแขนคู่ 5', 'การเปลี่ยนเบสในยีนเดี่ยว', 'การสลับตำแหน่งคู่ 13'], '3n เป็นภาวะพอลีพลอยดี'],
-        ['ข้อใดไม่ใช่ลักษณะของกลุ่มอาการเอ็ดเวิร์ดตามสไลด์', 'นิ้วมือสั้นป้อมและลายมือขาด', ['ศีรษะทุยและคางเล็ก', 'กล้ามเนื้อเกร็ง', 'น้ำหนักแรกเกิดน้อยกว่าเกณฑ์'], 'ลายมือขาดเป็นของดาวน์'],
-        ['ข้อใดกล่าวถึงกลุ่มอาการคริดูชาต์ได้ถูกต้อง', 'เกิดที่ออโตโซมคู่ที่ 5', ['เกิดที่โครโมโซมเพศ X', 'เกิดจากโครโมโซมเกิน 1 แท่ง', 'พบในเพศชายเท่านั้น'], 'สไลด์ระบุเกิดที่ออโตโซม แขนสั้นคู่ 5 ขาดหาย'],
-        ['เมื่อเปรียบเทียบการพยากรณ์โรคของเอ็ดเวิร์ดกับพาเทา ข้อใดตรงสไลด์', 'เอ็ดเวิร์ดมี 10% เกิน 1 ปี', ['เอ็ดเวิร์ดอยู่ได้ทุกคน', 'พาเทาอยู่ได้เกิน 10 ปี', 'ทั้งคู่ไม่มีผลต่อชีวิต'], 'สไลด์เอ็ดเวิร์ดระบุเพียง 10% อยู่เกิน 1 ปี'],
-        ['ลักษณะใดต่อไปนี้เป็นจุดร่วมของดาวน์ เอ็ดเวิร์ด และพาเทา', 'ความผิดปกติที่ออโตโซม', ['โครโมโซม X หายไป 1 แท่ง', 'มีโครโมโซม Y เกิน 1 แท่ง', 'เกิดเฉพาะในเพศหญิง'], 'ทั้งสามเกิดที่ออโตโซม'],
-      ];
-      autoExtra.forEach(([p, c, d, w]) => {
-        const otherMap = {};
-        d.forEach(x => { otherMap[x] = 'ไม่ตรงกับข้อมูลในสไลด์หรือโน้ตที่กำหนด'; });
-        addQ('AUTO', 'ออโตโซม & จำนวน', p, c, d, w, otherMap, 'แยกคู่ 21 / 18 / 13 / 5p- ให้แม่น');
-      });
-
-      // =========================================================
-      // CATEGORY 4: SEX (25 questions)
-      // =========================================================
-      addQ(
-        'SEX', 'โครโมโซมเพศ',
-        'กลุ่มอาการใดเกิดในเพศหญิง มีโครโมโซม X หายไป 1 แท่ง และคอเป็นพังผืด',
-        'กลุ่มอาการเทอร์เนอร์',
-        ['กลุ่มอาการไคลน์เฟลเตอร์', 'ทริปเปิลเอ็กซ์ ซินโดรม', 'จาค็อบส์ ซินโดรม'],
-        'สไลด์เทอร์เนอร์ระบุเกิดในเพศหญิง โครโมโซม X หายไป 1 แท่ง คอเป็นพังผืด ไม่มีประจำเดือน เป็นหมัน',
-        {
-          'กลุ่มอาการไคลน์เฟลเตอร์': 'เกิดในเพศชาย มี X เกิน 1 แท่ง',
-          'ทริปเปิลเอ็กซ์ ซินโดรม': 'มี X เกิน 1 แท่ง (จาก XX เป็น XXX)',
-          'จาค็อบส์ ซินโดรม': 'มี Y เกิน 1 แท่ง (จาก XY เป็น XYY)',
+        note: '(n-1) + n = 2n-1',
+      },
+      {
+        id: 25, cat: 'STRUCT', subtag: 'โครงสร้างโครโมโซม',
+        prompt: 'ข้อใดอธิบายความต่างระหว่างการทำซ้ำกับการเคลื่อนย้ายต่างคู่ได้ถูกต้อง',
+        correct: 'การทำซ้ำเกิดในแท่งเดิม ส่วนการเคลื่อนย้ายเกิดข้ามคู่',
+        distractors: [
+          'การทำซ้ำเกิดข้ามคู่ ส่วนการเคลื่อนย้ายเกิดในแท่งเดิม',
+          'ทั้งสองอย่างทำให้จำนวนแท่งลดลงเสมอ',
+          'ทั้งสองอย่างเกิดเฉพาะในเซลล์เพศหญิง',
+        ],
+        whyCorrect: 'Duplication เพิ่มท่อนในแท่งเดิม ส่วน Reciprocal translocation แลกชิ้นส่วนต่างคู่',
+        whyOthers: {
+          'การทำซ้ำเกิดข้ามคู่ ส่วนการเคลื่อนย้ายเกิดในแท่งเดิม': 'สลับตำแหน่งกัน',
+          'ทั้งสองอย่างทำให้จำนวนแท่งลดลงเสมอ': 'ไม่จริงตามแผนภาพในโน้ต',
+          'ทั้งสองอย่างเกิดเฉพาะในเซลล์เพศหญิง': 'เกิดได้ทั้งสองเพศ',
         },
-        'เทอร์เนอร์ = XO หญิง คอพังผืด หมัน'
-      );
+        note: 'ซ้ำ = ในแท่งเดิม · ย้าย = ข้ามคู่',
+      },
 
-      addQ(
-        'SEX', 'โครโมโซมเพศ',
-        'กลุ่มอาการใดเกิดในเพศชาย มีโครโมโซม X เกิน 1 แท่ง รูปร่างสูง หน้าอกโต และเป็นหมัน',
-        'กลุ่มอาการไคลน์เฟลเตอร์',
-        ['กลุ่มอาการเทอร์เนอร์', 'จาค็อบส์ ซินโดรม', 'ทริปเปิลเอ็กซ์ ซินโดรม'],
-        'สไลด์ไคลน์เฟลเตอร์ระบุเกิดในเพศชาย พบ ~1.3:1,000 มี X เกิน 1 แท่ง สูง หน้าอกโต เป็นหมัน',
-        {
-          'กลุ่มอาการเทอร์เนอร์': 'เกิดในเพศหญิง ขาด X ไป 1 แท่ง',
-          'จาค็อบส์ ซินโดรม': 'มี Y เกิน 1 แท่ง ไม่ได้เด่นที่หน้าอกโต',
-          'ทริปเปิลเอ็กซ์ ซินโดรม': 'มี X เกินจาก XX เป็น XXX',
+      // AUTO (13 questions)
+      {
+        id: 26, cat: 'AUTO', subtag: 'จำนวนโครโมโซม',
+        prompt: 'ภาวะแอนูพลอยดีตามโน้ตหมายถึงข้อใด',
+        correct: 'โครโมโซมเพิ่มหรือลดจากปกติ 1 หรือไม่กี่แท่ง',
+        distractors: [
+          'โครโมโซมเพิ่มหรือลดครบทั้งชุด 3n หรือ 4n',
+          'ลำดับเบสในโคดอนเปลี่ยนโดยไม่เปลี่ยนกรดอะมิโน',
+          'แขนโครโมโซมสลับทิศภายในแท่งเดิม',
+        ],
+        whyCorrect: 'โน้ตระบุว่าแอนูพลอยดีคือจำนวนโครโมโซมเพิ่มหรือลดจากปกติ 1 หรือไม่กี่แท่ง',
+        whyOthers: {
+          'โครโมโซมเพิ่มหรือลดครบทั้งชุด 3n หรือ 4n': 'เป็นพอลีพลอยดี',
+          'ลำดับเบสในโคดอนเปลี่ยนโดยไม่เปลี่ยนกรดอะมิโน': 'เป็นการกลายแบบเงียบระดับยีน',
+          'แขนโครโมโซมสลับทิศภายในแท่งเดิม': 'เป็นการสลับตำแหน่งโครงสร้าง',
         },
-        'ไคลน์เฟลเตอร์ = ชาย XXY หน้าอกโต หมัน'
-      );
-
-      addQ(
-        'SEX', 'โครโมโซมเพศ',
-        'กลุ่มอาการใดมีโครโมโซม X เกิน 1 แท่งจาก XX เป็น XXX และมีตาห่าง รอบหัวเล็ก',
-        'ทริปเปิลเอ็กซ์ ซินโดรม',
-        ['กลุ่มอาการเทอร์เนอร์', 'กลุ่มอาการไคลน์เฟลเตอร์', 'จาค็อบส์ ซินโดรม'],
-        'สไลด์ระบุว่ามี X เกินจาก XX เป็น XXX ตาห่าง รอบหัวเล็ก กล้ามเนื้ออ่อนแรง',
-        {
-          'กลุ่มอาการเทอร์เนอร์': 'ขาด X เหลือ 1 แท่ง',
-          'กลุ่มอาการไคลน์เฟลเตอร์': 'เกิดในเพศชาย มี Y ร่วมด้วย',
-          'จาค็อบส์ ซินโดรม': 'มี Y เกินมา 1 แท่ง',
+        note: 'แอนูพลอยดี = 2n-1 หรือ 2n+1',
+      },
+      {
+        id: 27, cat: 'AUTO', subtag: 'จำนวนโครโมโซม',
+        prompt: 'ตัวอย่างพอลีพลอยดีที่ระบุในโน้ตคือข้อใด',
+        correct: 'กล้วยหอม 3n ไม่มีเมล็ด',
+        distractors: [
+          'ผู้ป่วย 45,XO คอเป็นพังผืด',
+          'ผู้ป่วยซิกเคิลเซลล์ Glu→Val',
+          'ผู้ป่วยคริดูชาต์ แขนสั้นคู่ 5 หาย',
+        ],
+        whyCorrect: 'โน้ตระบุกล้วยหอม 3n ไม่มีเมล็ดเป็นตัวอย่างของพอลีพลอยดี',
+        whyOthers: {
+          'ผู้ป่วย 45,XO คอเป็นพังผืด': 'เป็นแอนูพลอยดีของโครโมโซมเพศ',
+          'ผู้ป่วยซิกเคิลเซลล์ Glu→Val': 'เป็นมิวเทชันระดับยีน',
+          'ผู้ป่วยคริดูชาต์ แขนสั้นคู่ 5 หาย': 'เป็นการเปลี่ยนแปลงโครงสร้างโครโมโซม',
         },
-        'XXX = ตาห่าง รอบหัวเล็ก'
-      );
-
-      addQ(
-        'SEX', 'โครโมโซมเพศ',
-        'กลุ่มอาการใดมีโครโมโซม Y เกิน 1 แท่งจาก XY เป็น XYY และมีส่วนสูงมากกว่าปกติ',
-        'จาค็อบส์ ซินโดรม',
-        ['กลุ่มอาการไคลน์เฟลเตอร์', 'กลุ่มอาการเทอร์เนอร์', 'ทริปเปิลเอ็กซ์ ซินโดรม'],
-        'สไลด์ระบุว่ามี Y เกินจาก XY เป็น XYY สูงกว่าปกติ รอบหัวใหญ่ ควบคุมอารมณ์ยาก',
-        {
-          'กลุ่มอาการไคลน์เฟลเตอร์': 'มี X เกินมา 1 แท่ง',
-          'กลุ่มอาการเทอร์เนอร์': 'ขาด X ไป 1 แท่ง',
-          'ทริปเปิลเอ็กซ์ ซินโดรม': 'มี X เกินจาก XX เป็น XXX',
+        note: '3n ไม่มีเมล็ด = กล้วยหอม',
+      },
+      {
+        id: 28, cat: 'AUTO', subtag: 'กลุ่มอาการดาวน์',
+        prompt: 'กลุ่มอาการดาวน์เกิดจากความผิดปกติใดและพบในอัตราเท่าใดตามสไลด์',
+        correct: 'โครโมโซมคู่ที่ 21 เกิน 1 แท่ง พบ 1 ใน 660',
+        distractors: [
+          'โครโมโซมคู่ที่ 18 เกิน 1 แท่ง พบ 1 ต่อ 8,000',
+          'โครโมโซมคู่ที่ 13 เกิน 1 แท่ง พบ 1 ต่อ 30,000',
+          'แขนสั้นคู่ที่ 5 หายไป พบ 1.3 ต่อ 1,000',
+        ],
+        whyCorrect: 'สไลด์ดาวน์ระบุว่าโครโมโซมคู่ที่ 21 เกิน 1 แท่ง พบ 1 ใน 660 และพบบ่อยในมารดาอายุมาก',
+        whyOthers: {
+          'โครโมโซมคู่ที่ 18 เกิน 1 แท่ง พบ 1 ต่อ 8,000': 'เป็นกลุ่มอาการเอ็ดเวิร์ด',
+          'โครโมโซมคู่ที่ 13 เกิน 1 แท่ง พบ 1 ต่อ 30,000': 'เป็นกลุ่มอาการพาเทา',
+          'แขนสั้นคู่ที่ 5 หายไป พบ 1.3 ต่อ 1,000': 'เป็นกลุ่มอาการคริดูชาต์',
         },
-        'XYY = สูงมาก อารมณ์ควบคุมยาก'
-      );
+        note: 'ดาวน์ = 21 เกิน · 1:660',
+      },
+      {
+        id: 29, cat: 'AUTO', subtag: 'กลุ่มอาการดาวน์',
+        prompt: 'ลักษณะใดพบในกลุ่มอาการดาวน์ตามสไลด์',
+        correct: 'ท้ายทอยแบน ตัวนิ่ม ลิ้นจุกปาก และลายมือขาด',
+        distractors: [
+          'ศีรษะทุย คางเล็ก และ 10% อยู่เกิน 1 ปี',
+          'ปากแหว่งเพดานโหว่ นิ้วเกิน และ 80-90% ไม่อยู่',
+          'คอเป็นพังผืดกางเป็นปีก และไม่มีประจำเดือน',
+        ],
+        whyCorrect: 'สไลด์ดาวน์ระบุกะโหลกกลม ท้ายทอยแบน ตัวนิ่ม ดั้งแบน ตาชี้ขึ้น ลิ้นจุกปาก นิ้วสั้นป้อม ลายมือขาด',
+        whyOthers: {
+          'ศีรษะทุย คางเล็ก และ 10% อยู่เกิน 1 ปี': 'เป็นของกลุ่มอาการเอ็ดเวิร์ด',
+          'ปากแหว่งเพดานโหว่ นิ้วเกิน และ 80-90% ไม่อยู่': 'เป็นของกลุ่มอาการพาเทา',
+          'คอเป็นพังผืดกางเป็นปีก และไม่มีประจำเดือน': 'เป็นของกลุ่มอาการเทอร์เนอร์',
+        },
+        note: 'ดาวน์ = ลายมือขาด · ลิ้นจุกปาก',
+      },
+      {
+        id: 30, cat: 'AUTO', subtag: 'กลุ่มอาการเอ็ดเวิร์ด',
+        prompt: 'กลุ่มอาการเอ็ดเวิร์ดตรงกับข้อใดตามสไลด์',
+        correct: 'โครโมโซมคู่ที่ 18 เกิน 1 แท่ง พบ 1 ต่อ 8,000',
+        distractors: [
+          'โครโมโซมคู่ที่ 21 เกิน 1 แท่ง พบ 1 ใน 660',
+          'โครโมโซมคู่ที่ 13 เกิน 1 แท่ง พบ 1 ต่อ 30,000',
+          'โครโมโซม X หายไป 1 แท่ง ในเพศหญิง',
+        ],
+        whyCorrect: 'สไลด์เอ็ดเวิร์ดระบุ Trisomy 18 พบประมาณ 1 ต่อ 8,000',
+        whyOthers: {
+          'โครโมโซมคู่ที่ 21 เกิน 1 แท่ง พบ 1 ใน 660': 'เป็นกลุ่มอาการดาวน์',
+          'โครโมโซมคู่ที่ 13 เกิน 1 แท่ง พบ 1 ต่อ 30,000': 'เป็นกลุ่มอาการพาเทา',
+          'โครโมโซม X หายไป 1 แท่ง ในเพศหญิง': 'เป็นกลุ่มอาการเทอร์เนอร์',
+        },
+        note: 'เอ็ดเวิร์ด = 18 เกิน · 1:8,000',
+      },
+      {
+        id: 31, cat: 'AUTO', subtag: 'กลุ่มอาการเอ็ดเวิร์ด',
+        prompt: 'สัดส่วนการมีชีวิตรอดเกิน 1 ปีและความผิดปกติของไตในกลุ่มอาการเอ็ดเวิร์ดคือข้อใด',
+        correct: '10% อยู่เกิน 1 ปี และไต/ปัสสาวะผิดปกติ 60-80%',
+        distractors: [
+          '80-90% อยู่เกิน 1 ปี และไม่มีโรคหัวใจ',
+          '50% อยู่เกิน 10 ปี และมีนิ้วมือเกินทุกราย',
+          '100% มีสติปัญญาปกติและไม่มีความผิดปกติของไต',
+        ],
+        whyCorrect: 'สไลด์เอ็ดเวิร์ดระบุ 60-80% มีความผิดปกติของไตและทางเดินปัสสาวะ และเพียง 10% อยู่เกิน 1 ปี',
+        whyOthers: {
+          '80-90% อยู่เกิน 1 ปี และไม่มีโรคหัวใจ': 'สลับข้อมูลกับพาเทาและมีโรคหัวใจร่วมด้วย',
+          '50% อยู่เกิน 10 ปี และมีนิ้วมือเกินทุกราย': 'ไม่ตรงตามสไลด์',
+          '100% มีสติปัญญาปกติและไม่มีความผิดปกติของไต': 'สติปัญญาอ่อนมากถึงรุนแรง',
+        },
+        note: 'เอ็ดเวิร์ด = ไต 60-80% · เกิน 1 ปี 10%',
+      },
+      {
+        id: 32, cat: 'AUTO', subtag: 'กลุ่มอาการพาเทา',
+        prompt: 'กลุ่มอาการพาเทาตรงกับข้อใดตามสไลด์',
+        correct: 'โครโมโซมคู่ที่ 13 เกิน 1 แท่ง พบ 1 ต่อ 30,000',
+        distractors: [
+          'โครโมโซมคู่ที่ 18 เกิน 1 แท่ง พบ 1 ต่อ 8,000',
+          'โครโมโซมคู่ที่ 21 เกิน 1 แท่ง พบ 1 ใน 660',
+          'โครโมโซม Y เกิน 1 แท่ง ในเพศชาย',
+        ],
+        whyCorrect: 'สไลด์พาเทาระบุ Trisomy 13 พบประมาณ 1 ต่อ 30,000',
+        whyOthers: {
+          'โครโมโซมคู่ที่ 18 เกิน 1 แท่ง พบ 1 ต่อ 8,000': 'เป็นกลุ่มอาการเอ็ดเวิร์ด',
+          'โครโมโซมคู่ที่ 21 เกิน 1 แท่ง พบ 1 ใน 660': 'เป็นกลุ่มอาการดาวน์',
+          'โครโมโซม Y เกิน 1 แท่ง ในเพศชาย': 'เป็นจาค็อบส์ ซินโดรม',
+        },
+        note: 'พาเทา = 13 เกิน · 1:30,000',
+      },
+      {
+        id: 33, cat: 'AUTO', subtag: 'กลุ่มอาการพาเทา',
+        prompt: 'ลักษณะใดพบในกลุ่มอาการพาเทาตามสไลด์',
+        correct: 'ปากแหว่งเพดานโหว่ นิ้วเกิน และ 80-90% ไม่อยู่',
+        distractors: [
+          'ศีรษะทุย คางเล็ก และกล้ามเนื้อเกร็ง',
+          'คอเป็นพังผืด หัวนมห่าง และไม่มีประจำเดือน',
+          'รูปร่างสูง หน้าอกโต และเป็นหมัน',
+        ],
+        whyCorrect: 'สไลด์พาเทาระบุปากแหว่งเพดานโหว่ แนวกลางลำตัวผิดปกติ นิ้วเกิน มือกำแน่น และ 80-90% มักไม่อยู่',
+        whyOthers: {
+          'ศีรษะทุย คางเล็ก และกล้ามเนื้อเกร็ง': 'เป็นของกลุ่มอาการเอ็ดเวิร์ด',
+          'คอเป็นพังผืด หัวนมห่าง และไม่มีประจำเดือน': 'เป็นของกลุ่มอาการเทอร์เนอร์',
+          'รูปร่างสูง หน้าอกโต และเป็นหมัน': 'เป็นของกลุ่มอาการไคลน์เฟลเตอร์',
+        },
+        note: 'พาเทา = ปากแหว่ง · นิ้วเกิน · 80-90% ไม่อยู่',
+      },
+      {
+        id: 34, cat: 'AUTO', subtag: 'กลุ่มอาการคริดูชาต์',
+        prompt: 'สาเหตุและลักษณะเด่นของกลุ่มอาการคริดูชาต์ตามสไลด์คือข้อใด',
+        correct: 'แขนสั้นคู่ที่ 5 ขาดหาย มีเสียงร้องคล้ายแมว',
+        distractors: [
+          'คู่ที่ 21 เกิน 1 แท่ง มีเส้นลายมือขาด',
+          'คู่ที่ 18 เกิน 1 แท่ง มีศีรษะทุยและคางเล็ก',
+          'โครโมโซม X เกิน 1 แท่ง มีหน้าอกโต',
+        ],
+        whyCorrect: 'สไลด์คริดูชาต์ระบุว่าแขนสั้นของโครโมโซมคู่ที่ 5 ขาดหาย หน้ากลม ใบหูต่ำ ร้องแหลมคล้ายเสียงแมว',
+        whyOthers: {
+          'คู่ที่ 21 เกิน 1 แท่ง มีเส้นลายมือขาด': 'เป็นกลุ่มอาการดาวน์',
+          'คู่ที่ 18 เกิน 1 แท่ง มีศีรษะทุยและคางเล็ก': 'เป็นกลุ่มอาการเอ็ดเวิร์ด',
+          'โครโมโซม X เกิน 1 แท่ง มีหน้าอกโต': 'เป็นกลุ่มอาการไคลน์เฟลเตอร์',
+        },
+        note: 'คริดูชาต์ = 5p- · เสียงแมว',
+      },
+      {
+        id: 35, cat: 'AUTO', subtag: 'เปรียบเทียบออโตโซม',
+        prompt: 'ข้อใดเรียงอัตราการพบจากมากไปน้อยได้ถูกต้องตามสไลด์',
+        correct: 'ดาวน์ · เอ็ดเวิร์ด · พาเทา',
+        distractors: [
+          'พาเทา · เอ็ดเวิร์ด · ดาวน์',
+          'เอ็ดเวิร์ด · ดาวน์ · พาเทา',
+          'พาเทา · ดาวน์ · เอ็ดเวิร์ด',
+        ],
+        whyCorrect: '1:660 (ดาวน์) > 1:8,000 (เอ็ดเวิร์ด) > 1:30,000 (พาเทา)',
+        whyOthers: {
+          'พาเทา · เอ็ดเวิร์ด · ดาวน์': 'เรียงจากน้อยไปมาก',
+          'เอ็ดเวิร์ด · ดาวน์ · พาเทา': 'สลับลำดับดาวน์กับเอ็ดเวิร์ด',
+          'พาเทา · ดาวน์ · เอ็ดเวิร์ด': 'ลำดับไม่ถูกต้อง',
+        },
+        note: '660 < 8,000 < 30,000 (ตัวหารน้อย = พบบ่อย)',
+      },
+      {
+        id: 36, cat: 'AUTO', subtag: 'เปรียบเทียบออโตโซม',
+        prompt: 'จุดร่วมของดาวน์ เอ็ดเวิร์ด พาเทา และคริดูชาต์ตามสไลด์คือข้อใด',
+        correct: 'เกิดความผิดปกติที่ออโตโซมทั้งหมด',
+        distractors: [
+          'เกิดจากโครโมโซมเพศเกิน 1 แท่งทั้งหมด',
+          'เกิดจากการเพิ่มจำนวนชุดเป็น 3n ทั้งหมด',
+          'ผู้ป่วยทั้งหมดมีชีวิตยืนยาวเกิน 50 ปี',
+        ],
+        whyCorrect: 'ทั้ง 4 กลุ่มอาการเกิดที่ออโตโซม (คู่ 21, 18, 13 และแขนสั้นคู่ 5)',
+        whyOthers: {
+          'เกิดจากโครโมโซมเพศเกิน 1 แท่งทั้งหมด': 'ไม่ใช่ความผิดปกติของโครโมโซมเพศ',
+          'เกิดจากการเพิ่มจำนวนชุดเป็น 3n ทั้งหมด': 'เป็นแอนูพลอยดีและโครงสร้าง ไม่ใช่ 3n',
+          'ผู้ป่วยทั้งหมดมีชีวิตยืนยาวเกิน 50 ปี': 'เอ็ดเวิร์ดและพาเทามีอัตราการรอดชีวิตต่ำมาก',
+        },
+        note: '4 กลุ่มนี้ = ออโตโซมล้วน',
+      },
+      {
+        id: 37, cat: 'AUTO', subtag: 'จำนวนโครโมโซม',
+        prompt: 'สัญลักษณ์ของภาวะโมโนโซมีและไตรโซมีตามโน้ตคือข้อใด',
+        correct: 'โมโนโซมี 2n-1 และไตรโซมี 2n+1',
+        distractors: [
+          'โมโนโซมี 2n+1 และไตรโซมี 2n-1',
+          'โมโนโซมี 3n และไตรโซมี 4n',
+          'โมโนโซมี n และไตรโซมี 2n',
+        ],
+        whyCorrect: 'โน้ตระบุ Monosomy (2n-1) ขาด 1 แท่ง และ Trisomy (2n+1) เกิน 1 แท่ง',
+        whyOthers: {
+          'โมโนโซมี 2n+1 และไตรโซมี 2n-1': 'สลับเครื่องหมายบวกและลบ',
+          'โมโนโซมี 3n และไตรโซมี 4n': 'เป็นพอลีพลอยดีทั้งชุด',
+          'โมโนโซมี n และไตรโซมี 2n': 'เป็นแฮพลอยด์และดิพลอยด์',
+        },
+        note: 'โมโน = -1 · ไตร = +1',
+      },
+      {
+        id: 38, cat: 'AUTO', subtag: 'กลุ่มอาการคริดูชาต์',
+        prompt: 'ลักษณะใดไม่ตรงกับกลุ่มอาการคริดูชาต์ตามสไลด์',
+        correct: 'มีหน้าอกโตในเพศชายและเป็นหมัน',
+        distractors: [
+          'มีระดับสติปัญญาต่ำกว่าปกติ',
+          'มีศีรษะเล็กและใบหูอยู่ต่ำกว่าปกติ',
+          'มีเสียงร้องแหลมคล้ายเสียงแมว',
+        ],
+        whyCorrect: 'หน้าอกโตในเพศชายเป็นของไคลน์เฟลเตอร์ ไม่ใช่คริดูชาต์',
+        whyOthers: {
+          'มีระดับสติปัญญาต่ำกว่าปกติ': 'เป็นลักษณะที่สไลด์ระบุ',
+          'มีศีรษะเล็กและใบหูอยู่ต่ำกว่าปกติ': 'เป็นลักษณะที่สไลด์ระบุ',
+          'มีเสียงร้องแหลมคล้ายเสียงแมว': 'เป็นลักษณะเด่นที่สุดของคริดูชาต์',
+        },
+        note: 'คริดูชาต์ = แขนสั้นคู่ 5 หาย',
+      },
 
-      const sexExtra = [
-        ['อัตราการพบของกลุ่มอาการไคลน์เฟลเตอร์ตามสไลด์คือเท่าใด', 'ประมาณ 1.3 ต่อ 1,000', ['1 ต่อ 660', '1 ต่อ 8,000', '1 ต่อ 30,000'], 'สไลด์ระบุประมาณ 1.3 ต่อ 1,000'],
-        ['ลักษณะใดพบในกลุ่มอาการเทอร์เนอร์ตามสไลด์', 'กระดูกอกกว้างแบนและหัวนมห่าง', ['ลิ้นจุกปากและดั้งแบน', 'นิ้วเกินและมือกำแน่น', 'ศีรษะทุยและคางเล็ก'], 'สไลด์เทอร์เนอร์ระบุตัวเตี้ย อกกว้าง หัวนมห่าง คอเป็นพังผืด'],
-        ['ข้อใดเป็นความแตกต่างระหว่างไคลน์เฟลเตอร์กับจาค็อบส์', 'แท่งที่เกินเป็น X หรือ Y', ['จำนวนแขนสั้นที่หายไป', 'การเกิดในเพศหญิงล้วน', 'การมีนิ้วมือเกิน'], 'ไคลน์เฟลเตอร์เกิน X ส่วนจาค็อบส์เกิน Y'],
-        ['ลักษณะใดตรงกับจาค็อบส์ ซินโดรมตามสไลด์', 'พัฒนาการกล้ามเนื้อมัดใหญ่ช้า', ['ไม่มีประจำเดือน', 'ปากแหว่งเพดานโหว่', 'เส้นลายมือขาด'], 'สไลด์ระบุกล้ามเนื้อมัดใหญ่ช้ากว่าปกติ'],
-        ['ลักษณะใดตรงกับทริปเปิลเอ็กซ์ ซินโดรมตามสไลด์', 'กล้ามเนื้ออ่อนแรงกว่าปกติ', ['กระดูกอกกว้างแบน', 'หน้าอกโตในเพศชาย', 'เสียงร้องคล้ายแมว'], 'สไลด์ระบุกล้ามเนื้ออ่อนแรงกว่าปกติและมีปัญหาพฤติกรรม/อารมณ์'],
-        ['ข้อใดมีลักษณะเป็นหมันตามสไลด์', 'เทอร์เนอร์และไคลน์เฟลเตอร์', ['ดาวน์และคริดูชาต์', 'เอ็ดเวิร์ดและพาเทา', 'ทริปเปิลเอ็กซ์และจาค็อบส์'], 'สไลด์ระบุเป็นหมันในเทอร์เนอร์และไคลน์เฟลเตอร์'],
-        ['สัญลักษณ์ 45,XO ในโน้ตตรงกับกลุ่มอาการใด', 'กลุ่มอาการเทอร์เนอร์', ['กลุ่มอาการไคลน์เฟลเตอร์', 'กลุ่มอาการดาวน์', 'กลุ่มอาการพาเทา'], 'โน้ตระบุ Monosomy (2n-1) เช่น 45,XO'],
-        ['ข้อใดต่อไปนี้ไม่เกี่ยวข้องกับโครโมโซมเพศตามสไลด์', 'Trisomy 18', ['XXY', 'XYY', 'XXX'], 'Trisomy 18 เป็นออโตโซม'],
-        ['สติปัญญาของจาค็อบส์ ซินโดรมตามสไลด์อยู่ในระดับใด', 'ต่ำกว่าปกติเล็กน้อย', ['พิการทางสมองรุนแรง', 'สูญเสียการได้ยินทั้งหมด', 'สูงกว่าปกติมาก'], 'สไลด์ระบุสติปัญญาต่ำกว่าปกติเล็กน้อย'],
-        ['สติปัญญาของเทอร์เนอร์และไคลน์เฟลเตอร์ตามสไลด์ตรงกับข้อใด', 'ต่ำกว่าปกติ', ['ปกติเท่ากันทุกประการ', 'รุนแรงที่สุดในทุกกลุ่ม', 'ไม่มีการกล่าวถึง'], 'ทั้งสองสไลด์ระบุมีระดับสติปัญญาต่ำกว่าปกติ'],
-        ['ข้อใดจับคู่เพศกับกลุ่มอาการได้ถูกต้อง', 'เพศหญิง - เทอร์เนอร์', ['เพศชาย - เทอร์เนอร์', 'เพศหญิง - ไคลน์เฟลเตอร์', 'เพศชาย - XXX'], 'เทอร์เนอร์เกิดในเพศหญิง'],
-        ['อาการใดพบในกลุ่มอาการเทอร์เนอร์แต่ไม่พบในไคลน์เฟลเตอร์', 'คอเป็นพังผืดกางเป็นปีก', ['รูปร่างสูง', 'หน้าอกโต', 'มีโครโมโซม Y'], 'คอเป็นพังผืดเป็นลักษณะของเทอร์เนอร์'],
-        ['เมื่อเปรียบเทียบความสูงของเทอร์เนอร์กับไคลน์เฟลเตอร์ ข้อใดถูก', 'เทอร์เนอร์เตี้ย ไคลน์เฟลเตอร์สูง', ['ทั้งคู่ตัวเตี้ยเท่ากัน', 'ทั้งคู่สูงกว่าปกติ', 'เทอร์เนอร์สูง ไคลน์เฟลเตอร์เตี้ย'], 'เทอร์เนอร์ตัวเตี้ย ส่วนไคลน์เฟลเตอร์รูปร่างสูง'],
-        ['ข้อใดคือผลของพฤติกรรมและอารมณ์ในจาค็อบส์ ซินโดรม', 'ควบคุมได้ยาก', ['ไม่แสดงออกเลย', 'มีเฉพาะตอนหลับ', 'ทำให้หายเป็นหมัน'], 'สไลด์ระบุมีพฤติกรรมและอารมณ์ที่ควบคุมได้ยาก'],
-        ['รอบหัวใหญ่พบในกลุ่มอาการใดตามสไลด์', 'จาค็อบส์ ซินโดรม', ['กลุ่มอาการเทอร์เนอร์', 'กลุ่มอาการดาวน์', 'กลุ่มอาการพาเทา'], 'สไลด์จาค็อบส์ระบุรอบหัวใหญ่'],
-        ['รอบหัวเล็กพบในกลุ่มอาการใดตามสไลด์', 'ทริปเปิลเอ็กซ์ ซินโดรม', ['จาค็อบส์ ซินโดรม', 'กลุ่มอาการไคลน์เฟลเตอร์', 'กลุ่มอาการเทอร์เนอร์'], 'สไลด์ทริปเปิลเอ็กซ์ระบุรอบหัวเล็ก'],
-        ['ผู้ป่วยที่มี 47,XYY จะมีจำนวนโครโมโซมทั้งหมดกี่แท่ง', '47 แท่ง', ['45 แท่ง', '46 แท่ง', '48 แท่ง'], 'มีโครโมโซมเกิน 1 แท่งจาก 46 เป็น 47'],
-        ['หากวิเคราะห์เปรียบเทียบ 4 กลุ่มอาการเพศ ข้อใดถูกทั้งหมด', 'XO ขาด X · XXY เกิน X', ['XO เกิน X · XXY ขาด X', 'XYY ขาด Y · XXX ขาด X', 'XXY ขาด Y · XO เกิน Y'], 'ตรงตามข้อมูลสไลด์โครโมโซมเพศ'],
-        ['ลักษณะเด่นทางกายภาพของไคลน์เฟลเตอร์ที่เห็นชัดในภาพคือข้อใด', 'หน้าอกโต', ['ปากแหว่ง', 'คอเป็นพังผืด', 'นิ้วเกิน'], 'สไลด์ระบุรูปร่างสูง หน้าอกโต เป็นหมัน'],
-        ['ข้อใดกล่าวถึงกลุ่มอาการเทอร์เนอร์ได้ครบถ้วนที่สุด', 'หญิง ขาด X เตี้ย หมัน', ['ชาย เกิน X สูง หมัน', 'หญิง เกิน Y เตี้ย ปกติ', 'ชาย ขาด Y เตี้ย หมัน'], 'ตรงกับสไลด์เทอร์เนอร์'],
-        ['ข้อใดไม่ใช่อาการของทริปเปิลเอ็กซ์ ซินโดรมตามสไลด์', 'คอเป็นพังผืดกางเป็นปีก', ['ตาห่าง', 'รอบหัวเล็ก', 'กล้ามเนื้ออ่อนแรง'], 'คอเป็นพังผืดเป็นของเทอร์เนอร์'],
-      ];
-      sexExtra.forEach(([p, c, d, w]) => {
-        const otherMap = {};
-        d.forEach(x => { otherMap[x] = 'ไม่ตรงกับข้อมูลสไลด์กลุ่มอาการโครโมโซมเพศ'; });
-        addQ('SEX', 'โครโมโซมเพศ & เปรียบเทียบ', p, c, d, w, otherMap, 'ตรวจเพศ + แท่งที่เกิน/ขาดทุกครั้ง');
-      });
+      // SEX (12 questions)
+      {
+        id: 39, cat: 'SEX', subtag: 'กลุ่มอาการเทอร์เนอร์',
+        prompt: 'กลุ่มอาการเทอร์เนอร์เกิดในเพศใดและมีโครโมโซมผิดปกติอย่างไร',
+        correct: 'เพศหญิง โครโมโซม X หายไป 1 แท่ง',
+        distractors: [
+          'เพศชาย โครโมโซม X เกินมา 1 แท่ง',
+          'เพศชาย โครโมโซม Y เกินมา 1 แท่ง',
+          'เพศหญิง โครโมโซม X เกินมา 1 แท่ง',
+        ],
+        whyCorrect: 'สไลด์เทอร์เนอร์ระบุเกิดในเพศหญิง โครโมโซม X หายไป 1 แท่ง (45,XO)',
+        whyOthers: {
+          'เพศชาย โครโมโซม X เกินมา 1 แท่ง': 'เป็นกลุ่มอาการไคลน์เฟลเตอร์',
+          'เพศชาย โครโมโซม Y เกินมา 1 แท่ง': 'เป็นจาค็อบส์ ซินโดรม',
+          'เพศหญิง โครโมโซม X เกินมา 1 แท่ง': 'เป็นทริปเปิลเอ็กซ์ ซินโดรม',
+        },
+        note: 'เทอร์เนอร์ = หญิง ขาด X (45,XO)',
+      },
+      {
+        id: 40, cat: 'SEX', subtag: 'กลุ่มอาการเทอร์เนอร์',
+        prompt: 'ลักษณะใดพบในกลุ่มอาการเทอร์เนอร์ตามสไลด์',
+        correct: 'ตัวเตี้ย อกกว้าง หัวนมห่าง คอเป็นพังผืด และเป็นหมัน',
+        distractors: [
+          'รูปร่างสูง หน้าอกโต และมีโครโมโซม Y',
+          'รอบหัวใหญ่ ส่วนสูงมาก และควบคุมอารมณ์ยาก',
+          'ปากแหว่งเพดานโหว่ นิ้วเกิน และมือกำแน่น',
+        ],
+        whyCorrect: 'สไลด์เทอร์เนอร์ระบุตัวเตี้ย กระดูกอกกว้างแบน หัวนมห่าง คอเป็นพังผืด ไม่มีประจำเดือน เป็นหมัน',
+        whyOthers: {
+          'รูปร่างสูง หน้าอกโต และมีโครโมโซม Y': 'เป็นไคลน์เฟลเตอร์',
+          'รอบหัวใหญ่ ส่วนสูงมาก และควบคุมอารมณ์ยาก': 'เป็นจาค็อบส์',
+          'ปากแหว่งเพดานโหว่ นิ้วเกิน และมือกำแน่น': 'เป็นพาเทา',
+        },
+        note: 'เทอร์เนอร์ = คอพังผืด · หัวนมห่าง · หมัน',
+      },
+      {
+        id: 41, cat: 'SEX', subtag: 'กลุ่มอาการไคลน์เฟลเตอร์',
+        prompt: 'กลุ่มอาการไคลน์เฟลเตอร์เกิดในเพศใดและมีลักษณะเด่นอย่างไร',
+        correct: 'เพศชาย มี X เกิน 1 แท่ง สูง หน้าอกโต เป็นหมัน',
+        distractors: [
+          'เพศหญิง ขาด X ไป 1 แท่ง ตัวเตี้ย คอพังผืด',
+          'เพศชาย มี Y เกิน 1 แท่ง รอบหัวใหญ่ อารมณ์รุนแรง',
+          'เพศหญิง มี X เกินจาก XX เป็น XXX ตาห่าง',
+        ],
+        whyCorrect: 'สไลด์ไคลน์เฟลเตอร์ระบุเกิดในเพศชาย (~1.3:1,000) มี X เกิน 1 แท่ง สูง หน้าอกโต เป็นหมัน',
+        whyOthers: {
+          'เพศหญิง ขาด X ไป 1 แท่ง ตัวเตี้ย คอพังผืด': 'เป็นเทอร์เนอร์',
+          'เพศชาย มี Y เกิน 1 แท่ง รอบหัวใหญ่ อารมณ์รุนแรง': 'เป็นจาค็อบส์',
+          'เพศหญิง มี X เกินจาก XX เป็น XXX ตาห่าง': 'เป็นทริปเปิลเอ็กซ์',
+        },
+        note: 'ไคลน์เฟลเตอร์ = ชาย XXY หน้าอกโต หมัน',
+      },
+      {
+        id: 42, cat: 'SEX', subtag: 'กลุ่มอาการไคลน์เฟลเตอร์',
+        prompt: 'อัตราการพบของกลุ่มอาการไคลน์เฟลเตอร์ตามสไลด์คือข้อใด',
+        correct: 'ประมาณ 1.3 ต่อ 1,000 คน',
+        distractors: [
+          'ประมาณ 1 ใน 660 คน',
+          'ประมาณ 1 ต่อ 8,000 คน',
+          'ประมาณ 1 ต่อ 30,000 คน',
+        ],
+        whyCorrect: 'สไลด์ไคลน์เฟลเตอร์ระบุพบประมาณ 1.3 ต่อ 1,000 คน',
+        whyOthers: {
+          'ประมาณ 1 ใน 660 คน': 'เป็นอัตราของกลุ่มอาการดาวน์',
+          'ประมาณ 1 ต่อ 8,000 คน': 'เป็นอัตราของกลุ่มอาการเอ็ดเวิร์ด',
+          'ประมาณ 1 ต่อ 30,000 คน': 'เป็นอัตราของกลุ่มอาการพาเทา',
+        },
+        note: 'ไคลน์เฟลเตอร์ ≈ 1.3 : 1,000',
+      },
+      {
+        id: 43, cat: 'SEX', subtag: 'ทริปเปิลเอ็กซ์',
+        prompt: 'ทริปเปิลเอ็กซ์ ซินโดรมมีโครโมโซมเพศและลักษณะตามสไลด์อย่างไร',
+        correct: 'จาก XX เป็น XXX ตาห่าง รอบหัวเล็ก กล้ามเนื้ออ่อนแรง',
+        distractors: [
+          'จาก XY เป็น XYY ส่วนสูงมาก รอบหัวใหญ่',
+          'จาก XY เป็น XXY หน้าอกโต เป็นหมัน',
+          'ขาด X เหลือ 1 แท่ง คอเป็นพังผืด ไม่มีประจำเดือน',
+        ],
+        whyCorrect: 'สไลด์ทริปเปิลเอ็กซ์ระบุมี X เกินจาก XX เป็น XXX ตาห่าง รอบหัวเล็ก กล้ามเนื้ออ่อนแรง',
+        whyOthers: {
+          'จาก XY เป็น XYY ส่วนสูงมาก รอบหัวใหญ่': 'เป็นจาค็อบส์ ซินโดรม',
+          'จาก XY เป็น XXY หน้าอกโต เป็นหมัน': 'เป็นไคลน์เฟลเตอร์',
+          'ขาด X เหลือ 1 แท่ง คอเป็นพังผืด ไม่มีประจำเดือน': 'เป็นเทอร์เนอร์',
+        },
+        note: 'XXX = ตาห่าง · รอบหัวเล็ก',
+      },
+      {
+        id: 44, cat: 'SEX', subtag: 'จาค็อบส์ ซินโดรม',
+        prompt: 'จาค็อบส์ ซินโดรมมีโครโมโซมเพศและลักษณะตามสไลด์อย่างไร',
+        correct: 'จาก XY เป็น XYY สูงกว่าปกติ รอบหัวใหญ่ ควบคุมอารมณ์ยาก',
+        distractors: [
+          'จาก XX เป็น XXX ตาห่าง รอบหัวเล็ก',
+          'ขาด X ไป 1 แท่ง ตัวเตี้ย อกกว้าง',
+          'มี X เกินในเพศชาย หน้าอกโต เป็นหมัน',
+        ],
+        whyCorrect: 'สไลด์จาค็อบส์ระบุมี Y เกินจาก XY เป็น XYY สูงกว่าปกติ รอบหัวใหญ่ ควบคุมอารมณ์ยาก',
+        whyOthers: {
+          'จาก XX เป็น XXX ตาห่าง รอบหัวเล็ก': 'เป็นทริปเปิลเอ็กซ์',
+          'ขาด X ไป 1 แท่ง ตัวเตี้ย อกกว้าง': 'เป็นเทอร์เนอร์',
+          'มี X เกินในเพศชาย หน้าอกโต เป็นหมัน': 'เป็นไคลน์เฟลเตอร์',
+        },
+        note: 'XYY = สูงมาก · อารมณ์ควบคุมยาก',
+      },
+      {
+        id: 45, cat: 'SEX', subtag: 'เปรียบเทียบโครโมโซมเพศ',
+        prompt: 'ความแตกต่างหลักระหว่างไคลน์เฟลเตอร์กับจาค็อบส์คือข้อใด',
+        correct: 'แท่งที่เกินมาเป็น X หรือ Y',
+        distractors: [
+          'จำนวนแขนสั้นที่ขาดหายของคู่ที่ 5',
+          'การเกิดในเพศหญิงล้วนทั้งคู่',
+          'การมีนิ้วมือเกินและปากแหว่ง',
+        ],
+        whyCorrect: 'ไคลน์เฟลเตอร์มี X เกิน (XXY) ส่วนจาค็อบส์มี Y เกิน (XYY)',
+        whyOthers: {
+          'จำนวนแขนสั้นที่ขาดหายของคู่ที่ 5': 'เป็นของคริดูชาต์',
+          'การเกิดในเพศหญิงล้วนทั้งคู่': 'ทั้งสองมีโครโมโซม Y ร่วมด้วย',
+          'การมีนิ้วมือเกินและปากแหว่ง': 'เป็นของพาเทา',
+        },
+        note: 'XXY = เกิน X · XYY = เกิน Y',
+      },
+      {
+        id: 46, cat: 'SEX', subtag: 'เปรียบเทียบโครโมโซมเพศ',
+        prompt: 'ข้อใดจับคู่กลุ่มอาการกับลักษณะเป็นหมันได้ตรงตามสไลด์',
+        correct: 'เทอร์เนอร์และไคลน์เฟลเตอร์',
+        distractors: [
+          'ดาวน์และคริดูชาต์',
+          'เอ็ดเวิร์ดและพาเทา',
+          'ทริปเปิลเอ็กซ์และจาค็อบส์',
+        ],
+        whyCorrect: 'สไลด์ระบุคำว่าเป็นหมันชัดในกลุ่มอาการเทอร์เนอร์และไคลน์เฟลเตอร์',
+        whyOthers: {
+          'ดาวน์และคริดูชาต์': 'สไลด์ไม่ได้ระบุเป็นหมันในสองกลุ่มนี้',
+          'เอ็ดเวิร์ดและพาเทา': 'สไลด์ไม่ได้ระบุเป็นหมัน แต่เน้นอัตราการรอดชีวิต',
+          'ทริปเปิลเอ็กซ์และจาค็อบส์': 'สไลด์ไม่ได้ระบุเป็นหมัน',
+        },
+        note: 'หมันในสไลด์เพศ: เทอร์เนอร์ & ไคลน์เฟลเตอร์',
+      },
+      {
+        id: 47, cat: 'SEX', subtag: 'เปรียบเทียบโครโมโซมเพศ',
+        prompt: 'เมื่อเทียบความสูงของเทอร์เนอร์กับไคลน์เฟลเตอร์ ข้อใดถูกต้อง',
+        correct: 'เทอร์เนอร์ตัวเตี้ย ส่วนไคลน์เฟลเตอร์รูปร่างสูง',
+        distractors: [
+          'เทอร์เนอร์รูปร่างสูง ส่วนไคลน์เฟลเตอร์ตัวเตี้ย',
+          'ทั้งคู่มีส่วนสูงต่ำกว่าเกณฑ์เท่ากัน',
+          'ทั้งคู่มีส่วนสูงมากกว่าปกติเท่ากัน',
+        ],
+        whyCorrect: 'สไลด์เทอร์เนอร์ระบุตัวเตี้ย ส่วนไคลน์เฟลเตอร์ระบุรูปร่างสูง',
+        whyOthers: {
+          'เทอร์เนอร์รูปร่างสูง ส่วนไคลน์เฟลเตอร์ตัวเตี้ย': 'สลับลักษณะกัน',
+          'ทั้งคู่มีส่วนสูงต่ำกว่าเกณฑ์เท่ากัน': 'ไคลน์เฟลเตอร์รูปร่างสูง',
+          'ทั้งคู่มีส่วนสูงมากกว่าปกติเท่ากัน': 'เทอร์เนอร์ตัวเตี้ย',
+        },
+        note: 'XO เตี้ย · XXY สูง',
+      },
+      {
+        id: 48, cat: 'SEX', subtag: 'จาค็อบส์ ซินโดรม',
+        prompt: 'ระดับสติปัญญาของจาค็อบส์ ซินโดรมตามสไลด์อยู่ในเกณฑ์ใด',
+        correct: 'ต่ำกว่าปกติเล็กน้อย',
+        distractors: [
+          'พิการทางสมองรุนแรงที่สุด',
+          'สูงกว่าปกติมาก',
+          'ไม่มีความผิดปกติทางอารมณ์',
+        ],
+        whyCorrect: 'สไลด์จาค็อบส์ระบุมีระดับสติปัญญาต่ำกว่าปกติเล็กน้อย',
+        whyOthers: {
+          'พิการทางสมองรุนแรงที่สุด': 'เป็นลักษณะของพาเทา',
+          'สูงกว่าปกติมาก': 'ที่มากกว่าปกติคือส่วนสูง ไม่ใช่สติปัญญา',
+          'ไม่มีความผิดปกติทางอารมณ์': 'สไลด์ระบุควบคุมอารมณ์ได้ยาก',
+        },
+        note: 'XYY = สติปัญญาต่ำกว่าปกติเล็กน้อย',
+      },
+      {
+        id: 49, cat: 'SEX', subtag: 'เปรียบเทียบโครโมโซมเพศ',
+        prompt: 'ผู้ป่วยที่มีโครโมโซมเพศแบบ XYY มีจำนวนโครโมโซมทั้งหมดกี่แท่ง',
+        correct: '47 แท่ง',
+        distractors: [
+          '45 แท่ง',
+          '46 แท่ง',
+          '48 แท่ง',
+        ],
+        whyCorrect: 'มีโครโมโซม Y เกินมา 1 แท่งจาก 46 เป็น 47 แท่ง',
+        whyOthers: {
+          '45 แท่ง': 'เช่น 45,XO (เทอร์เนอร์)',
+          '46 แท่ง': 'เป็นจำนวนปกติ',
+          '48 แท่ง': 'เกินมา 2 แท่ง',
+        },
+        note: '46 + 1 = 47 แท่ง',
+      },
+      {
+        id: 50, cat: 'SEX', subtag: 'เปรียบเทียบโครโมโซมเพศ',
+        prompt: 'ข้อใดสรุปความผิดปกติของโครโมโซมเพศทั้ง 4 กลุ่มได้ถูกต้องทั้งหมด',
+        correct: 'XO ขาด X · XXY เกิน X · XXX เกิน X · XYY เกิน Y',
+        distractors: [
+          'XO เกิน X · XXY ขาด X · XXX ขาด Y · XYY เกิน X',
+          'XO ขาด Y · XXY เกิน Y · XXX เกิน Y · XYY ขาด X',
+          'XO ปกติ · XXY ขาด X · XXX เกิน Y · XYY เกิน X',
+        ],
+        whyCorrect: 'สอดคล้องกับทั้ง 4 สไลด์โครโมโซมเพศที่กำหนด',
+        whyOthers: {
+          'XO เกิน X · XXY ขาด X · XXX ขาด Y · XYY เกิน X': 'สลับการเกิน/ขาดทุกกลุ่ม',
+          'XO ขาด Y · XXY เกิน Y · XXX เกิน Y · XYY ขาด X': 'ผิดทั้งเพศและแท่งที่เกิน/ขาด',
+          'XO ปกติ · XXY ขาด X · XXX เกิน Y · XYY เกิน X': 'ไม่ตรงตามข้อมูลสไลด์',
+        },
+        note: 'ทวน 4 กลุ่ม: XO / XXY / XXX / XYY',
+      },
+    ];
 
-      return bank.slice(0, 100);
-    }
-
-    /**
-     * Shuffle array using Fisher-Yates.
-     */
     function shuffle(arr) {
       const a = arr.slice();
       for (let i = a.length - 1; i > 0; i--) {
@@ -1139,95 +1359,82 @@
     }
 
     /**
-     * Build balanced exam set with no repeating answer pattern (~25 per ก, ข, ค, ง)
-     * and no dominant correct letter.
+     * Build balanced exam set with ก, ข, ค, ง counts ~12-13 each and no repeating pattern.
      */
-    function buildBalancedExam(filterCat) {
-      const all = buildQuestionBank();
-      let pool = filterCat === 'ALL' ? all : all.filter(q => q.cat === filterCat);
-      pool = shuffle(pool);
-
-      const labels = ['ก', 'ข', 'ค', 'ง'];
+    function buildBalancedSet(sourceQuestions) {
+      const pool = shuffle(sourceQuestions);
       const n = pool.length;
-      const targetCounts = [0, 0, 0, 0];
+      const labels = ['ก', 'ข', 'ค', 'ง'];
       const base = Math.floor(n / 4);
-      let rem = n % 4;
+      const rem = n % 4;
       const quotas = [base, base, base, base];
       const remOrder = shuffle([0, 1, 2, 3]);
       for (let i = 0; i < rem; i++) quotas[remOrder[i]]++;
 
-      // Assign balanced correct index without repeating previous index
-      const correctIndices = [];
-      let prevIdx = -1;
+      const counts = [0, 0, 0, 0];
+      const indices = [];
+      let prev = -1;
+
       for (let i = 0; i < n; i++) {
-        const candidates = [0, 1, 2, 3].filter(idx => targetCounts[idx] < quotas[idx] && idx !== prevIdx);
-        const fallback = [0, 1, 2, 3].filter(idx => targetCounts[idx] < quotas[idx]);
-        const chosenPool = candidates.length ? candidates : fallback;
-        const chosen = chosenPool[Math.floor(Math.random() * chosenPool.length)];
-        targetCounts[chosen]++;
-        correctIndices.push(chosen);
-        prevIdx = chosen;
+        const cands = [0, 1, 2, 3].filter(k => counts[k] < quotas[k] && k !== prev);
+        const fallback = [0, 1, 2, 3].filter(k => counts[k] < quotas[k]);
+        const list = cands.length ? cands : fallback;
+        const pick = list[Math.floor(Math.random() * list.length)];
+        counts[pick]++;
+        indices.push(pick);
+        prev = pick;
       }
 
-      return pool.map((q, i) => {
-        const correctIdx = correctIndices[i];
-        const shuffledDistractors = shuffle(q.distractors);
+      return pool.map((q, idx) => {
+        const cIdx = indices[idx];
+        const dists = shuffle(q.distractors);
         const options = [];
         let dPtr = 0;
         for (let k = 0; k < 4; k++) {
-          if (k === correctIdx) {
+          if (k === cIdx) {
             options.push({ label: labels[k], text: q.correct, isCorrect: true });
           } else {
-            const dText = shuffledDistractors[dPtr++];
-            options.push({ label: labels[k], text: dText, isCorrect: false });
+            options.push({ label: labels[k], text: dists[dPtr++], isCorrect: false });
           }
         }
         return {
           ...q,
-          examNumber: i + 1,
+          examNumber: idx + 1,
           options,
-          correctLabel: labels[correctIdx],
+          correctLabel: labels[cIdx],
         };
       });
     }
 
-    // Application State
-    const STORAGE_KEY = 'bio_mutation_exam_v1';
+    const STORAGE_KEY = 'bio_mutation_50_v1';
     let state = {
-      mode: 'practice', // 'practice' | 'exam'
-      timerLimitSec: 90 * 60,
-      remainingSec: 90 * 60,
+      mode: 'practice',
+      timerLimitSec: 3600,
+      remainingSec: 3600,
       categoryFilter: 'ALL',
       questions: [],
-      answers: {}, // examNumber -> label ('ก'|'ข'|'ค'|'ง')
+      answers: {},
       currentIndex: 0,
       submitted: false,
       reviewFilter: 'wrong',
-      startedAt: null,
+      isRetryWrong: false,
     };
 
-    let timerInterval = null;
+    let timerId = null;
 
     function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) {
-        // Ignore storage quota errors
-      }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
     }
 
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return null;
-        const parsed = JSON.parse(raw);
-        if (parsed && Array.isArray(parsed.questions) && parsed.questions.length > 0) {
-          return parsed;
-        }
+        const p = JSON.parse(raw);
+        return p && Array.isArray(p.questions) && p.questions.length > 0 ? p : null;
       } catch (e) {
         return null;
       }
-      return null;
     }
 
     function showToast(msg) {
@@ -1235,84 +1442,71 @@
       box.textContent = msg;
       box.classList.remove('hidden');
       clearTimeout(box._t);
-      box._t = setTimeout(() => box.classList.add('hidden'), 2800);
+      box._t = setTimeout(() => box.classList.add('hidden'), 2600);
     }
 
     function formatTime(sec) {
       const s = Math.max(0, Math.floor(sec));
-      const h = Math.floor(s / 3600);
-      const m = Math.floor((s % 3600) / 60);
-      const rem = s % 60;
-      if (h > 0) {
-        return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
-      }
-      return `${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
     }
 
     function startTimer() {
-      clearInterval(timerInterval);
-      const timerBox = document.getElementById('timerBox');
-      const timerText = document.getElementById('timerText');
-      const timerDot = document.getElementById('timerDot');
+      clearInterval(timerId);
+      const box = document.getElementById('timerBox');
+      const txt = document.getElementById('timerText');
+      const dot = document.getElementById('timerDot');
 
       if (state.timerLimitSec <= 0 || state.submitted) {
-        timerBox.classList.add('hidden');
-        timerBox.classList.remove('flex');
+        box.classList.add('hidden');
+        box.classList.remove('flex');
         return;
       }
 
-      timerBox.classList.remove('hidden');
-      timerBox.classList.add('flex');
-      timerText.textContent = formatTime(state.remainingSec);
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+      txt.textContent = formatTime(state.remainingSec);
 
-      timerInterval = setInterval(() => {
+      timerId = setInterval(() => {
         if (state.submitted) {
-          clearInterval(timerInterval);
+          clearInterval(timerId);
           return;
         }
         state.remainingSec--;
-        timerText.textContent = formatTime(state.remainingSec);
-
-        if (state.remainingSec <= 300) {
-          timerDot.className = 'w-2 h-2 rounded-full bg-[#9E2A2B]';
-        } else {
-          timerDot.className = 'w-2 h-2 rounded-full bg-[#1F3A3D]';
-        }
-
+        txt.textContent = formatTime(state.remainingSec);
+        dot.className = state.remainingSec <= 300 ? 'w-2 h-2 rounded-full bg-[#9e2a2b]' : 'w-2 h-2 rounded-full bg-[#1f6246]';
         if (state.remainingSec % 10 === 0) saveState();
-
         if (state.remainingSec <= 0) {
-          clearInterval(timerInterval);
+          clearInterval(timerId);
           state.remainingSec = 0;
           saveState();
-          document.getElementById('timeUpModal').classList.remove('hidden');
+          document.getElementById('timeoutModal').classList.remove('hidden');
         }
       }, 1000);
     }
 
-    function startExam(resume) {
-      if (resume) {
+    function startSession(action) {
+      if (action === 'resume') {
         const saved = loadState();
-        if (saved) {
-          state = saved;
-        }
+        if (saved) state = saved;
       } else {
-        const modeEl = document.querySelector('input[name="examMode"]:checked');
-        const mode = modeEl ? modeEl.value : 'practice';
+        const mode = document.querySelector('input[name="examMode"]:checked')?.value || 'practice';
         const mins = parseInt(document.getElementById('timerSelect').value, 10) || 0;
-        const catFilter = document.getElementById('categoryFilter').value;
+        const filter = document.getElementById('categoryFilter').value;
+        const pool = filter === 'ALL' ? QUESTION_BANK : QUESTION_BANK.filter(q => q.cat === filter);
 
         state = {
           mode,
           timerLimitSec: mins * 60,
           remainingSec: mins * 60,
-          categoryFilter: catFilter,
-          questions: buildBalancedExam(catFilter),
+          categoryFilter: filter,
+          questions: buildBalancedSet(pool),
           answers: {},
           currentIndex: 0,
           submitted: false,
           reviewFilter: 'wrong',
-          startedAt: Date.now(),
+          isRetryWrong: false,
         };
         saveState();
       }
@@ -1322,7 +1516,9 @@
       document.getElementById('examScreen').classList.remove('hidden');
 
       const badge = document.getElementById('modeBadge');
-      badge.textContent = state.mode === 'practice' ? 'โหมดฝึกซ้อม' : 'โหมดสอบจริง';
+      badge.textContent = state.isRetryWrong
+        ? 'ทบทวนข้อที่ผิด'
+        : state.mode === 'practice' ? 'โหมดฝึกซ้อม' : 'โหมดสอบจริง';
       badge.classList.remove('hidden');
 
       startTimer();
@@ -1330,11 +1526,33 @@
       renderQuestion();
     }
 
+    function retryWrongOnly() {
+      const wrongQs = state.questions.filter(q => state.answers[q.examNumber] !== q.correctLabel);
+      if (!wrongQs.length) {
+        showToast('ไม่มีข้อที่ผิดให้ทบทวนแล้ว');
+        return;
+      }
+      state = {
+        mode: 'practice',
+        timerLimitSec: 0,
+        remainingSec: 0,
+        categoryFilter: state.categoryFilter,
+        questions: buildBalancedSet(wrongQs),
+        answers: {},
+        currentIndex: 0,
+        submitted: false,
+        reviewFilter: 'wrong',
+        isRetryWrong: true,
+      };
+      saveState();
+      startSession('resume');
+    }
+
     function renderNav() {
       const nav = document.getElementById('questionNav');
       nav.innerHTML = '';
-
       let answered = 0;
+
       state.questions.forEach((q, idx) => {
         const chosen = state.answers[q.examNumber];
         if (chosen) answered++;
@@ -1342,24 +1560,16 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.textContent = String(q.examNumber);
-        let cls = 'nav-pill rounded-lg text-xs font-medium border transition shrink-0 ';
 
-        if (idx === state.currentIndex) {
-          cls += 'ring-2 ring-[#1F3A3D] border-[#1F3A3D] font-bold ';
-        } else {
-          cls += 'border-[#D8D3C8] ';
-        }
+        let cls = 'nav-btn rounded-lg text-xs font-mono font-medium border transition shrink-0 ';
+        cls += idx === state.currentIndex ? 'ring-2 ring-[#161616] border-[#161616] font-bold ' : 'border-[#cfc9be] ';
 
         if (state.submitted || state.mode === 'practice') {
-          if (!chosen) {
-            cls += 'bg-white text-[#5A6068]';
-          } else if (chosen === q.correctLabel) {
-            cls += 'bg-[#ECF7F1] text-[#1E6B4B] border-[#9CD4B6]';
-          } else {
-            cls += 'bg-[#FDF1F1] text-[#9E2A2B] border-[#E8B7B7]';
-          }
+          if (!chosen) cls += 'bg-white text-[#575550]';
+          else if (chosen === q.correctLabel) cls += 'bg-[#edf6f1] text-[#1f6246] border-[#96cbb0]';
+          else cls += 'bg-[#f9efef] text-[#9e2a2b] border-[#e3b5b5]';
         } else {
-          cls += chosen ? 'bg-[#1F3A3D] text-white border-[#1F3A3D]' : 'bg-white text-[#5A6068]';
+          cls += chosen ? 'bg-[#161616] text-white border-[#161616]' : 'bg-white text-[#575550]';
         }
 
         btn.className = cls;
@@ -1384,39 +1594,32 @@
 
       document.getElementById('qNumberBadge').textContent = `ข้อ ${q.examNumber}`;
       document.getElementById('qCategoryBadge').textContent = CATEGORIES[q.cat]?.name || q.cat;
-      document.getElementById('qSubtag').textContent = `หัวข้อ: ${q.subtag}`;
+      document.getElementById('qSubtag').textContent = `หัวข้อย่อย: ${q.subtag}`;
       document.getElementById('qPrompt').textContent = q.prompt;
+
+      const userChoice = state.answers[q.examNumber];
+      const reveal = state.mode === 'practice' ? Boolean(userChoice) : state.submitted;
 
       const container = document.getElementById('choicesContainer');
       container.innerHTML = '';
 
-      const userChoice = state.answers[q.examNumber];
-      const showResult = state.mode === 'practice' ? Boolean(userChoice) : state.submitted;
-
       q.options.forEach(opt => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        let cls = 'choice-btn w-full text-left p-3.5 sm:p-4 rounded-xl border flex items-start gap-3 ';
+        let cls = 'choice-card w-full text-left p-3.5 sm:p-4 rounded-xl border flex items-start gap-3 ';
 
-        if (showResult) {
-          if (opt.isCorrect) {
-            cls += 'bg-[#ECF7F1] border-[#1E6B4B] text-[#1C1E21]';
-          } else if (userChoice === opt.label && !opt.isCorrect) {
-            cls += 'bg-[#FDF1F1] border-[#9E2A2B] text-[#1C1E21]';
-          } else {
-            cls += 'bg-white border-[#E3DFD7] text-[#5A6068]';
-          }
+        if (reveal) {
+          if (opt.isCorrect) cls += 'bg-[#edf6f1] border-[#1f6246] text-[#161616]';
+          else if (userChoice === opt.label) cls += 'bg-[#f9efef] border-[#9e2a2b] text-[#161616]';
+          else cls += 'bg-white border-[#dcd7cd] text-[#575550]';
         } else {
-          if (userChoice === opt.label) {
-            cls += 'bg-[#EDF2F2] border-[#1F3A3D] text-[#1C1E21] font-medium';
-          } else {
-            cls += 'bg-white border-[#E3DFD7] hover:bg-[#F7F4EE] text-[#1C1E21]';
-          }
+          if (userChoice === opt.label) cls += 'bg-[#f9efef] border-[#9e2a2b] text-[#161616] font-semibold';
+          else cls += 'bg-white border-[#dcd7cd] hover:bg-[#f7f5f0] text-[#161616]';
         }
 
         btn.className = cls;
         btn.innerHTML = `
-          <span class="w-7 h-7 rounded-lg border border-current/25 flex items-center justify-center text-xs font-semibold shrink-0 mt-0.5">${opt.label}</span>
+          <span class="w-7 h-7 rounded-md border border-current/30 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">${opt.label}</span>
           <span class="text-sm sm:text-base leading-relaxed">${opt.text}</span>
         `;
         btn.onclick = () => selectAnswer(q.examNumber, opt.label);
@@ -1424,31 +1627,31 @@
       });
 
       const fb = document.getElementById('feedbackBox');
-      if (showResult && userChoice) {
+      if (reveal && userChoice) {
         const isRight = userChoice === q.correctLabel;
-        fb.className = `mt-6 p-4 sm:p-5 rounded-xl border ${
-          isRight ? 'bg-[#ECF7F1] border-[#B6DEC8]' : 'bg-[#FDF1F1] border-[#EABBBB]'
-        }`;
-
         const chosenOpt = q.options.find(o => o.label === userChoice);
-        const othersHtml = q.options
-          .filter(o => !o.isCorrect)
-          .map(o => {
-            const reason = (q.whyOthers && q.whyOthers[o.text]) || 'ไม่ตรงตามข้อมูลในสไลด์และโน้ตที่กำหนด';
-            return `<li class="text-xs sm:text-sm text-[#3A3E44]"><span class="font-semibold">${o.label}.</span> ${reason}</li>`;
-          })
-          .join('');
+        const chosenReason = chosenOpt && !chosenOpt.isCorrect
+          ? (q.whyOthers[chosenOpt.text] || 'ตัวเลือกนี้ไม่ตรงกับข้อเท็จจริงในเอกสาร')
+          : '';
 
+        const allOptionsBreakdown = q.options.map(o => {
+          if (o.isCorrect) {
+            return `<li class="text-xs sm:text-sm text-[#1f6246]"><strong>${o.label} (ถูก):</strong> ${q.whyCorrect}</li>`;
+          }
+          const reason = q.whyOthers[o.text] || 'ไม่ตรงตามข้อมูลในสไลด์และโน้ตที่กำหนด';
+          return `<li class="text-xs sm:text-sm text-[#3b3935]"><strong>${o.label} (ผิด):</strong> ${reason}</li>`;
+        }).join('');
+
+        fb.className = `mt-6 p-4 sm:p-5 rounded-xl border ${
+          isRight ? 'bg-[#edf6f1] border-[#a8d5bc]' : 'bg-[#f9efef] border-[#e4b8b8]'
+        }`;
         fb.innerHTML = `
-          <div class="flex items-center gap-2 font-semibold text-sm sm:text-base ${isRight ? 'text-[#1E6B4B]' : 'text-[#9E2A2B]'}">
-            ${isRight ? 'ถูกต้อง' : `ผิด — คุณเลือก ${userChoice} แต่คำตอบที่ถูกคือ ${q.correctLabel}`}
+          <div class="font-bold text-sm sm:text-base ${isRight ? 'text-[#1f6246]' : 'text-[#9e2a2b]'}">
+            ${isRight ? `ถูกต้อง (${q.correctLabel})` : `ผิด — คุณเลือก ${userChoice} · เฉลยคือ ${q.correctLabel}`}
           </div>
-          <p class="mt-2 text-xs sm:text-sm text-[#1C1E21] leading-relaxed">
-            <strong>เหตุผลที่ถูก:</strong> ${q.whyCorrect}
-          </p>
-          ${!isRight && chosenOpt ? `<p class="mt-1 text-xs sm:text-sm text-[#9E2A2B]"><strong>ทำไม ${userChoice} จึงผิด:</strong> ${(q.whyOthers && q.whyOthers[chosenOpt.text]) || 'ตัวเลือกนี้ไม่ตรงกับข้อเท็จจริงในเอกสาร'}</p>` : ''}
-          <ul class="mt-2.5 space-y-1 pl-4 list-disc">${othersHtml}</ul>
-          <p class="mt-3 text-xs text-[#1F3A3D] font-medium">ช็อตโน้ต: ${q.tip}</p>
+          ${!isRight ? `<p class="mt-2 text-xs sm:text-sm text-[#9e2a2b]"><strong>ทำไม ${userChoice} จึงผิด:</strong> ${chosenReason}</p>` : ''}
+          <ul class="mt-2.5 space-y-1.5 pl-4 list-disc">${allOptionsBreakdown}</ul>
+          <p class="mt-3 text-xs font-semibold text-[#8a5812]">ช็อตโน้ต: ${q.note}</p>
         `;
         fb.classList.remove('hidden');
       } else {
@@ -1483,8 +1686,8 @@
       }
     }
 
-    function submitExam(fromTimeUp) {
-      clearInterval(timerInterval);
+    function submitExam(fromTimeout) {
+      clearInterval(timerId);
       state.submitted = true;
       saveState();
 
@@ -1495,17 +1698,15 @@
 
       const total = state.questions.length;
       let correct = 0;
-      const catStats = {};
-      Object.keys(CATEGORIES).forEach(k => {
-        catStats[k] = { total: 0, correct: 0 };
-      });
+      const stats = {};
+      Object.keys(CATEGORIES).forEach(k => { stats[k] = { total: 0, correct: 0 }; });
 
       state.questions.forEach(q => {
-        if (!catStats[q.cat]) catStats[q.cat] = { total: 0, correct: 0 };
-        catStats[q.cat].total++;
+        if (!stats[q.cat]) stats[q.cat] = { total: 0, correct: 0 };
+        stats[q.cat].total++;
         if (state.answers[q.examNumber] === q.correctLabel) {
           correct++;
-          catStats[q.cat].correct++;
+          stats[q.cat].correct++;
         }
       });
 
@@ -1514,41 +1715,41 @@
       document.getElementById('kpiCorrect').textContent = String(correct);
       document.getElementById('kpiWrong').textContent = String(wrong);
 
-      // Find weakest category
-      let weakestName = '-';
-      let lowestPct = 101;
-      Object.entries(catStats).forEach(([k, st]) => {
-        if (st.total > 0) {
-          const pct = (st.correct / st.total) * 100;
-          if (pct < lowestPct) {
-            lowestPct = pct;
-            weakestName = CATEGORIES[k].name;
+      let weakest = '-';
+      let low = 101;
+      Object.entries(stats).forEach(([k, s]) => {
+        if (s.total > 0) {
+          const pct = (s.correct / s.total) * 100;
+          if (pct < low) {
+            low = pct;
+            weakest = CATEGORIES[k].name;
           }
         }
       });
-      document.getElementById('kpiWeakest').textContent = weakestName;
+      document.getElementById('kpiWeakest').textContent = weakest;
       document.getElementById('summaryMeta').textContent =
-        `${fromTimeUp ? 'หมดเวลาทำข้อสอบ · ' : ''}โหมด${state.mode === 'practice' ? 'ฝึกซ้อม' : 'สอบจริง'} · ความแม่นยำ ${Math.round((correct / total) * 100)}%`;
+        `${fromTimeout ? 'หมดเวลาและส่งอัตโนมัติ · ' : ''}ความแม่นยำ ${Math.round((correct / total) * 100)}%`;
 
-      // Category breakdown cards
+      document.getElementById('retryWrongBtn').classList.toggle('hidden', wrong === 0);
+
       const breakdown = document.getElementById('categoryBreakdown');
       breakdown.innerHTML = '';
-      Object.entries(catStats).forEach(([k, st]) => {
-        if (st.total === 0) return;
-        const pct = Math.round((st.correct / st.total) * 100);
+      Object.entries(stats).forEach(([k, s]) => {
+        if (!s.total) return;
+        const pct = Math.round((s.correct / s.total) * 100);
         const info = CATEGORIES[k];
         const card = document.createElement('div');
-        card.className = 'p-4 rounded-xl border border-[#E3DFD7] bg-[#FBF9F5]';
+        card.className = 'p-4 rounded-xl border border-[#dcd7cd] bg-[#f7f5f0]';
         card.innerHTML = `
           <div class="flex items-center justify-between gap-2">
-            <div class="font-semibold text-sm text-[#1C1E21]">${info.name}</div>
-            <div class="text-sm font-bold tabular-nums ${pct >= 70 ? 'text-[#1E6B4B]' : 'text-[#9E2A2B]'}">${st.correct}/${st.total} (${pct}%)</div>
+            <div class="font-bold text-sm text-[#161616]">${info.name}</div>
+            <div class="text-sm font-mono font-bold tabular-nums ${pct >= 70 ? 'text-[#1f6246]' : 'text-[#9e2a2b]'}">${s.correct}/${s.total} (${pct}%)</div>
           </div>
-          <div class="w-full h-2 rounded-full bg-[#E5E0D5] mt-2 overflow-hidden">
-            <div class="h-full ${pct >= 70 ? 'bg-[#1E6B4B]' : 'bg-[#9E2A2B]'}" style="width:${pct}%"></div>
+          <div class="w-full h-2 rounded-full bg-[#e3ddd2] mt-2 overflow-hidden">
+            <div class="h-full ${pct >= 70 ? 'bg-[#1f6246]' : 'bg-[#9e2a2b]'}" style="width:${pct}%"></div>
           </div>
-          <p class="mt-2.5 text-xs text-[#5A6068] leading-relaxed"><strong>วิธีทบทวน:</strong> ${info.reviewTip}</p>
-          <p class="mt-1 text-xs text-[#1F3A3D] font-medium">${info.note}</p>
+          <p class="mt-2.5 text-xs text-[#3b3935] leading-relaxed"><strong>วิธีทบทวน:</strong> ${info.tip}</p>
+          <p class="mt-1 text-xs font-semibold text-[#8a5812]">${info.note}</p>
         `;
         breakdown.appendChild(card);
       });
@@ -1561,14 +1762,14 @@
       const list = document.getElementById('reviewList');
       list.innerHTML = '';
 
-      const wrongBtn = document.getElementById('filterWrongBtn');
-      const allBtn = document.getElementById('filterAllBtn');
+      const wBtn = document.getElementById('filterWrongBtn');
+      const aBtn = document.getElementById('filterAllBtn');
       if (filter === 'wrong') {
-        wrongBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium bg-[#1F3A3D] text-white';
-        allBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium border border-[#D8D3C8] bg-white text-[#1C1E21]';
+        wBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#161616] text-white';
+        aBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold border border-[#cfc9be] bg-white text-[#161616]';
       } else {
-        allBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium bg-[#1F3A3D] text-white';
-        wrongBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium border border-[#D8D3C8] bg-white text-[#1C1E21]';
+        aBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#161616] text-white';
+        wBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold border border-[#cfc9be] bg-white text-[#161616]';
       }
 
       const items = state.questions.filter(q => {
@@ -1576,63 +1777,41 @@
         return filter === 'all' ? true : !isRight;
       });
 
-      if (items.length === 0) {
-        list.innerHTML = '<div class="p-6 rounded-xl bg-[#ECF7F1] text-[#1E6B4B] text-sm font-medium">ยอดเยี่ยม! ไม่มีข้อที่ผิดในชุดนี้</div>';
+      if (!items.length) {
+        list.innerHTML = '<div class="p-5 rounded-xl bg-[#edf6f1] text-[#1f6246] text-sm font-semibold">ตอบถูกครบทุกข้อในชุดนี้</div>';
         return;
       }
 
       items.forEach(q => {
         const chosen = state.answers[q.examNumber] || 'ไม่ได้ตอบ';
         const isRight = chosen === q.correctLabel;
-        const div = document.createElement('div');
-        div.className = 'p-4 sm:p-5 rounded-xl border border-[#E3DFD7] bg-[#FBF9F5]';
-        div.innerHTML = `
+        const rows = q.options.map(o => {
+          if (o.isCorrect) return `<li><strong class="text-[#1f6246]">${o.label} (ถูก):</strong> ${q.whyCorrect}</li>`;
+          return `<li><strong>${o.label} (ผิด):</strong> ${q.whyOthers[o.text] || 'ไม่ตรงตามเอกสาร'}</li>`;
+        }).join('');
+
+        const card = document.createElement('div');
+        card.className = 'p-4 sm:p-5 rounded-xl border border-[#dcd7cd] bg-[#f7f5f0]';
+        card.innerHTML = `
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="text-xs font-semibold text-[#1F3A3D]">ข้อ ${q.examNumber} · ${CATEGORIES[q.cat]?.name || ''}</span>
-            <span class="text-xs font-semibold ${isRight ? 'text-[#1E6B4B]' : 'text-[#9E2A2B]'}">
+            <span class="text-xs font-bold text-[#161616]">ข้อ ${q.examNumber} · ${CATEGORIES[q.cat]?.name || ''}</span>
+            <span class="text-xs font-semibold ${isRight ? 'text-[#1f6246]' : 'text-[#9e2a2b]'}">
               คุณตอบ: ${chosen} · เฉลย: ${q.correctLabel}
             </span>
           </div>
-          <p class="mt-2 font-medium text-sm sm:text-base text-[#1C1E21]">${q.prompt}</p>
-          <p class="mt-2 text-xs sm:text-sm text-[#3A3E44]"><strong>เหตุผล:</strong> ${q.whyCorrect}</p>
-          <p class="mt-1 text-xs text-[#1F3A3D]"><strong>ช็อตโน้ต:</strong> ${q.tip}</p>
-          <p class="mt-1 text-xs text-[#5A6068]"><strong>แนวทางทบทวน:</strong> ${CATEGORIES[q.cat]?.reviewTip || ''}</p>
+          <p class="mt-2 font-bold text-sm sm:text-base text-[#161616]">${q.prompt}</p>
+          <ul class="mt-2.5 space-y-1 pl-4 list-disc text-xs sm:text-sm text-[#3b3935]">${rows}</ul>
+          <p class="mt-2.5 text-xs font-semibold text-[#8a5812]">ช็อตโน้ต: ${q.note}</p>
         `;
-        list.appendChild(div);
+        list.appendChild(card);
       });
     }
 
-    function copySummaryText() {
-      const total = state.questions.length;
-      let correct = 0;
-      state.questions.forEach(q => {
-        if (state.answers[q.examNumber] === q.correctLabel) correct++;
-      });
-      const text = `สรุปผลแบบทดสอบมิวเทชั่น (ชีววิทยา ม.4 เทอม 2): ${correct}/${total} ข้อ (${Math.round((correct / total) * 100)}%)`;
-
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast('คัดลอกสรุปผลเรียบร้อยแล้ว');
-      } catch (e) {
-        showToast('ไม่สามารถคัดลอกอัตโนมัติได้');
-      }
-      document.body.removeChild(ta);
-    }
-
-    function requestReset() {
-      document.getElementById('resetModal').classList.remove('hidden');
-    }
-
-    function closeResetModal() {
-      document.getElementById('resetModal').classList.add('hidden');
-    }
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
 
     function confirmReset() {
-      clearInterval(timerInterval);
+      clearInterval(timerId);
       try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
       closeResetModal();
       document.getElementById('examScreen').classList.add('hidden');
@@ -1643,21 +1822,18 @@
       document.getElementById('modeBadge').classList.add('hidden');
       document.getElementById('progressBar').style.width = '0%';
       document.getElementById('resumeBtn').classList.add('hidden');
-      showToast('รีเซ็ตความคืบหน้าเรียบร้อย');
+      showToast('รีเซ็ตเรียบร้อย');
     }
 
-    function closeTimeUpAndSubmit() {
-      document.getElementById('timeUpModal').classList.add('hidden');
+    function closeTimeoutAndSubmit() {
+      document.getElementById('timeoutModal').classList.add('hidden');
       submitExam(true);
     }
 
-    function toggleGuideModal(show) {
-      const m = document.getElementById('guideModal');
-      if (show) m.classList.remove('hidden');
-      else m.classList.add('hidden');
+    function toggleCheatSheet(show) {
+      document.getElementById('cheatModal').classList.toggle('hidden', !show);
     }
 
-    // Initialize landing resume button if saved progress exists
     (function init() {
       const saved = loadState();
       if (saved && !saved.submitted) {
